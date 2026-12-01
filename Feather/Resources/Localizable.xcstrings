@@ -3694,6 +3694,23 @@
         }
       }
     },
+    "Couldn't load featured repositories." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't load featured repositories."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא ניתן לטעון את המאגרים המומלצים."
+          }
+        }
+      }
+    },
     "Credits" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4617,23 +4634,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מפתח"
-          }
-        }
-      }
-    },
-    "Developer of this version" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Developer of this version"
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "המפתח של הגרסה הזו"
           }
         }
       }
@@ -10742,6 +10742,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שונות"
+          }
+        }
+      }
+    },
+    "Mod developer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mod developer"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מפתח המוד"
           }
         }
       }

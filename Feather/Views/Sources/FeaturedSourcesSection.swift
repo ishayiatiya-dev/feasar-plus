@@ -17,6 +17,7 @@ struct FeaturedSourcesSection: View {
 	@State private var _data: [(url: URL, data: ASRepository)] = []
 	@State private var _visible: [(url: URL, data: ASRepository)] = []
 	@State private var _pending: (url: URL, data: ASRepository)?
+	@State private var _loaded = false
 	private let _confirmBeforeAdding = ["repository.apptesters.org"]
 	
 	private let recommendedSources: [URL] = [
@@ -52,35 +53,42 @@ struct FeaturedSourcesSection: View {
 	
 	// MARK: Body
 	var body: some View {
-		Group {
-			if !_visible.isEmpty {
-				NBSection(.localized("Featured")) {
-					ForEach(_visible, id: \.url) { (url, source) in
-						HStack(spacing: 2) {
-							FRIconCellView(
-								title: source.name ?? .localized("Unknown"),
-								subtitle: url.absoluteString,
-								iconUrl: source.currentIconURL
-							)
-							Button {
-								if _confirmBeforeAdding.contains(url.host ?? "") {
-									_pending = (url, source)
-								} else {
-									Storage.shared.addSource(url, repository: source) { _ in
-										_refresh()
-										onAdded?()
-									}
-								}
-							} label: {
-								NBButton(.localized("Add"), systemImage: "arrow.down", style: .text)
+		NBSection(.localized("Featured")) {
+			if !_loaded {
+				HStack {
+					Spacer()
+					ProgressView()
+					Spacer()
+				}
+			} else if _data.isEmpty {
+				Text(.localized("Couldn't load featured repositories."))
+					.font(.footnote)
+					.foregroundStyle(.secondary)
+			}
+			ForEach(_visible, id: \.url) { (url, source) in
+				HStack(spacing: 2) {
+					FRIconCellView(
+						title: source.name ?? .localized("Unknown"),
+						subtitle: url.absoluteString,
+						iconUrl: source.currentIconURL
+					)
+					Button {
+						if _confirmBeforeAdding.contains(url.host ?? "") {
+							_pending = (url, source)
+						} else {
+							Storage.shared.addSource(url, repository: source) { _ in
+								_refresh()
+								onAdded?()
 							}
-							.buttonStyle(.plain)
 						}
+					} label: {
+						NBButton(.localized("Add"), systemImage: "arrow.down", style: .text)
 					}
-				} footer: {
-					Text(.localized("Open an [issue](https://github.com/claration/Feather/issues) on GitHub if you want your source to be featured."))
+					.buttonStyle(.plain)
 				}
 			}
+		} footer: {
+			Text(.localized("Open an [issue](https://github.com/claration/Feather/issues) on GitHub if you want your source to be featured."))
 		}
 		.alert(
 			.localized("Add this source?"),
@@ -105,6 +113,7 @@ struct FeaturedSourcesSection: View {
 			await MainActor.run {
 				_data = fetched
 				_refresh()
+				_loaded = true
 			}
 		}
 	}

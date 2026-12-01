@@ -45,7 +45,7 @@ struct SettingsView: View {
 					Button(.localized("Personal custom version of Feather. Original developer"), systemImage: "safari") {
 						UIApplication.open(_githubUrl)
 					}
-					Button(.localized("Developer of this version"), systemImage: "safari") {
+					Button(.localized("Mod developer"), systemImage: "safari") {
 						UIApplication.open("https://github.com/ishayiatiya-dev")
 					}
 				}

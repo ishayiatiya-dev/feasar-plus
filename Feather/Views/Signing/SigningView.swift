@@ -120,6 +120,11 @@ struct SigningView: View {
 			.animation(.smooth, value: _isSigning)
 		}
 		.onAppear {
+			// same app + same certificate: bring back the first icon the user picked
+			if appIcon == nil {
+				appIcon = IconMemory.icon(bundleID: app.identifier, certificateID: _selectedCert()?.uuid ?? "default")
+			}
+			
 			// ppq protection
 			if
 				_optionsManager.options.ppqProtection,
@@ -278,6 +283,8 @@ extension SigningView {
 		let generator = UIImpactFeedbackGenerator(style: .light)
 		generator.impactOccurred()
 		_isSigning = true
+		
+		IconMemory.rememberFirst(appIcon, bundleID: app.identifier, certificateID: _selectedCert()?.uuid ?? "default")
 		
 		FR.signPackageFile(
 			app,

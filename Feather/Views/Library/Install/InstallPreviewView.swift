@@ -46,9 +46,12 @@ struct InstallPreviewView: View {
 		}()
 		
 		ZStack {
-			InstallDetailsView(app: app, viewModel: viewModel, liveLog: _liveLog)
-				.padding()
-				.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+			ScrollView {
+				InstallDetailsView(app: app, viewModel: viewModel, liveLog: _liveLog)
+					.padding()
+					.padding(.bottom, viewModel.isCompleted ? 44 : 0)
+					.frame(maxWidth: .infinity, alignment: .topLeading)
+			}
 			_button()
 		}
 		.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
@@ -60,6 +63,7 @@ struct InstallPreviewView: View {
 		}
 		.onReceive(viewModel.$status) { newStatus in
 			DispatchQueue.main.async {
+				_liveLog.appendStatus(viewModel.statusLabel)
 				_liveLog.append("[status] " + viewModel.statusLabel)
 			}
 			if _installationMethod == 0 {

@@ -56,6 +56,8 @@ final class InstallLiveLog: ObservableObject {
 	}
 	
 	@Published private(set) var lines: [Line] = []
+	/// Short readable steps (status changes).
+	@Published private(set) var summary: [Line] = []
 	
 	private var _timer: Timer?
 	private var _lastOSDate = Date()
@@ -90,6 +92,23 @@ final class InstallLiveLog: ObservableObject {
 		_timer = nil
 		StdCapture.shared.handler = nil
 	}
+	
+	func appendStatus(_ text: String) {
+		let line = Line(date: Date(), text: text)
+		DispatchQueue.main.async {
+			self.summary.append(line)
+		}
+	}
+	
+	func formattedShort(_ line: Line) -> String {
+		Self._short.string(from: line.date) + "  " + line.text
+	}
+	
+	private static let _short: DateFormatter = {
+		let formatter = DateFormatter()
+		formatter.dateFormat = "HH:mm:ss"
+		return formatter
+	}()
 	
 	func append(_ text: String) {
 		let line = Line(date: Date(), text: text)

@@ -11,6 +11,7 @@ import IDeviceSwift
 struct InstallDetailsView: View {
 	@AppStorage("Feather.showInstallDetails") private var _showDetails: Bool = true
 	@AppStorage("Feather.installationMethod") private var _installationMethod: Int = 0
+	@State private var _showRaw = false
 	
 	var app: AppInfoPresentable
 	@ObservedObject var viewModel: InstallerStatusViewModel
@@ -28,7 +29,11 @@ struct InstallDetailsView: View {
 			if _showDetails {
 				Divider()
 				_details()
-				_logView()
+				_summaryView()
+				_rawToggle()
+				if _showRaw {
+					_logView()
+				}
 			}
 		}
 		.animation(.smooth, value: _showDetails)
@@ -65,8 +70,17 @@ struct InstallDetailsView: View {
 	@ViewBuilder
 	private func _progressBar() -> some View {
 		VStack(alignment: .leading, spacing: 4) {
-			ProgressView(value: _progress)
-				.progressViewStyle(.linear)
+			GeometryReader { geo in
+				ZStack(alignment: .leading) {
+					Capsule().fill(Color(.tertiarySystemFill))
+					Capsule()
+						.fill(Color.accentColor)
+						.frame(width: max(geo.size.height, geo.size.width * _progress))
+				}
+				.animation(.easeInOut(duration: 1.0), value: _progress)
+			}
+			.frame(height: 6)
+			
 			Text(verbatim: "\(Int(_progress * 100))%")
 				.font(.caption.monospacedDigit())
 				.foregroundStyle(.secondary)
@@ -99,12 +113,39 @@ struct InstallDetailsView: View {
 	}
 	
 	@ViewBuilder
+	private func _summaryView() -> some View {
+		if !liveLog.summary.isEmpty {
+			VStack(alignment: .leading, spacing: 2) {
+				ForEach(liveLog.summary.suffix(6)) { line in
+					Text(verbatim: liveLog.formattedShort(line))
+						.font(.system(.caption2, design: .monospaced))
+						.foregroundStyle(.secondary)
+				}
+			}
+			.frame(maxWidth: .infinity, alignment: .leading)
+		}
+	}
+	
+	@ViewBuilder
+	private func _rawToggle() -> some View {
+		Button {
+			_showRaw.toggle()
+		} label: {
+			HStack(spacing: 6) {
+				Image(systemName: _showRaw ? "chevron.up" : "chevron.down")
+				Text(.localized("Technical log"))
+			}
+			.font(.footnote)
+			.frame(maxWidth: .infinity, alignment: .leading)
+		}
+		.buttonStyle(.plain)
+		.foregroundStyle(Color.accentColor)
+	}
+	
+	@ViewBuilder
 	private func _logView() -> some View {
 		VStack(alignment: .leading, spacing: 6) {
 			HStack {
-				Text(.localized("Log"))
-					.font(.footnote.weight(.semibold))
-					.foregroundStyle(.secondary)
 				Spacer()
 				Button {
 					UIPasteboard.general.string = liveLog.plainText

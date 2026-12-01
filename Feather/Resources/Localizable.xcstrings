@@ -1040,6 +1040,23 @@
         }
       }
     },
+    "Add this source?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add this source?"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "להוסיף את המקור הזה?"
+          }
+        }
+      }
+    },
     "Adds the localized description of the app." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -19212,6 +19229,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפשרות זו ממזגת הרשאות עם ההרשאות המובנות באפליקציה שאתה חותם."
+          }
+        }
+      }
+    },
+    "This source is run by a third party and lists a very large number of apps. Only add it if you trust it." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This source is run by a third party and lists a very large number of apps. Only add it if you trust it."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "המקור הזה מנוהל על ידי צד שלישי ומכיל מספר גדול מאוד של אפליקציות. הוסף אותו רק אם אתה סומך עליו."
           }
         }
       }

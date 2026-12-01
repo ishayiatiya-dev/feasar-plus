@@ -53,10 +53,13 @@ struct SourcesAddView: View {
 		"https://mikevillarroel.github.io/mikebuilds-source/originals.json",
 		"https://cdn.altstore.io/file/altstore/apps.json",
 		"https://wuxu1.github.io/wuxu-complete.json",
-		"https://theodyssey.dev/altstore/odysseysource.json"
+		"https://theodyssey.dev/altstore/odysseysource.json",
+		"https://repository.apptesters.org/"
 	].map { URL(string: $0)! }
 	
 	@State private var _isImporting = false
+	@State private var _pendingConfirmSource: (url: URL, data: ASRepository)?
+	private let _confirmBeforeAdding = ["repository.apptesters.org"]
 	@State private var _sourceURL = ""
 	
 	// MARK: Body
@@ -113,8 +116,12 @@ struct SourcesAddView: View {
 									iconUrl: source.currentIconURL
 								)
 								Button {
-									Storage.shared.addSource(url, repository: source) { _ in
-										_refreshFilteredRecommendedSourcesData()
+									if _confirmBeforeAdding.contains(url.host ?? "") {
+										_pendingConfirmSource = (url, source)
+									} else {
+										Storage.shared.addSource(url, repository: source) { _ in
+											_refreshFilteredRecommendedSourcesData()
+										}
 									}
 								} label: {
 									NBButton(.localized("Add"), systemImage: "arrow.down", style: .text)
@@ -145,6 +152,22 @@ struct SourcesAddView: View {
 						ProgressView()
 					}
 				}
+			}
+			.alert(
+				.localized("Add this source?"),
+				isPresented: Binding(get: { _pendingConfirmSource != nil }, set: { if !$0 { _pendingConfirmSource = nil } })
+			) {
+				Button(.localized("Cancel"), role: .cancel) { _pendingConfirmSource = nil }
+				Button(.localized("Add")) {
+					if let p = _pendingConfirmSource {
+						Storage.shared.addSource(p.url, repository: p.data) { _ in
+							_refreshFilteredRecommendedSourcesData()
+						}
+					}
+					_pendingConfirmSource = nil
+				}
+			} message: {
+				Text(.localized("This source is run by a third party and lists a very large number of apps. Only add it if you trust it."))
 			}
 			.animation(.default, value: _filteredRecommendedSourcesData.map { $0.data.id ?? "" })
 			.task {

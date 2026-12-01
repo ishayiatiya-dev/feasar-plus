@@ -190,6 +190,30 @@
             "state" : "translated",
             "value" : "%lld个应用"
           }
+        },
+        "he" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "אפליקציה אחת"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld אפליקציות"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld אפליקציות"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -381,6 +405,30 @@
             "state" : "translated",
             "value" : "%lld天"
           }
+        },
+        "he" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "יום אחד"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "יומיים"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ימים"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -452,6 +500,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隐藏了%lld个系统dylibs"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ספריות מערכת נדרשות אינן מוצגות."
           }
         }
       }
@@ -597,76 +651,29 @@
             "state" : "translated",
             "value" : "%lld个软件源"
           }
-        }
-      }
-    },
-    "💜 This couldn't of been done without my sponsors!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 هذا لم يكن ليتحقق لولا داعمونا!"
-          }
         },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜Nebylo by to možné bez mých sponzorů!"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 Ohne meine Sponsoren wäre das alles nicht möglich!"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 This couldn't of been done without my sponsors!"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 Ini tidak akan bisa dilakukan tanpa sponsor saya!"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 Questo non era stato possibile creare senza i miei sostenitori!"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 후원자분들이 아니었다면 이 일을 해낼 수 없었을 거예요!"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 To nie byłoby możliwe bez moich sponsorów!"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 Sponsorlarım olmadan başarılamazdı!"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜 Điều này không thể thực hiện được nếu không có các nhà tài trợ của tôi!"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "💜感谢捐赠者们的贡献与一路以来的支持！"
+        "he" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "מאגר אחד"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld מאגרים"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld מאגרים"
+                }
+              }
+            }
           }
         }
       }
@@ -739,6 +746,12 @@
             "state" : "translated",
             "value" : "关于"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אודות"
+          }
         }
       }
     },
@@ -798,6 +811,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "关于%@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אודות %@"
           }
         }
       }
@@ -882,6 +901,12 @@
             "state" : "translated",
             "value" : "添加"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הוסף"
+          }
         }
       }
     },
@@ -928,6 +953,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加和管理用于签名应用的证书。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הוסף ונהל תעודות לחתימה על אפליקציות."
           }
         }
       }
@@ -1000,6 +1031,12 @@
             "state" : "translated",
             "value" : "添加软件源"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הוסף מאגר"
+          }
         }
       }
     },
@@ -1058,6 +1095,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加了本地化文本"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מוסיף את התיאור המתורגם של האפליקציה."
           }
         }
       }
@@ -1142,6 +1185,12 @@
             "state" : "translated",
             "value" : "高级"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתקדם"
+          }
         }
       }
     },
@@ -1188,6 +1237,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "高级安装方式"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שיטת התקנה מתקדמת"
           }
         }
       }
@@ -1260,6 +1315,12 @@
             "state" : "translated",
             "value" : "所有"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הכל"
+          }
         }
       }
     },
@@ -1330,6 +1391,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "所有应用都存储于文档目录，可以通过以上链接访问。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כל קבצי האפליקציה נמצאים בתיקיית המסמכים. הנה כמה קיצורים אליהם."
           }
         }
       }
@@ -1403,6 +1470,12 @@
             "state" : "translated",
             "value" : "全部仓库"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כל המאגרים"
+          }
         }
       }
     },
@@ -1473,6 +1546,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "替换图标"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אייקונים חלופיים"
           }
         }
       }
@@ -1546,6 +1625,12 @@
             "state" : "translated",
             "value" : "优秀的应用"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפליקציה מעולה"
+          }
         }
       }
     },
@@ -1617,6 +1702,12 @@
             "state" : "translated",
             "value" : "应用特性"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "יכולות האפליקציה"
+          }
         }
       }
     },
@@ -1663,6 +1754,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "应用图标"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אייקון האפליקציה"
           }
         }
       }
@@ -1753,6 +1850,12 @@
             "state" : "translated",
             "value" : "外观"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מראה"
+          }
         }
       }
     },
@@ -1824,6 +1927,12 @@
             "state" : "translated",
             "value" : "AppID名称"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שם AppID"
+          }
         }
       }
     },
@@ -1894,6 +2003,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "归档与压缩"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ארכיון ודחיסה"
+          }
+        }
+      }
+    },
+    "Archives" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archives"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ארכיונים"
           }
         }
       }
@@ -1985,6 +2117,12 @@
             "state" : "translated",
             "value" : "密码错误"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סיסמה שגויה"
+          }
         }
       }
     },
@@ -2043,6 +2181,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更小"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הטוב ביותר"
           }
         }
       }
@@ -2133,6 +2277,12 @@
             "state" : "translated",
             "value" : "大号描述"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תיאור גדול"
+          }
         }
       }
     },
@@ -2204,6 +2354,29 @@
             "state" : "translated",
             "value" : "包"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חבילה"
+          }
+        }
+      }
+    },
+    "Bundle ID" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bundle ID"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bundle ID"
+          }
         }
       }
     },
@@ -2262,6 +2435,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在默认情况下，应用的本地化标题保持不变。此选项将取消这一限制。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כברירת מחדל כותרות האפליקציה המתורגמות לא משתנות. אפשרות זו משנה אותן."
           }
         }
       }
@@ -2352,6 +2531,12 @@
             "state" : "translated",
             "value" : "取消"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ביטול"
+          }
         }
       }
     },
@@ -2398,6 +2583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分类"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קטגוריה"
           }
         }
       }
@@ -2469,6 +2660,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "证书"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תעודה"
           }
         }
       }
@@ -2560,6 +2757,12 @@
             "state" : "translated",
             "value" : "证书"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תעודות"
+          }
         }
       }
     },
@@ -2606,6 +2809,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "证书更新成功。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התעודות עודכנו בהצלחה."
           }
         }
       }
@@ -2678,6 +2887,12 @@
             "state" : "translated",
             "value" : "变更"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שנה"
+          }
         }
       }
     },
@@ -2713,6 +2928,12 @@
             "state" : "translated",
             "value" : "修改昵称"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שנה כינוי"
+          }
         }
       }
     },
@@ -2729,6 +2950,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sprawdź aktualizacje"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בדוק עדכונים"
           }
         }
       }
@@ -2788,6 +3015,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "检查是否吊销"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בדוק ביטול תעודה"
           }
         }
       }
@@ -2861,6 +3094,12 @@
             "state" : "translated",
             "value" : "从文件选择"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בחר מקבצים"
+          }
         }
       }
     },
@@ -2933,6 +3172,46 @@
             "state" : "translated",
             "value" : "从相片选择"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בחר מתמונות"
+          }
+        }
+      }
+    },
+    "Clear Network Cache" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Network Cache"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נקה מטמון רשת"
+          }
+        }
+      }
+    },
+    "Clear Work Cache" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Work Cache"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נקה מטמון עבודה"
+          }
         }
       }
     },
@@ -3004,6 +3283,12 @@
             "state" : "translated",
             "value" : "关闭"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סגור"
+          }
         }
       }
     },
@@ -3062,6 +3347,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已完成"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הושלם"
           }
         }
       }
@@ -3135,6 +3426,12 @@
             "state" : "translated",
             "value" : "压缩级别"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רמת דחיסה"
+          }
         }
       }
     },
@@ -3193,6 +3490,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "调整应用的安装方式、压缩等级并对应用自定义。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגדר את דרך ההתקנה של האפליקציה, את רמות דחיסת ה-zip ושינויים מותאמים לאפליקציות."
           }
         }
       }
@@ -3283,6 +3586,12 @@
             "state" : "translated",
             "value" : "复制"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "העתק"
+          }
         }
       }
     },
@@ -3341,6 +3650,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "复制下载连接"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "העתק קישורי הורדה"
           }
         }
       }
@@ -3431,6 +3746,12 @@
             "state" : "translated",
             "value" : "致谢"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קרדיטים"
+          }
         }
       }
     },
@@ -3477,6 +3798,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自定义主题颜色"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "צבע ערכת נושא מותאם"
           }
         }
       }
@@ -3549,6 +3876,12 @@
             "state" : "translated",
             "value" : "自定义"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התאמה אישית"
+          }
         }
       }
     },
@@ -3601,6 +3934,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暗黑"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כהה"
           }
         }
       }
@@ -3672,6 +4011,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "日期"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תאריך"
           }
         }
       }
@@ -3755,6 +4100,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加日期"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תאריך הוספה"
           }
         }
       }
@@ -3845,6 +4196,12 @@
             "state" : "translated",
             "value" : "默认"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ברירת מחדל"
+          }
         }
       }
     },
@@ -3903,6 +4260,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "应用的默认风格，只显示副标题。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סגנון ברירת המחדל של האפליקציה, כולל כותרת משנה בלבד."
           }
         }
       }
@@ -3993,6 +4356,12 @@
             "state" : "translated",
             "value" : "删除"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מחק"
+          }
         }
       }
     },
@@ -4052,6 +4421,63 @@
             "state" : "translated",
             "value" : "签名后删除"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מחק לאחר החתימה"
+          }
+        }
+      }
+    },
+    "Delete Imported Apps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Imported Apps"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מחק אפליקציות שיובאו"
+          }
+        }
+      }
+    },
+    "Delete Signed Apps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Signed Apps"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מחק אפליקציות חתומות"
+          }
+        }
+      }
+    },
+    "Deleting apps here also removes them from your library. This action cannot be undone." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleting apps here also removes them from your library. This action cannot be undone."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מחיקת אפליקציות כאן מסירה אותן גם מהספרייה. אי אפשר לבטל פעולה זו."
+          }
         }
       }
     },
@@ -4098,6 +4524,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "描述"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תיאור"
           }
         }
       }
@@ -4146,6 +4578,29 @@
             "state" : "translated",
             "value" : "开发者"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מפתח"
+          }
+        }
+      }
+    },
+    "Device" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Device"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מכשיר"
+          }
         }
       }
     },
@@ -4162,6 +4617,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wyłącz Liquid Glass"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כבה Liquid Glass"
           }
         }
       }
@@ -4252,6 +4713,12 @@
             "state" : "translated",
             "value" : "确认"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סגור"
+          }
         }
       }
     },
@@ -4329,6 +4796,12 @@
             "state" : "translated",
             "value" : "显示名称"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שמות תצוגה"
+          }
         }
       }
     },
@@ -4339,6 +4812,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Do you want to download and install this file?"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "להוריד ולהתקין את הקובץ הזה?"
           }
         }
       }
@@ -4392,6 +4871,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "是否向外部应用导出证书？导出的应用可以使用证书进行签名。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לייצא את התעודה שלך לאפליקציה חיצונית? האפליקציה תוכל לחתום על אפליקציות בעזרת התעודה שלך."
           }
         }
       }
@@ -4481,6 +4966,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "捐赠"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תרומה"
           }
         }
       }
@@ -4572,6 +5063,12 @@
             "state" : "translated",
             "value" : "捐赠"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תרומות"
+          }
         }
       }
     },
@@ -4638,6 +5135,12 @@
             "state" : "translated",
             "value" : "下载StosVPN"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הורד את StosVPN"
+          }
         }
       }
     },
@@ -4654,6 +5157,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pobierz aktualizację"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הורד עדכון"
           }
         }
       }
@@ -4732,6 +5241,12 @@
             "state" : "translated",
             "value" : "插件动态库"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ספריות Dylib"
+          }
         }
       }
     },
@@ -4778,6 +5293,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "动态图标"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אייקונים דינמיים"
           }
         }
       }
@@ -4837,6 +5358,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "启用液态玻璃"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעל Liquid Glass"
           }
         }
       }
@@ -4909,6 +5436,12 @@
             "state" : "translated",
             "value" : "为了保护你的Apple ID不被Apple标记，启用保护后，你的包标识符后面会被加入随机的字符串。如果你使用签名服务则可以忽略。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעלת כל הגנה תוסיף מחרוזת אקראית למזהי החבילה של האפליקציות שאתה חותם, כדי שה-Apple ID שלך לא יסומן על ידי אפל. אם אתה משתמש בשירות חתימה אפשר להתעלם מזה."
+          }
         }
       }
     },
@@ -4968,6 +5501,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "感觉%@怎么样？"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נהנה מ-%@?"
           }
         }
       }
@@ -5039,6 +5578,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "输入链接开始验证"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הזן כתובת כדי להתחיל בדיקה."
           }
         }
       }
@@ -5129,6 +5674,12 @@
             "state" : "translated",
             "value" : "输入密码"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הזן סיסמה"
+          }
         }
       }
     },
@@ -5187,6 +5738,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "输入软件源链接"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הזן כתובת מאגר"
           }
         }
       }
@@ -5277,6 +5834,12 @@
             "state" : "translated",
             "value" : "输入你的私钥的密码。没有密码则留空。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הזן את הסיסמה של המפתח הפרטי. השאר ריק אם אין סיסמה."
+          }
         }
       }
     },
@@ -5348,6 +5911,12 @@
             "state" : "translated",
             "value" : "授权"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הרשאות (Entitlements)"
+          }
         }
       }
     },
@@ -5406,6 +5975,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "错误"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שגיאה"
           }
         }
       }
@@ -5478,6 +6053,12 @@
             "state" : "translated",
             "value" : "可执行"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קובץ הרצה"
+          }
         }
       }
     },
@@ -5549,6 +6130,12 @@
             "state" : "translated",
             "value" : "当前的Dylibs"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ספריות Dylib קיימות"
+          }
         }
       }
     },
@@ -5607,6 +6194,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "实验性"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ניסויים"
           }
         }
       }
@@ -5691,6 +6284,12 @@
             "state" : "translated",
             "value" : "已过期"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פג תוקף"
+          }
         }
       }
     },
@@ -5761,6 +6360,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "过期于"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תוקף עד"
           }
         }
       }
@@ -5834,6 +6439,12 @@
             "state" : "translated",
             "value" : "导出"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ייצוא"
+          }
         }
       }
     },
@@ -5886,6 +6497,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "导出证书"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ייצוא תעודה"
           }
         }
       }
@@ -5958,6 +6575,12 @@
             "state" : "translated",
             "value" : "下载失败，请检查网络连接并重试。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ההורדה נכשלה. בדוק את החיבור לאינטרנט ונסה שוב."
+          }
         }
       }
     },
@@ -6016,6 +6639,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "特性"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מומלצים"
           }
         }
       }
@@ -6087,6 +6716,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "功能"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תכונות"
           }
         }
       }
@@ -6166,6 +6801,12 @@
             "state" : "translated",
             "value" : "文件共享"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שיתוף קבצים"
+          }
         }
       }
     },
@@ -6236,6 +6877,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "文件"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קבצים"
           }
         }
       }
@@ -6308,6 +6955,12 @@
             "state" : "translated",
             "value" : "过滤"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סנן לפי"
+          }
         }
       }
     },
@@ -6378,6 +7031,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "强制本地化标题"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אילוץ תרגום"
           }
         }
       }
@@ -6450,6 +7109,12 @@
             "state" : "translated",
             "value" : "框架"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פריימוורקים"
+          }
         }
       }
     },
@@ -6520,6 +7185,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "框架和插件"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פריימוורקים ותוספים"
+          }
+        }
+      }
+    },
+    "Free on device" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free on device"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פנוי במכשיר"
           }
         }
       }
@@ -6592,6 +7280,12 @@
             "state" : "translated",
             "value" : "完全本地化"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מקומי מלא"
+          }
         }
       }
     },
@@ -6650,6 +7344,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "游戏模式"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מצב משחק"
           }
         }
       }
@@ -6734,6 +7434,12 @@
             "state" : "translated",
             "value" : "一般"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כללי"
+          }
         }
       }
     },
@@ -6780,6 +7486,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "获取"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קבל"
           }
         }
       }
@@ -6851,6 +7563,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通过捐赠加入我们的秘密Discord来获取有关未来更新、测试版和提升使用体验的资讯。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קבל גישה לדיסקורד הסודי שלנו בתרומה. שם אנחנו מדברים על עדכונים עתידיים, גרסאות בטא ודרכים לשפר את החוויה שלך."
           }
         }
       }
@@ -6924,6 +7642,12 @@
             "state" : "translated",
             "value" : "显示信息"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מידע"
+          }
         }
       }
     },
@@ -6982,6 +7706,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加你的第一个仓库"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התחל בהוספת המאגר הראשון שלך."
           }
         }
       }
@@ -7042,6 +7772,12 @@
             "state" : "translated",
             "value" : "导入你的第一个IPA文件"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התחל בייבוא קובץ ה-IPA הראשון שלך."
+          }
         }
       }
     },
@@ -7100,6 +7836,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "导入你的第一个证书"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התחל לחתום בייבוא התעודה הראשונה שלך."
           }
         }
       }
@@ -7190,6 +7932,12 @@
             "state" : "translated",
             "value" : "GitHub仓库"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מאגר GitHub"
+          }
         }
       }
     },
@@ -7248,6 +7996,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "来我们的GitHub仓库添加星标！"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היכנס ל-GitHub שלנו ותן לנו כוכב!"
           }
         }
       }
@@ -7320,6 +8074,12 @@
             "state" : "translated",
             "value" : "心跳检测"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heartbeat"
+          }
         }
       }
     },
@@ -7391,6 +8151,12 @@
             "state" : "translated",
             "value" : "帮助"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עזרה"
+          }
         }
       }
     },
@@ -7461,6 +8227,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隐藏"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מוסתר"
           }
         }
       }
@@ -7551,6 +8323,12 @@
             "state" : "translated",
             "value" : "标识符"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מזהה"
+          }
         }
       }
     },
@@ -7621,6 +8399,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "标识符前缀"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קידומת מזהה"
           }
         }
       }
@@ -7693,6 +8477,12 @@
             "state" : "translated",
             "value" : "标识符"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מזהים"
+          }
         }
       }
     },
@@ -7746,6 +8536,12 @@
             "state" : "translated",
             "value" : "idevice"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "idevice"
+          }
         }
       }
     },
@@ -7792,6 +8588,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "此安装方式仅适用于高级用户！\n\n需要VPN和来自电脑的配对文件。\n\n建议您返回服务器安装方式。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שיטת ההתקנה הזו מיועדת למשתמשים מתקדמים בלבד!\n\nהיא דורשת VPN וקובץ זיווג ממחשב.\n\nמומלץ לחזור לשיטת ההתקנה דרך השרת."
           }
         }
       }
@@ -7851,6 +8653,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "请在GitHub中报告错误。提交issue时请附上详细的信息。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אם יש בעיה באפליקציה, דווח עליה דרך מאגר GitHub. בדיווח כלול מידע מפורט."
           }
         }
       }
@@ -7942,6 +8750,12 @@
             "state" : "translated",
             "value" : "导入"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ייבוא"
+          }
         }
       }
     },
@@ -8012,6 +8826,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "导入证书文件"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ייבוא קובץ תעודה"
           }
         }
       }
@@ -8085,6 +8905,12 @@
             "state" : "translated",
             "value" : "从文件导入"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ייבוא מקבצים"
+          }
         }
       }
     },
@@ -8157,6 +8983,12 @@
             "state" : "translated",
             "value" : "从链接导入"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ייבוא מכתובת"
+          }
         }
       }
     },
@@ -8227,6 +9059,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "导入配对文件"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ייבוא קובץ זיווג"
           }
         }
       }
@@ -8299,6 +9137,12 @@
             "state" : "translated",
             "value" : "导入描述文件"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ייבוא קובץ Provisioning"
+          }
         }
       }
     },
@@ -8369,6 +9213,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已导入"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "יובאו"
+          }
+        }
+      }
+    },
+    "Imported Apps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imported Apps"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפליקציות שיובאו"
           }
         }
       }
@@ -8441,6 +9308,12 @@
             "state" : "translated",
             "value" : "内容"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מידע"
+          }
         }
       }
     },
@@ -8488,6 +9361,12 @@
             "state" : "translated",
             "value" : "内容"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מידע"
+          }
         }
       }
     },
@@ -8528,6 +9407,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "注入到扩展"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הזרקה להרחבות"
           }
         }
       }
@@ -8594,6 +9479,12 @@
             "state" : "translated",
             "value" : "注入目录"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תיקיית הזרקה"
+          }
         }
       }
     },
@@ -8658,6 +9549,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "注入路径"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נתיב הזרקה"
           }
         }
       }
@@ -8748,6 +9645,12 @@
             "state" : "translated",
             "value" : "安装"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקן"
+          }
         }
       }
     },
@@ -8801,6 +9704,12 @@
             "state" : "translated",
             "value" : "签名后安装"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקן לאחר החתימה"
+          }
         }
       }
     },
@@ -8817,6 +9726,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zainstaluj bieżącą wersję"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקן את הגרסה הנוכחית"
           }
         }
       }
@@ -8876,6 +9791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "安装"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקנה"
           }
         }
       }
@@ -8948,6 +9869,12 @@
             "state" : "translated",
             "value" : "安装类型"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סוג התקנה"
+          }
         }
       }
     },
@@ -9006,6 +9933,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在安装"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתקין"
+          }
+        }
+      }
+    },
+    "iOS 27 detected" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS 27 detected"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "זוהה iOS 27"
           }
         }
       }
@@ -9077,6 +10027,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iPad全屏"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מסך מלא באייפד"
           }
         }
       }
@@ -9156,6 +10112,12 @@
             "state" : "translated",
             "value" : "iTunes文件共享"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שיתוף קבצים ב-iTunes"
+          }
         }
       }
     },
@@ -9208,6 +10170,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "加入我们的Discord"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הצטרף אלינו בדיסקורד"
           }
         }
       }
@@ -9268,6 +10236,12 @@
             "state" : "translated",
             "value" : "学习如何设置仓库"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "למד איך להקים מאגר…"
+          }
         }
       }
     },
@@ -9296,6 +10270,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Daha Az"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פחות"
           }
         }
       }
@@ -9381,6 +10361,12 @@
             "state" : "translated",
             "value" : "资源库"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ספרייה"
+          }
         }
       }
     },
@@ -9452,6 +10438,12 @@
             "state" : "translated",
             "value" : "资源库元素外观"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מראה פריטי הספרייה"
+          }
         }
       }
     },
@@ -9505,6 +10497,12 @@
             "state" : "translated",
             "value" : "明亮"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בהיר"
+          }
         }
       }
     },
@@ -9515,6 +10513,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Merge Entitlements"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מיזוג הרשאות"
           }
         }
       }
@@ -9588,6 +10592,12 @@
             "state" : "translated",
             "value" : "最低版本要求"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "דרישה מינימלית"
+          }
         }
       }
     },
@@ -9658,6 +10668,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "杂项"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שונות"
           }
         }
       }
@@ -9730,6 +10746,12 @@
             "state" : "translated",
             "value" : "自定义"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שנה"
+          }
         }
       }
     },
@@ -9776,6 +10798,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更多"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עוד"
           }
         }
       }
@@ -9860,6 +10888,29 @@
             "state" : "translated",
             "value" : "名称"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שם"
+          }
+        }
+      }
+    },
+    "Network Cache" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Network Cache"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מטמון רשת"
+          }
         }
       }
     },
@@ -9930,6 +10981,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加新内容"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חדש"
           }
         }
       }
@@ -10020,6 +11077,12 @@
             "state" : "translated",
             "value" : "新证书"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תעודה חדשה"
+          }
         }
       }
     },
@@ -10092,6 +11155,12 @@
             "state" : "translated",
             "value" : "昵称（可选）"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כינוי (לא חובה)"
+          }
         }
       }
     },
@@ -10150,6 +11219,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "无已安装的应用"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין אפליקציות"
           }
         }
       }
@@ -10222,6 +11297,12 @@
             "state" : "translated",
             "value" : "无已安装的证书"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין תעודה"
+          }
         }
       }
     },
@@ -10281,6 +11362,12 @@
             "state" : "translated",
             "value" : "无已安装的证书"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין תעודות"
+          }
         }
       }
     },
@@ -10327,6 +11414,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "无已安装的授权。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין הרשאות ברשימה."
           }
         }
       }
@@ -10393,6 +11486,12 @@
             "state" : "translated",
             "value" : "未选择文件。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא נבחרו קבצים."
+          }
         }
       }
     },
@@ -10452,6 +11551,12 @@
             "state" : "translated",
             "value" : "未找到框架或插件。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא נמצאו פריימוורקים או תוספים."
+          }
         }
       }
     },
@@ -10510,6 +11615,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未找到图标。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא נמצאו אייקונים."
           }
         }
       }
@@ -10582,6 +11693,12 @@
             "state" : "translated",
             "value" : "未找到配对文件，请导入。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא נמצא קובץ זיווג. ייבא אותו."
+          }
         }
       }
     },
@@ -10628,6 +11745,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未列出私有权限。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין הרשאות פרטיות ברשימה."
           }
         }
       }
@@ -10688,6 +11811,12 @@
             "state" : "translated",
             "value" : "无已导入的仓库"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין מאגרים"
+          }
         }
       }
     },
@@ -10734,6 +11863,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "没有可复制的软件源"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין מאגרים להעתקה"
           }
         }
       }
@@ -10793,6 +11928,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "空"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ללא"
           }
         }
       }
@@ -10883,6 +12024,12 @@
             "state" : "translated",
             "value" : "OK"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אישור"
+          }
         }
       }
     },
@@ -10953,6 +12100,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "只使用本地地址"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "השתמש בכתובת localhost בלבד"
           }
         }
       }
@@ -11025,6 +12178,12 @@
             "state" : "translated",
             "value" : "打开"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתח"
+          }
         }
       }
     },
@@ -11083,6 +12242,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "开启一个[issue](https://github.com/khcrysalis/Feather/issues)"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתח [issue](https://github.com/khcrysalis/Feather/issues) ב-GitHub אם אתה רוצה שהמאגר שלך יופיע ברשימת המומלצים."
           }
         }
       }
@@ -11155,6 +12320,12 @@
             "state" : "translated",
             "value" : "打开归档目录"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתח ארכיונים"
+          }
         }
       }
     },
@@ -11226,6 +12397,12 @@
             "state" : "translated",
             "value" : "打开证书目录"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתח תעודות"
+          }
         }
       }
     },
@@ -11296,6 +12473,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打开文档目录"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתח מסמכים"
           }
         }
       }
@@ -11386,6 +12569,12 @@
             "state" : "translated",
             "value" : "在“文件”中打开"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתח בקבצים"
+          }
         }
       }
     },
@@ -11444,6 +12633,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打包"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אורז"
           }
         }
       }
@@ -11515,6 +12710,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "配对文件指南"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מדריך קובץ זיווג"
           }
         }
       }
@@ -11605,6 +12806,12 @@
             "state" : "translated",
             "value" : "密码"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סיסמה"
+          }
         }
       }
     },
@@ -11651,6 +12858,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "权限"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הרשאות"
           }
         }
       }
@@ -11722,6 +12935,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "平台"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פלטפורמה"
           }
         }
       }
@@ -11813,6 +13032,12 @@
             "state" : "translated",
             "value" : "请检查密码并重试。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בדוק את הסיסמה ונסה שוב."
+          }
         }
       }
     },
@@ -11884,6 +13109,12 @@
             "state" : "translated",
             "value" : "请打开设置并导入可用的证书"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היכנס להגדרות וייבא תעודה תקינה"
+          }
         }
       }
     },
@@ -11942,6 +13173,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "签名后配置"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אחרי החתימה"
           }
         }
       }
@@ -12020,6 +13257,12 @@
             "state" : "translated",
             "value" : "PPQ保护"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגנת PPQ"
+          }
         }
       }
     },
@@ -12066,6 +13309,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PPQ检查"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בדיקת PPQ"
           }
         }
       }
@@ -12139,6 +13388,12 @@
             "state" : "translated",
             "value" : "先前版本"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גרסאות קודמות"
+          }
         }
       }
     },
@@ -12191,6 +13446,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pro Motion"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProMotion"
           }
         }
       }
@@ -12250,6 +13511,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "继续"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "המשך"
           }
         }
       }
@@ -12329,6 +13596,12 @@
             "state" : "translated",
             "value" : "属性"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מאפיינים"
+          }
         }
       }
     },
@@ -12399,6 +13672,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保护"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגנה"
           }
         }
       }
@@ -12471,6 +13750,12 @@
             "state" : "translated",
             "value" : "描述文件对应所有设备"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provision לכל המכשירים"
+          }
         }
       }
     },
@@ -12541,6 +13826,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "描述文件对应设备"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מכשירים רשומים"
           }
         }
       }
@@ -12613,6 +13904,12 @@
             "state" : "translated",
             "value" : "重签名"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חתימה מחדש"
+          }
         }
       }
     },
@@ -12671,6 +13968,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "准备"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מוכן"
           }
         }
       }
@@ -12743,6 +14046,12 @@
             "state" : "translated",
             "value" : "删除"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסרה"
+          }
         }
       }
     },
@@ -12813,6 +14122,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "获取beta版来去除这些提示！"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסר התראות מעצבנות כאלה אחרי קבלת גישה לבטא!"
           }
         }
       }
@@ -12891,6 +14206,12 @@
             "state" : "translated",
             "value" : "移除描述文件"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסר Provisioning"
+          }
         }
       }
     },
@@ -12961,6 +14282,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "移除这项警告"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסר את ההתראה"
           }
         }
       }
@@ -13039,6 +14366,12 @@
             "state" : "translated",
             "value" : "移除URL Scheme"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסר URL Scheme"
+          }
         }
       }
     },
@@ -13110,6 +14443,12 @@
             "state" : "translated",
             "value" : "移除Watch占位符"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסר מציין מקום של Watch"
+          }
         }
       }
     },
@@ -13162,6 +14501,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "移除描述文件后，签名时就不会将其嵌入到App中，从而防止被检测到。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסרת קובץ ה-Provisioning תמנע הטמעה של קובץ mobileprovision בתוך האפליקציה בזמן החתימה, כדי לצמצם זיהוי."
           }
         }
       }
@@ -13221,6 +14566,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用ElleKit替换Substrate"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "החלף את Substrate ב-ElleKit"
           }
         }
       }
@@ -13299,6 +14650,12 @@
             "state" : "translated",
             "value" : "替换"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "החלפה"
+          }
         }
       }
     },
@@ -13370,6 +14727,12 @@
             "state" : "translated",
             "value" : "仓库"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מאגרים"
+          }
         }
       }
     },
@@ -13428,6 +14791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已经添加了这个仓库。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "המאגר כבר נוסף."
           }
         }
       }
@@ -13518,6 +14887,12 @@
             "state" : "translated",
             "value" : "重置"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "איפוס"
+          }
         }
       }
     },
@@ -13576,6 +14951,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重置所有内容"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס הכל"
           }
         }
       }
@@ -13636,6 +15017,12 @@
             "state" : "translated",
             "value" : "重置证书"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס תעודות"
+          }
         }
       }
     },
@@ -13694,6 +15081,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重置导入的应用"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס אפליקציות שיובאו"
           }
         }
       }
@@ -13754,6 +15147,12 @@
             "state" : "translated",
             "value" : "重置网络缓存"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס מטמון רשת"
+          }
         }
       }
     },
@@ -13812,6 +15211,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重置设置"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס הגדרות"
           }
         }
       }
@@ -13872,6 +15277,12 @@
             "state" : "translated",
             "value" : "重置已签名的应用"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס אפליקציות חתומות"
+          }
         }
       }
     },
@@ -13930,6 +15341,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重置软件源"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס מאגרים"
           }
         }
       }
@@ -13990,6 +15407,12 @@
             "state" : "translated",
             "value" : "重置软件源、证书、应用和一般内容与设置。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס את מאגרי האפליקציה, התעודות, האפליקציות והתוכן הכללי."
+          }
         }
       }
     },
@@ -14048,6 +15471,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重置工作缓存"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפס מטמון עבודה"
           }
         }
       }
@@ -14120,6 +15549,12 @@
             "state" : "translated",
             "value" : "重置心跳检测   "
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעל מחדש את Heartbeat"
+          }
         }
       }
     },
@@ -14191,6 +15626,12 @@
             "state" : "translated",
             "value" : "需要重启"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נדרשת הפעלה מחדש"
+          }
         }
       }
     },
@@ -14237,6 +15678,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已撤销"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בוטלה"
           }
         }
       }
@@ -14321,6 +15768,12 @@
             "state" : "translated",
             "value" : "保存"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שמור"
+          }
         }
       }
     },
@@ -14367,6 +15820,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "截屏"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "צילומי מסך"
           }
         }
       }
@@ -14440,6 +15899,12 @@
             "state" : "translated",
             "value" : "显示软件源中的所有应用"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ראה את כל האפליקציות מהמאגרים שלך"
+          }
         }
       }
     },
@@ -14510,6 +15975,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你应该已经设置好配对文件了！"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נראה שהשגת את קובץ הזיווג שלך!"
           }
         }
       }
@@ -14583,6 +16054,12 @@
             "state" : "translated",
             "value" : "选择替换图标"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בחר אייקון חלופי"
+          }
         }
       }
     },
@@ -14655,6 +16132,12 @@
             "state" : "translated",
             "value" : "选择授权文件"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בחר קובץ הרשאות"
+          }
         }
       }
     },
@@ -14726,6 +16209,12 @@
             "state" : "translated",
             "value" : "半本地化"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מקומי חלקי"
+          }
         }
       }
     },
@@ -14784,6 +16273,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在发送元数据"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שולח Manifest"
           }
         }
       }
@@ -14844,6 +16339,12 @@
             "state" : "translated",
             "value" : "正在发送负载"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שולח נתונים"
+          }
         }
       }
     },
@@ -14903,64 +16404,11 @@
             "state" : "translated",
             "value" : "服务器"
           }
-        }
-      }
-    },
-    "Server (Recommended):\nUses a locally hosted server and itms-services:// to install applications.\n\nIDevice (advanced):\nUses a VPN and a pairing file. Writes to AFC and manually calls installd, while monitoring install progress by using a callback\nAdvantage: It is very reliable, does not need SSL certificates or a externally hosted server. Rather, works similarly to a computer." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Server (موصى به):\nيستخدم خادمًا محليًا و itms-services:// لتثبيت التطبيقات.\n\nIDevice (متقدم):\nيستخدم VPN وملف اقتران. يكتب إلى AFC ويستدعي installd يدويًا، مع مراقبة تقدم التثبيت عبر callback.\nالميزة: موثوق جدًا، ولا يحتاج إلى شهادات SSL أو خادم مستضاف خارجيًا، بل يعمل بطريقة مشابهة للكمبيوتر."
-          }
         },
-        "de" : {
+        "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Server (Empfohlen):\nVerwendet einen lokal gehosteten Server und itms-services://, um Apps zu installieren.\n\nIDevice (fortgeschritten):\nVerwendet ein VPN und eine Pairing-Datei. Verwendet AFC und ruft installd manuell auf, während der Installationsfortschritt über einen Callback überwacht wird.\nVorteil: Es ist sehr zuverlässig, benötigt keine SSL-Zertifikate oder extern gehostete Server."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Server (Recommended):\nUses a locally hosted server and itms-services:// to install applications.\n\nIDevice (advanced):\nUses a VPN and a pairing file. Writes to AFC and manually calls installd, while monitoring install progress by using a callback\nAdvantage: It is very reliable, does not need SSL certificates or a externally hosted server. Rather, works similarly to a computer."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Server (Consigliato):Utilizza un server ospitato localmente e itms-services:// per installare le applicazioni.iDevice (Avanzato):Utilizza una VPN e un file di abbinamento. Scrive tramite AFC e richiama manualmente installd, monitorando l’avanzamento dell’installazione tramite una callback.Vantaggi:È molto affidabile, non richiede certificati SSL né un server ospitato esternamente. Funziona in modo simile a un computer."
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "서버 (추천):\n로컬에 호스팅된 서버와 itms-services://를 사용하여 애플리케이션을 설치합니다.\n\nIDevice (고급):\nVPN과 페어링 파일을 사용합니다. AFC에 데이터를 기록하고 수동으로 installd를 호출하며, 콜백을 통해 설치 진행 상황을 모니터링합니다.\n장점: 매우 안정적이며, SSL 인증서나 외부 호스팅 서버가 필요하지 않습니다. 오히려 컴퓨터와 비슷한 방식으로 작동합니다."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Serwer (zalecane):\nUżywa lokalnie hostowanego serwera i itms-services:// do instalowania aplikacji.\n\nIDevice (zaawansowane):\nUżywa VPN i pliku parowania. Zapisuje do AFC i ręcznie wywołuje installd, monitorując postęp instalacji przez callback.\nZaleta: Jest bardzo niezawodny, nie wymaga certyfikatów SSL ani zewnętrznego serwera. Działa podobnie do komputera."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sunucu (Önerilen):\nUygulamaları yüklemek için yerel olarak barındırılan bir sunucu ve itms-services:// kullanır.\n\nIDevice (Gelişmiş):\nBir VPN ve eşleştirme dosyası kullanır. Kurulum AFC aracılığıyla gerçekleştirilir ve ilerleme izlenebilir.\nAvantajı: Çok güvenilirdir, SSL sertifikalarına veya harici olarak barındırılan bir sunucuya ihtiyaç duymaz. Aksine, bir bilgisayara benzer şekilde çalışır."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Máy chủ (Khuyến nghị):\nSử dụng máy chủ lưu trữ cục bộ và itms-services:// để cài đặt ứng dụng.\n\nIDevice (nâng cao):\nSử dụng VPN và tệp ghép nối. Ghi vào AFC và gọi installd theo cách thủ công, đồng thời theo dõi tiến trình cài đặt bằng cách sử dụng lệnh gọi lại\nƯu điểm: Rất đáng tin cậy, không cần chứng chỉ SSL hoặc máy chủ lưu trữ bên ngoài. Thay vào đó, hoạt động tương tự như máy tính."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "服务器（推荐）：\n使用本地托管的服务器和itms-services://来安装应用。\n\nIDevice（高级）：\n使用VPN和配对文件。写入AFC并手动调用installd，使用回调检测安装进度。\n优点：非常稳定，不需要SSL证书或设备外托管的服务器，而是在本地进行模拟。"
+            "value" : "שרת"
           }
         }
       }
@@ -15033,6 +16481,77 @@
             "state" : "translated",
             "value" : "服务器与SSL"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שרת ו-SSL"
+          }
+        }
+      }
+    },
+    "Server (Recommended):\nUses a locally hosted server and itms-services:// to install applications.\n\nIDevice (advanced):\nUses a VPN and a pairing file. Writes to AFC and manually calls installd, while monitoring install progress by using a callback\nAdvantage: It is very reliable, does not need SSL certificates or a externally hosted server. Rather, works similarly to a computer." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server (موصى به):\nيستخدم خادمًا محليًا و itms-services:// لتثبيت التطبيقات.\n\nIDevice (متقدم):\nيستخدم VPN وملف اقتران. يكتب إلى AFC ويستدعي installd يدويًا، مع مراقبة تقدم التثبيت عبر callback.\nالميزة: موثوق جدًا، ولا يحتاج إلى شهادات SSL أو خادم مستضاف خارجيًا، بل يعمل بطريقة مشابهة للكمبيوتر."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server (Empfohlen):\nVerwendet einen lokal gehosteten Server und itms-services://, um Apps zu installieren.\n\nIDevice (fortgeschritten):\nVerwendet ein VPN und eine Pairing-Datei. Verwendet AFC und ruft installd manuell auf, während der Installationsfortschritt über einen Callback überwacht wird.\nVorteil: Es ist sehr zuverlässig, benötigt keine SSL-Zertifikate oder extern gehostete Server."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server (Recommended):\nUses a locally hosted server and itms-services:// to install applications.\n\nIDevice (advanced):\nUses a VPN and a pairing file. Writes to AFC and manually calls installd, while monitoring install progress by using a callback\nAdvantage: It is very reliable, does not need SSL certificates or a externally hosted server. Rather, works similarly to a computer."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server (Consigliato):Utilizza un server ospitato localmente e itms-services:// per installare le applicazioni.iDevice (Avanzato):Utilizza una VPN e un file di abbinamento. Scrive tramite AFC e richiama manualmente installd, monitorando l’avanzamento dell’installazione tramite una callback.Vantaggi:È molto affidabile, non richiede certificati SSL né un server ospitato esternamente. Funziona in modo simile a un computer."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "서버 (추천):\n로컬에 호스팅된 서버와 itms-services://를 사용하여 애플리케이션을 설치합니다.\n\nIDevice (고급):\nVPN과 페어링 파일을 사용합니다. AFC에 데이터를 기록하고 수동으로 installd를 호출하며, 콜백을 통해 설치 진행 상황을 모니터링합니다.\n장점: 매우 안정적이며, SSL 인증서나 외부 호스팅 서버가 필요하지 않습니다. 오히려 컴퓨터와 비슷한 방식으로 작동합니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serwer (zalecane):\nUżywa lokalnie hostowanego serwera i itms-services:// do instalowania aplikacji.\n\nIDevice (zaawansowane):\nUżywa VPN i pliku parowania. Zapisuje do AFC i ręcznie wywołuje installd, monitorując postęp instalacji przez callback.\nZaleta: Jest bardzo niezawodny, nie wymaga certyfikatów SSL ani zewnętrznego serwera. Działa podobnie do komputera."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunucu (Önerilen):\nUygulamaları yüklemek için yerel olarak barındırılan bir sunucu ve itms-services:// kullanır.\n\nIDevice (Gelişmiş):\nBir VPN ve eşleştirme dosyası kullanır. Kurulum AFC aracılığıyla gerçekleştirilir ve ilerleme izlenebilir.\nAvantajı: Çok güvenilirdir, SSL sertifikalarına veya harici olarak barındırılan bir sunucuya ihtiyaç duymaz. Aksine, bir bilgisayara benzer şekilde çalışır."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy chủ (Khuyến nghị):\nSử dụng máy chủ lưu trữ cục bộ và itms-services:// để cài đặt ứng dụng.\n\nIDevice (nâng cao):\nSử dụng VPN và tệp ghép nối. Ghi vào AFC và gọi installd theo cách thủ công, đồng thời theo dõi tiến trình cài đặt bằng cách sử dụng lệnh gọi lại\nƯu điểm: Rất đáng tin cậy, không cần chứng chỉ SSL hoặc máy chủ lưu trữ bên ngoài. Thay vào đó, hoạt động tương tự như máy tính."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "服务器（推荐）：\n使用本地托管的服务器和itms-services://来安装应用。\n\nIDevice（高级）：\n使用VPN和配对文件。写入AFC并手动调用installd，使用回调检测安装进度。\n优点：非常稳定，不需要SSL证书或设备外托管的服务器，而是在本地进行模拟。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שרת (מומלץ):\nמשתמש בשרת מקומי וב-itms-services:// כדי להתקין אפליקציות.\n\nIDevice (מתקדם):\nמשתמש ב-VPN ובקובץ זיווג. כותב ל-AFC וקורא ל-installd ידנית, ועוקב אחרי ההתקנה בעזרת callback.\nיתרון: אמין מאוד, לא צריך תעודות SSL או שרת חיצוני, ופועל בדומה למחשב."
+          }
         }
       }
     },
@@ -15091,6 +16610,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "服务器类型"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סוג שרת"
           }
         }
       }
@@ -15176,6 +16701,12 @@
             "state" : "translated",
             "value" : "设置"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגדרות"
+          }
         }
       }
     },
@@ -15248,6 +16779,12 @@
             "state" : "translated",
             "value" : "导出时显示共享菜单"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הצג חלון שיתוף בעת ייצוא"
+          }
         }
       }
     },
@@ -15318,6 +16855,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "支持我们"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תמוך בנו"
           }
         }
       }
@@ -15390,6 +16933,12 @@
             "state" : "translated",
             "value" : "捐赠来支持我们！如果你不能捐赠，请帮我们多多宣传！"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תמוך בנו בתרומה! אם אי אפשר לתרום, גם סיפור לחברים עוזר!"
+          }
         }
       }
     },
@@ -15461,6 +17010,12 @@
             "state" : "translated",
             "value" : "签名"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חתום"
+          }
         }
       }
     },
@@ -15531,6 +17086,46 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已签名"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חתום"
+          }
+        }
+      }
+    },
+    "Signed and imported apps are stored inside this app and take up the most space. Delete what you no longer need to free up storage." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signed and imported apps are stored inside this app and take up the most space. Delete what you no longer need to free up storage."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפליקציות חתומות ואפליקציות שיובאו נשמרות בתוך האפליקציה ותופסות הכי הרבה מקום. מחק מה שלא צריך כדי לפנות מקום."
+          }
+        }
+      }
+    },
+    "Signed Apps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signed Apps"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפליקציות חתומות"
           }
         }
       }
@@ -15609,6 +17204,12 @@
             "state" : "translated",
             "value" : "签名"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חתימה"
+          }
         }
       }
     },
@@ -15686,6 +17287,12 @@
             "state" : "translated",
             "value" : "签名选项"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפשרויות חתימה"
+          }
         }
       }
     },
@@ -15745,6 +17352,12 @@
             "state" : "translated",
             "value" : "签名类型"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סוג חתימה"
+          }
         }
       }
     },
@@ -15792,6 +17405,12 @@
             "state" : "translated",
             "value" : "大小"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גודל"
+          }
         }
       }
     },
@@ -15838,6 +17457,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "软件源"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מאגר"
           }
         }
       }
@@ -15909,6 +17534,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "软件源链接"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כתובת מאגר"
           }
         }
       }
@@ -15994,6 +17625,12 @@
             "state" : "translated",
             "value" : "软件源"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מאגרים"
+          }
         }
       }
     },
@@ -16040,6 +17677,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "软件源已复制到剪贴板"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "המאגרים הועתקו ללוח"
           }
         }
       }
@@ -16099,6 +17742,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更快"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מהירות"
           }
         }
       }
@@ -16189,6 +17838,12 @@
             "state" : "translated",
             "value" : "捐赠者"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תורמים"
+          }
         }
       }
     },
@@ -16260,6 +17915,12 @@
             "state" : "translated",
             "value" : "SSL证书"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תעודות SSL"
+          }
         }
       }
     },
@@ -16330,6 +17991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "标准"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רגיל"
           }
         }
       }
@@ -16408,6 +18075,29 @@
             "state" : "translated",
             "value" : "开始签名"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התחל חתימה"
+          }
+        }
+      }
+    },
+    "Storage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Storage"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אחסון"
+          }
         }
       }
     },
@@ -16479,6 +18169,12 @@
             "state" : "translated",
             "value" : "商店元素外观"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מראה פריטי החנות"
+          }
         }
       }
     },
@@ -16549,6 +18245,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "字符串"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מחרוזת"
           }
         }
       }
@@ -16639,6 +18341,12 @@
             "state" : "translated",
             "value" : "提交反馈"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שלח משוב"
+          }
         }
       }
     },
@@ -16710,6 +18418,12 @@
             "state" : "translated",
             "value" : "支持通过KravaSign/MapleSign和ESign导入。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תומך בייבוא מ-KravaSign/MapleSign ו-ESign."
+          }
         }
       }
     },
@@ -16756,6 +18470,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "切换回去"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חזור"
+          }
+        }
+      }
+    },
+    "Switch Now" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Now"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עבור עכשיו"
           }
         }
       }
@@ -16828,6 +18565,12 @@
             "state" : "translated",
             "value" : "团队标识符"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מזהי צוות"
+          }
         }
       }
     },
@@ -16898,6 +18641,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "团队名"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שם צוות"
           }
         }
       }
@@ -16970,6 +18719,29 @@
             "state" : "translated",
             "value" : "心跳检测已在后台启用，并将在此App重启或被唤醒时重启。如果下面的状态灯正在闪动则为正常。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ה-Heartbeat פועל ברקע ויופעל מחדש כשהאפליקציה נפתחת שוב. אם המצב למטה פועם, הכל תקין."
+          }
+        }
+      }
+    },
+    "The old install method no longer works on iOS 27. Switch to the local install method: Settings > Installation > idevice." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The old install method no longer works on iOS 27. Switch to the local install method: Settings > Installation > idevice."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שיטת ההתקנה הישנה כבר לא עובדת ב-iOS 27. עוברים להתקנה מקומית: הגדרות > התקנה > idevice."
+          }
         }
       }
     },
@@ -17029,6 +18801,12 @@
             "state" : "translated",
             "value" : "仅支持AltStore Repo。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נתמכים רק מאגרי AltStore."
+          }
         }
       }
     },
@@ -17087,6 +18865,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "主题"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ערכת נושא"
           }
         }
       }
@@ -17159,6 +18943,12 @@
             "state" : "translated",
             "value" : "这些改动需要重启应用。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "השינויים דורשים הפעלה מחדש של האפליקציה"
+          }
         }
       }
     },
@@ -17217,6 +19007,12 @@
             "state" : "translated",
             "value" : "操作无法撤销，确定继续？"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אי אפשר לבטל פעולה זו. להמשיך?"
+          }
         }
       }
     },
@@ -17263,6 +19059,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "这些选项设置在为应用签名时自动替换包ID/显示名称的规则。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מאפשר להגדיר כללים להחלפה אוטומטית של Bundle ID או שם תצוגה בזמן החתימה."
           }
         }
       }
@@ -17323,6 +19125,12 @@
             "state" : "translated",
             "value" : "为此应用启用Liquid Glass。需要重启应用。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מפעיל Liquid Glass לאפליקציה הזו. נדרשת הפעלה מחדש."
+          }
         }
       }
     },
@@ -17382,6 +19190,12 @@
             "state" : "translated",
             "value" : "此选项强制为应用启用iOS 26的Liquid Glass。由于使用的框架不同，此选项不一定有效果。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפשרות זו מנסה להמיר אפליקציות לעיצוב Liquid Glass החדש של iOS 26. ייתכן שלא תעבוד בכל אפליקציה בגלל הבדלי פריימוורקים."
+          }
         }
       }
     },
@@ -17392,6 +19206,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "This option merges entitlements with the embedded entitlements from the app you're signing."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפשרות זו ממזגת הרשאות עם ההרשאות המובנות באפליקציה שאתה חותם."
           }
         }
       }
@@ -17452,6 +19272,12 @@
             "state" : "translated",
             "value" : "在签名后删除导入的应用来节省空间。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "האפליקציה שיובאה תימחק אחרי החתימה כדי לחסוך מקום."
+          }
         }
       }
     },
@@ -17498,6 +19324,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "彩色图标"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אייקונים בגוון"
           }
         }
       }
@@ -17570,6 +19402,29 @@
             "state" : "translated",
             "value" : "启用该选项会在导出文件时显示共享菜单。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעלת האפשרות תציג חלון שיתוף אחרי הייצוא לקבצים."
+          }
+        }
+      }
+    },
+    "Total" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Total"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סה״כ"
+          }
         }
       }
     },
@@ -17641,6 +19496,12 @@
             "state" : "translated",
             "value" : "隧道&配对"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מנהרה וזיווג"
+          }
         }
       }
     },
@@ -17706,6 +19567,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "插件"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טוויקים"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סוג"
           }
         }
       }
@@ -17796,6 +19680,29 @@
             "state" : "translated",
             "value" : "未知"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא ידוע"
+          }
+        }
+      }
+    },
+    "Unsigned" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unsigned"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא חתום"
+          }
         }
       }
     },
@@ -17813,6 +19720,12 @@
             "state" : "translated",
             "value" : "Aktualizuj"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדכון"
+          }
         }
       }
     },
@@ -17829,6 +19742,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dostępna aktualizacja"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "יש עדכון"
           }
         }
       }
@@ -17901,6 +19820,12 @@
             "state" : "translated",
             "value" : "更新SSL证书"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדכן תעודות SSL"
+          }
         }
       }
     },
@@ -17947,6 +19872,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已更新"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עודכן"
           }
         }
       }
@@ -18000,6 +19931,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "网址"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כתובת"
+          }
+        }
+      }
+    },
+    "used by this app" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "used by this app"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בשימוש האפליקציה"
           }
         }
       }
@@ -18059,6 +20013,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "值"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ערך"
           }
         }
       }
@@ -18143,6 +20103,12 @@
             "state" : "translated",
             "value" : "版本"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גרסה"
+          }
         }
       }
     },
@@ -18191,6 +20157,12 @@
             "state" : "translated",
             "value" : "版本%@"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גרסה %@"
+          }
         }
       }
     },
@@ -18237,6 +20209,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "版本历史"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היסטוריית גרסאות"
           }
         }
       }
@@ -18310,6 +20288,12 @@
             "state" : "translated",
             "value" : "查看授权"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הצג הרשאות"
+          }
         }
       }
     },
@@ -18381,6 +20365,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "查看捐赠者"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בקר ב-Patreon"
           }
         }
       }
@@ -18454,6 +20444,12 @@
             "state" : "translated",
             "value" : "访问网站"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בקר באתר"
+          }
         }
       }
     },
@@ -18500,6 +20496,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更新内容"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מה חדש"
+          }
+        }
+      }
+    },
+    "Work Cache" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Work Cache"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מטמון עבודה"
           }
         }
       }
@@ -18566,6 +20585,12 @@
             "state" : "translated",
             "value" : "不能用‘%@’更新自己，请使用其他工具更新。"
           }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אי אפשר לעדכן את ‘%@‘ באמצעות עצמה. השתמש בכלי אחר לעדכון."
+          }
         }
       }
     },
@@ -18624,6 +20649,89 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "配对文件不可用并且与设备不匹配，请导入可用的的配置文件。"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קובץ הזיווג שלך לא תקין ולא מתאים למכשיר. ייבא קובץ זיווג תקין."
+          }
+        }
+      }
+    },
+    "💜 This couldn't of been done without my sponsors!" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 هذا لم يكن ليتحقق لولا داعمونا!"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜Nebylo by to možné bez mých sponzorů!"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 Ohne meine Sponsoren wäre das alles nicht möglich!"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 This couldn't of been done without my sponsors!"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 Ini tidak akan bisa dilakukan tanpa sponsor saya!"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 Questo non era stato possibile creare senza i miei sostenitori!"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 후원자분들이 아니었다면 이 일을 해낼 수 없었을 거예요!"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 To nie byłoby możliwe bez moich sponsorów!"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 Sponsorlarım olmadan başarılamazdı!"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 Điều này không thể thực hiện được nếu không có các nhà tài trợ của tôi!"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜感谢捐赠者们的贡献与一路以来的支持！"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 אי אפשר היה לעשות את זה בלי התורמים שלי!"
           }
         }
       }

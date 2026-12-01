@@ -59,7 +59,9 @@ struct InstallPreviewView: View {
 			SafariRepresentableView(url: installer.pageEndpoint).ignoresSafeArea()
 		}
 		.onReceive(viewModel.$status) { newStatus in
-			_log.append(InstallLogEntry(date: Date(), text: viewModel.statusLabel))
+			DispatchQueue.main.async {
+				_log.append(InstallLogEntry(date: Date(), text: viewModel.statusLabel))
+			}
 			if _installationMethod == 0 {
 				if case .ready = newStatus {
 					if _serverMethod == 0 {

@@ -141,6 +141,13 @@ struct InstallPreviewView: View {
 	}
 	
 	private func _install() {
+		if _installationMethod == 1 && !PairingPrompt.hasPairingFile {
+			dismiss()
+			DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+				PairingPrompt.presentMissing()
+			}
+			return
+		}
 		guard isSharing || app.identifier != Bundle.main.bundleIdentifier! || _installationMethod == 1 else {
 			UIAlertController.showAlertWithOk(
 				title: .localized("Install"),

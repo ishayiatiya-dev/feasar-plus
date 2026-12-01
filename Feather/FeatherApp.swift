@@ -70,7 +70,13 @@ struct FeatherApp: App {
 			message: .localized("The old install method no longer works on iOS 27. Switch to the local install method: Settings > Installation > idevice."),
 			actions: [
 				UIAlertAction(title: .localized("Switch Now"), style: .default) { _ in
-					UserDefaults.standard.set(1, forKey: "Feather.installationMethod")
+					if PairingPrompt.hasPairingFile {
+						UserDefaults.standard.set(1, forKey: "Feather.installationMethod")
+					} else {
+						PairingPrompt.presentMissing(offerServerMethod: false) {
+							UserDefaults.standard.set(1, forKey: "Feather.installationMethod")
+						}
+					}
 				}
 			]
 		)

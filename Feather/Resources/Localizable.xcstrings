@@ -11804,6 +11804,23 @@
         }
       }
     },
+    "No pairing file yet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No pairing file yet"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדיין אין קובץ צימוד"
+          }
+        }
+      }
+    },
     "No Privacy Permissions listed." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -19504,6 +19521,23 @@
         }
       }
     },
+    "To install without a computer, the app needs a pairing file once. If you used the original Feather, pick its file in Files: On My iPhone > Feather > pairingFile.plist. Otherwise open the guide to create one on your phone." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To install without a computer, the app needs a pairing file once. If you used the original Feather, pick its file in Files: On My iPhone > Feather > pairingFile.plist. Otherwise open the guide to create one on your phone."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כדי להתקין בלי מחשב, האפליקציה צריכה קובץ צימוד (pairing file) פעם אחת. אם השתמשת ב-Feather המקורי, בחר את הקובץ שלו ב'קבצים': ב-iPhone שלי > Feather > pairingFile.plist. אחרת פתח את המדריך כדי ליצור אחד בטלפון עצמו."
+          }
+        }
+      }
+    },
     "Toggling show sheet will present a share sheet after exporting to your files." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -20107,6 +20141,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כתובת"
+          }
+        }
+      }
+    },
+    "Use Server Method" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use Server Method"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "השתמש בשיטת Server"
           }
         }
       }

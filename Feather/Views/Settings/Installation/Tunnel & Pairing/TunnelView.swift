@@ -58,7 +58,7 @@ struct TunnelView: View {
 			
 			NBSection(.localized("Help")) {
 				Button(.localized("Pairing File Guide"), systemImage: "questionmark.circle") {
-					UIApplication.open("https://github.com/claration/Impactor#pairing-file")
+					UIApplication.open("https://github.com/StikDebug/StikDebug/blob/main/PAIRING.md")
 				}
 				if isLocalDevVpnAvailable {
 					Button(.localized("Connect to LocalDevVPN"), systemImage: "link") {

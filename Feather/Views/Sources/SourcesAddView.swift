@@ -19,47 +19,8 @@ struct SourcesAddView: View {
 
 	private let _dataService = NBFetchService()
 	
-	@State private var _filteredRecommendedSourcesData: [(url: URL, data: ASRepository)] = []
-	private func _refreshFilteredRecommendedSourcesData() {
-		let filtered = recommendedSourcesData
-			.filter { (url, data) in
-				let id = data.id ?? url.absoluteString
-				return !Storage.shared.sourceExists(id)
-			}
-			.sorted { lhs, rhs in
-				let lhsName = lhs.data.name ?? ""
-				let rhsName = rhs.data.name ?? ""
-				return lhsName.localizedCaseInsensitiveCompare(rhsName) == .orderedAscending
-			}
-		_filteredRecommendedSourcesData = filtered
-	}
-	
-	@State var recommendedSourcesData: [(url: URL, data: ASRepository)] = []
-	let recommendedSources: [URL] = [
-		"https://raw.githubusercontent.com/claration/Feather/refs/heads/main/app-repo.json",
-		"https://raw.githubusercontent.com/Aidoku/Aidoku/altstore/apps.json",
-		"https://github.com/chachillie/Flycast-iOS/raw/main/flycast-ios.json",
-		"https://xitrix.github.io/iTorrent/AltStore.json",
-		"https://altstore.oatmealdome.me/",
-		"https://raw.githubusercontent.com/LiveContainer/LiveContainer/refs/heads/main/apps.json",
-		"https://pokemmo.com/altstore",
-		"https://provenance-emu.com/apps.json",
-		"https://community-apps.sidestore.io/sidecommunity.json",
-		"https://alt.getutm.app",
-		"https://raw.githubusercontent.com/paigely/Navic/refs/heads/master/app-repo.json",
-		"https://stikdebug.xyz/index.json",
-		"https://apps.manicemu.site/altstore",
-		"https://alt.crystall1ne.dev",
-		"https://mikevillarroel.github.io/mikebuilds-source/originals.json",
-		"https://cdn.altstore.io/file/altstore/apps.json",
-		"https://wuxu1.github.io/wuxu-complete.json",
-		"https://theodyssey.dev/altstore/odysseysource.json",
-		"https://repository.apptesters.org/"
-	].map { URL(string: $0)! }
 	
 	@State private var _isImporting = false
-	@State private var _pendingConfirmSource: (url: URL, data: ASRepository)?
-	private let _confirmBeforeAdding = ["repository.apptesters.org"]
 	@State private var _sourceURL = ""
 	
 	// MARK: Body
@@ -74,6 +35,8 @@ struct SourcesAddView: View {
 					Text(.localized("The only supported repositories are AltStore repositories."))
 					Text(verbatim: "[\(String.localized("Learn more about how to setup a repository..."))](https://faq.altstore.io/developers/make-a-source)")
 				}
+				
+				FeaturedSourcesSection()
 				
 				Section {
 					Button(.localized("Import"), systemImage: "square.and.arrow.down") {
@@ -106,32 +69,6 @@ struct SourcesAddView: View {
 					Text(.localized("Supports importing from KravaSign/MapleSign and ESign."))
 				}
 				
-				if !_filteredRecommendedSourcesData.isEmpty {
-					NBSection(.localized("Featured")) {
-						ForEach(_filteredRecommendedSourcesData, id: \.url) { (url, source) in
-							HStack(spacing: 2) {
-								FRIconCellView(
-									title: source.name ?? .localized("Unknown"),
-									subtitle: url.absoluteString,
-									iconUrl: source.currentIconURL
-								)
-								Button {
-									if _confirmBeforeAdding.contains(url.host ?? "") {
-										_pendingConfirmSource = (url, source)
-									} else {
-										Storage.shared.addSource(url, repository: source) { _ in
-											_refreshFilteredRecommendedSourcesData()
-										}
-									}
-								} label: {
-									NBButton(.localized("Add"), systemImage: "arrow.down", style: .text)
-								}
-							}
-						}
-					} footer: {
-						Text(.localized("Open an [issue](https://github.com/claration/Feather/issues) on GitHub if you want your source to be featured."))
-					}
-				}
 			}
 			.toolbar {
 				NBToolbarButton(role: .cancel)
@@ -153,34 +90,6 @@ struct SourcesAddView: View {
 					}
 				}
 			}
-			.alert(
-				.localized("Add this source?"),
-				isPresented: Binding(get: { _pendingConfirmSource != nil }, set: { if !$0 { _pendingConfirmSource = nil } })
-			) {
-				Button(.localized("Cancel"), role: .cancel) { _pendingConfirmSource = nil }
-				Button(.localized("Add")) {
-					if let p = _pendingConfirmSource {
-						Storage.shared.addSource(p.url, repository: p.data) { _ in
-							_refreshFilteredRecommendedSourcesData()
-						}
-					}
-					_pendingConfirmSource = nil
-				}
-			} message: {
-				Text(.localized("This source is run by a third party and lists a very large number of apps. Only add it if you trust it."))
-			}
-			.animation(.default, value: _filteredRecommendedSourcesData.map { $0.data.id ?? "" })
-			.task {
-				await _fetchRecommendedRepositories()
-			}
-		}
-	}
-	
-	private func _fetchRecommendedRepositories() async {
-		let fetched = await _concurrentFetchRepositories(from: recommendedSources)
-		await MainActor.run {
-			recommendedSourcesData = fetched
-			_refreshFilteredRecommendedSourcesData()
 		}
 	}
 	

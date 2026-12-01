@@ -35,6 +35,23 @@ struct SourcesView: View {
 	var body: some View {
 		NBNavigationView(.localized("Sources")) {
 			NBListAdaptable {
+				if _sources.isEmpty && _searchText.isEmpty {
+					Section {
+						VStack(spacing: 8) {
+							Image(systemName: "globe.desk.fill").font(.largeTitle).foregroundStyle(.secondary)
+							Text(.localized("No Repositories")).font(.headline)
+							Text(.localized("Get started by adding your first repository.")).font(.subheadline).foregroundStyle(.secondary).multilineTextAlignment(.center)
+							Button {
+								_isAddingPresenting = true
+							} label: {
+								NBButton(.localized("Add Source"), style: .text)
+							}
+						}
+						.frame(maxWidth: .infinity)
+						.padding(.vertical, 8)
+					}
+					FeaturedSourcesSection()
+				}
 				if !_filteredSources.isEmpty {
 					Section {
 						NavigationLink {
@@ -76,7 +93,7 @@ struct SourcesView: View {
 			}
 			.searchable(text: $_searchText, placement: .platform())
 			.overlay {
-				if _filteredSources.isEmpty {
+				if _filteredSources.isEmpty && !_searchText.isEmpty {
 					if #available(iOS 17, *) {
 						ContentUnavailableView {
 							Label(.localized("No Repositories"), systemImage: "globe.desk.fill")

@@ -17,7 +17,6 @@ struct FeatherApp: App {
 	let heartbeat = HeartbeatManager.shared
 	
 	init() {
-		StdCapture.shared.start()
 		// Local Server install (Semi Local + localhost only) is the default.
 		UserDefaults.standard.register(defaults: [
 			"Feather.serverMethod": 1,

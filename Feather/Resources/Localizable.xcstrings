@@ -10265,6 +10265,23 @@
         }
       }
     },
+    "Later" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Later"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אחר כך"
+          }
+        }
+      }
+    },
     "Learn more about how to setup a repository…" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -15728,6 +15745,23 @@
         }
       }
     },
+    "Restart Now" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart Now"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעל מחדש עכשיו"
+          }
+        }
+      }
+    },
     "Restart Required" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -15801,6 +15835,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "נדרשת הפעלה מחדש"
+          }
+        }
+      }
+    },
+    "Restart required" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart required"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נדרש הפעלה מחדש"
           }
         }
       }
@@ -18928,6 +18979,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ה-Heartbeat פועל ברקע ויופעל מחדש כשהאפליקציה נפתחת שוב. אם המצב למטה פועם, הכל תקין."
+          }
+        }
+      }
+    },
+    "The language changes only after the app restarts. Restart the app now to apply it." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The language changes only after the app restarts. Restart the app now to apply it."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "השפה תתחלף רק אחרי שהאפליקציה תופעל מחדש. הפעל מחדש עכשיו כדי שזה ייכנס לתוקף."
           }
         }
       }

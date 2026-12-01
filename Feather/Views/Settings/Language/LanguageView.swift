@@ -38,6 +38,14 @@ struct LanguageView: View {
 				Text(.localized("Close and reopen the app to apply the new language."))
 			}
 		}
+		.alert(.localized("Restart required"), isPresented: $_showRestart) {
+			Button(.localized("Restart Now")) {
+				UIApplication.shared.suspendAndReopen()
+			}
+			Button(.localized("Later"), role: .cancel) {}
+		} message: {
+			Text(.localized("The language changes only after the app restarts. Restart the app now to apply it."))
+		}
 	}
 	
 	@ViewBuilder
@@ -51,6 +59,7 @@ struct LanguageView: View {
 				UserDefaults.standard.set([code], forKey: "AppleLanguages")
 				UserDefaults.standard.set([code], forKey: "Feather.appLanguageOverride")
 			}
+			_showRestart = true
 		} label: {
 			HStack {
 				Text(verbatim: title).foregroundStyle(.primary)

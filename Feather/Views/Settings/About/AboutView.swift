@@ -51,6 +51,23 @@ struct AboutView: View {
 			.frame(maxWidth: .infinity)
 			.listRowBackground(EmptyView())
 			
+			Section {
+				Button(.localized("Personal custom version of Feather. Original developer"), systemImage: "safari") {
+					UIApplication.open("https://github.com/claration/Feather")
+				}
+				Button(.localized("Mod developer"), systemImage: "safari") {
+					UIApplication.open("https://github.com/ishayiatiya-dev")
+				}
+				Button(.localized("Submit Feedback"), systemImage: "safari") {
+					UIApplication.open("https://github.com/claration/Feather/issues/new/choose")
+				}
+				Button(.localized("GitHub Repository"), systemImage: "safari") {
+					UIApplication.open("https://github.com/claration/Feather")
+				}
+			} footer: {
+				Text(.localized("If any issues occur within the app please report it via the GitHub repository. When submitting an issue, make sure to submit detailed information."))
+			}
+			
 			NBSection(.localized("Credits")) {
 				ForEach(_credits, id: \.github) { credit in
 					_credit(name: credit.name, desc: credit.desc, github: credit.github)

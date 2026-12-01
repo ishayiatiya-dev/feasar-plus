@@ -13,25 +13,35 @@ final class StdCapture {
 	static let shared = StdCapture()
 	var handler: ((String) -> Void)?
 	
-	private var _started = false
+	private var _active = false
+	private var _pipe: Pipe?
+	private var _savedOut: Int32 = -1
+	private var _savedErr: Int32 = -1
 	private var _pending = ""
+	private let _lock = NSLock()
 	
-	func start() {
-		guard !_started else { return }
-		_started = true
+	/// Starts capturing stdout/stderr. Only active while an install card is on screen.
+	func begin() {
+		_lock.lock(); defer { _lock.unlock() }
+		guard !_active else { return }
+		signal(SIGPIPE, SIG_IGN)
 		
 		let pipe = Pipe()
-		let originalOut = dup(STDOUT_FILENO)
+		_pipe = pipe
+		_savedOut = dup(STDOUT_FILENO)
+		_savedErr = dup(STDERR_FILENO)
 		setvbuf(stdout, nil, _IOLBF, 0)
 		dup2(pipe.fileHandleForWriting.fileDescriptor, STDOUT_FILENO)
 		dup2(pipe.fileHandleForWriting.fileDescriptor, STDERR_FILENO)
+		_active = true
 		
+		let savedOut = _savedOut
 		pipe.fileHandleForReading.readabilityHandler = { [weak self] handle in
 			let data = handle.availableData
 			guard !data.isEmpty else { return }
-			if originalOut >= 0 {
+			if savedOut >= 0 {
 				data.withUnsafeBytes { buffer in
-					if let base = buffer.baseAddress { _ = write(originalOut, base, data.count) }
+					if let base = buffer.baseAddress { _ = write(savedOut, base, data.count) }
 				}
 			}
 			guard let self, let text = String(data: data, encoding: .utf8) else { return }
@@ -42,6 +52,20 @@ final class StdCapture {
 				self.handler?(line)
 			}
 		}
+	}
+	
+	/// Restores the original stdout/stderr.
+	func end() {
+		_lock.lock(); defer { _lock.unlock() }
+		guard _active else { return }
+		fflush(stdout)
+		if _savedOut >= 0 { dup2(_savedOut, STDOUT_FILENO); close(_savedOut) }
+		if _savedErr >= 0 { dup2(_savedErr, STDERR_FILENO); close(_savedErr) }
+		_pipe?.fileHandleForReading.readabilityHandler = nil
+		_pipe = nil
+		_savedOut = -1
+		_savedErr = -1
+		_active = false
 	}
 }
 
@@ -81,6 +105,7 @@ final class InstallLiveLog: ObservableObject {
 		StdCapture.shared.handler = { [weak self] line in
 			self?.append(line)
 		}
+		StdCapture.shared.begin()
 		_timer = Timer.scheduledTimer(withTimeInterval: 1.0, repeats: true) { [weak self] _ in
 			self?._pollOSLog()
 		}
@@ -91,6 +116,7 @@ final class InstallLiveLog: ObservableObject {
 		_timer?.invalidate()
 		_timer = nil
 		StdCapture.shared.handler = nil
+		StdCapture.shared.end()
 	}
 	
 	func appendStatus(_ text: String) {

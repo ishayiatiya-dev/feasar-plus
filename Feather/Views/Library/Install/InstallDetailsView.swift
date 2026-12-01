@@ -6,13 +6,6 @@
 import SwiftUI
 import IDeviceSwift
 
-// MARK: - Log entry
-struct InstallLogEntry: Identifiable {
-	let id = UUID()
-	let date: Date
-	let text: String
-}
-
 // MARK: - View
 /// Rectangular install card: app info, progress bar and (optional) technical details.
 struct InstallDetailsView: View {
@@ -21,7 +14,7 @@ struct InstallDetailsView: View {
 	
 	var app: AppInfoPresentable
 	@ObservedObject var viewModel: InstallerStatusViewModel
-	var log: [InstallLogEntry]
+	@ObservedObject var liveLog: InstallLiveLog
 	
 	private var _progress: Double {
 		min(max(viewModel.overallProgress, 0), 1)
@@ -44,8 +37,7 @@ struct InstallDetailsView: View {
 	@ViewBuilder
 	private func _header() -> some View {
 		HStack(spacing: 12) {
-			FRAppIconView(app: app)
-				.frame(width: 48, height: 48)
+			FRAppIconView(app: app, size: 48)
 			
 			VStack(alignment: .leading, spacing: 2) {
 				Text(app.name ?? "")
@@ -108,20 +100,45 @@ struct InstallDetailsView: View {
 	
 	@ViewBuilder
 	private func _logView() -> some View {
-		if !log.isEmpty {
-			VStack(alignment: .leading, spacing: 2) {
-				ForEach(log.suffix(6)) { entry in
-					Text(verbatim: Self._time.string(from: entry.date) + "  " + entry.text)
-						.font(.system(.caption2, design: .monospaced))
-						.foregroundStyle(.secondary)
+		VStack(alignment: .leading, spacing: 6) {
+			HStack {
+				Text(.localized("Log"))
+					.font(.footnote.weight(.semibold))
+					.foregroundStyle(.secondary)
+				Spacer()
+				Button {
+					UIPasteboard.general.string = liveLog.plainText
+				} label: {
+					Label(.localized("Copy"), systemImage: "doc.on.doc")
+						.font(.footnote)
+				}
+				.buttonStyle(.plain)
+				.foregroundStyle(Color.accentColor)
+			}
+			
+			ScrollViewReader { proxy in
+				ScrollView {
+					LazyVStack(alignment: .leading, spacing: 2) {
+						ForEach(liveLog.lines) { line in
+							Text(verbatim: liveLog.formatted(line))
+								.font(.system(size: 10, design: .monospaced))
+								.foregroundStyle(.secondary)
+								.frame(maxWidth: .infinity, alignment: .leading)
+								.environment(\.layoutDirection, .leftToRight)
+								.textSelection(.enabled)
+								.id(line.id)
+						}
+					}
+					.padding(8)
+				}
+				.frame(maxHeight: 180)
+				.background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(Color(.tertiarySystemFill)))
+				.onChange(of: liveLog.lines.count) { _ in
+					if let last = liveLog.lines.last {
+						proxy.scrollTo(last.id, anchor: .bottom)
+					}
 				}
 			}
 		}
 	}
-	
-	private static let _time: DateFormatter = {
-		let formatter = DateFormatter()
-		formatter.dateFormat = "HH:mm:ss"
-		return formatter
-	}()
 }

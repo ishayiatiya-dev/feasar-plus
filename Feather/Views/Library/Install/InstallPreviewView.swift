@@ -19,7 +19,7 @@ struct InstallPreviewView: View {
 	@AppStorage("Feather.serverMethod") private var _serverMethod: Int = 1
 	@State private var _isWebviewPresenting = false
 	@State private var progressTask: Task<Void, Never>?
-	@State private var _log: [InstallLogEntry] = []
+	@StateObject private var _liveLog = InstallLiveLog()
 	
 	var app: AppInfoPresentable
 	@StateObject var viewModel: InstallerStatusViewModel
@@ -46,7 +46,7 @@ struct InstallPreviewView: View {
 		}()
 		
 		ZStack {
-			InstallDetailsView(app: app, viewModel: viewModel, log: _log)
+			InstallDetailsView(app: app, viewModel: viewModel, liveLog: _liveLog)
 				.padding()
 				.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
 			_button()
@@ -60,7 +60,7 @@ struct InstallPreviewView: View {
 		}
 		.onReceive(viewModel.$status) { newStatus in
 			DispatchQueue.main.async {
-				_log.append(InstallLogEntry(date: Date(), text: viewModel.statusLabel))
+				_liveLog.append("[status] " + viewModel.statusLabel)
 			}
 			if _installationMethod == 0 {
 				if case .ready = newStatus {
@@ -96,7 +96,10 @@ struct InstallPreviewView: View {
 				}
 			}
 		}
-		.onAppear(perform: _install)
+		.onAppear {
+			_liveLog.start()
+			_install()
+		}
 		
 		#if !targetEnvironment(macCatalyst)
 		.onAppear {
@@ -105,6 +108,7 @@ struct InstallPreviewView: View {
 		#endif
 		
 		.onDisappear {
+			_liveLog.stop()
 			progressTask?.cancel()
 			progressTask = nil
 			

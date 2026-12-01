@@ -10591,6 +10591,23 @@
         }
       }
     },
+    "Log" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Log"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "יומן"
+          }
+        }
+      }
+    },
     "Merge Entitlements" : {
       "extractionState" : "manual",
       "localizations" : {

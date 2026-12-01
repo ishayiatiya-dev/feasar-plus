@@ -16,6 +16,14 @@ struct FeatherApp: App {
 	
 	let heartbeat = HeartbeatManager.shared
 	
+	init() {
+		// Local Server install (Semi Local + localhost only) is the default.
+		UserDefaults.standard.register(defaults: [
+			"Feather.serverMethod": 1,
+			"Feather.ipFix": true
+		])
+	}
+	
 	@StateObject var downloadManager = DownloadManager.shared
 	let storage = Storage.shared
 	
@@ -53,30 +61,32 @@ struct FeatherApp: App {
 		}
 	}
 	
-	/// iOS 27 and newer: the regular (Server) install can get stuck, so point to the local install (idevice) once.
+	/// iOS 27 and newer: only the local Server install (Semi Local + localhost only) works, so offer it once.
 	private static func _showIOS27NoticeIfNeeded() {
-		let key = "Feather.ios27NoticeShown"
+		let key = "Feather.ios27NoticeShown2"
+		let defaults = UserDefaults.standard
 		guard
 			ProcessInfo.processInfo.operatingSystemVersion.majorVersion >= 27,
-			!UserDefaults.standard.bool(forKey: key),
+			!defaults.bool(forKey: key),
 			UIApplication.topViewController() != nil
 		else {
 			return
 		}
-		UserDefaults.standard.set(true, forKey: key)
+		defaults.set(true, forKey: key)
+		
+		let alreadyLocal = defaults.integer(forKey: "Feather.installationMethod") == 0
+			&& defaults.integer(forKey: "Feather.serverMethod") == 1
+			&& defaults.bool(forKey: "Feather.ipFix")
+		guard !alreadyLocal else { return }
 		
 		UIAlertController.showAlertWithCancel(
 			title: .localized("iOS 27 detected"),
-			message: .localized("The old install method no longer works on iOS 27. Switch to the local install method: Settings > Installation > idevice."),
+			message: .localized("On iOS 27 the install method that works is the local one (Settings > Installation > Server, Semi Local). Switch to it now?"),
 			actions: [
 				UIAlertAction(title: .localized("Switch Now"), style: .default) { _ in
-					if PairingPrompt.hasPairingFile {
-						UserDefaults.standard.set(1, forKey: "Feather.installationMethod")
-					} else {
-						PairingPrompt.presentMissing(offerServerMethod: false) {
-							UserDefaults.standard.set(1, forKey: "Feather.installationMethod")
-						}
-					}
+					defaults.set(0, forKey: "Feather.installationMethod")
+					defaults.set(1, forKey: "Feather.serverMethod")
+					defaults.set(true, forKey: "Feather.ipFix")
 				}
 			]
 		)

@@ -12152,6 +12152,23 @@
         }
       }
     },
+    "On iOS 27 the install method that works is the local one (Settings > Installation > Server, Semi Local). Switch to it now?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On iOS 27 the install method that works is the local one (Settings > Installation > Server, Semi Local). Switch to it now?"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ב-iOS 27 שיטת ההתקנה שעובדת היא המקומית (הגדרות > התקנה > שרת, מקומי חלקי). להחליף אליה עכשיו?"
+          }
+        }
+      }
+    },
     "Only use localhost address" : {
       "extractionState" : "manual",
       "localizations" : {

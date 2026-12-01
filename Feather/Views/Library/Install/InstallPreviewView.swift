@@ -19,6 +19,7 @@ struct InstallPreviewView: View {
 	@AppStorage("Feather.serverMethod") private var _serverMethod: Int = 0
 	@State private var _isWebviewPresenting = false
 	@State private var progressTask: Task<Void, Never>?
+	@State private var _log: [InstallLogEntry] = []
 	
 	var app: AppInfoPresentable
 	@StateObject var viewModel: InstallerStatusViewModel
@@ -45,8 +46,9 @@ struct InstallPreviewView: View {
 		}()
 		
 		ZStack {
-			InstallProgressView(app: app, viewModel: viewModel)
-			_status()
+			InstallDetailsView(app: app, viewModel: viewModel, log: _log)
+				.padding()
+				.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
 			_button()
 		}
 		.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
@@ -57,6 +59,7 @@ struct InstallPreviewView: View {
 			SafariRepresentableView(url: installer.pageEndpoint).ignoresSafeArea()
 		}
 		.onReceive(viewModel.$status) { newStatus in
+			_log.append(InstallLogEntry(date: Date(), text: viewModel.statusLabel))
 			if _installationMethod == 0 {
 				if case .ready = newStatus {
 					if _serverMethod == 0 {

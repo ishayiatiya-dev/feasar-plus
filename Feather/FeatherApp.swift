@@ -45,8 +45,35 @@ struct FeatherApp: App {
 				}
 				
 				UIApplication.topViewController()?.view.window?.tintColor = UIColor(Color(hex: UserDefaults.standard.string(forKey: "Feather.userTintColor") ?? "#848ef9"))
+				
+				DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+					Self._showIOS27NoticeIfNeeded()
+				}
 			}
 		}
+	}
+	
+	/// iOS 27 and newer: the regular (Server) install can get stuck, so point to the local install (idevice) once.
+	private static func _showIOS27NoticeIfNeeded() {
+		let key = "Feather.ios27NoticeShown"
+		guard
+			ProcessInfo.processInfo.operatingSystemVersion.majorVersion >= 27,
+			!UserDefaults.standard.bool(forKey: key),
+			UIApplication.topViewController() != nil
+		else {
+			return
+		}
+		UserDefaults.standard.set(true, forKey: key)
+		
+		UIAlertController.showAlertWithCancel(
+			title: .localized("iOS 27 detected"),
+			message: .localized("The old install method no longer works on iOS 27. Switch to the local install method: Settings > Installation > idevice."),
+			actions: [
+				UIAlertAction(title: .localized("Switch Now"), style: .default) { _ in
+					UserDefaults.standard.set(1, forKey: "Feather.installationMethod")
+				}
+			]
+		)
 	}
 	
 	private func _handleURL(_ url: URL) {

@@ -39,12 +39,12 @@ struct LanguageView: View {
 			}
 		}
 		.alert(.localized("Restart required"), isPresented: $_showRestart) {
-			Button(.localized("Restart Now")) {
-				UIApplication.shared.suspendAndReopen()
+			Button(.localized("Close App")) {
+				UIApplication.shared.suspend()
 			}
-			Button(.localized("Later"), role: .cancel) {}
+			Button(.localized("Do It Later"), role: .cancel) {}
 		} message: {
-			Text(.localized("The language changes only after the app restarts. Restart the app now to apply it."))
+			Text(.localized("The language changes only after the app restarts. Close the app and open it again to apply it."))
 		}
 	}
 	

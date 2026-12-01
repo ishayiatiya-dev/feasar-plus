@@ -3326,6 +3326,23 @@
         }
       }
     },
+    "Close App" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close App"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כבה"
+          }
+        }
+      }
+    },
     "Completed" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4869,6 +4886,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שמות תצוגה"
+          }
+        }
+      }
+    },
+    "Do It Later" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do It Later"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מאוחר יותר"
           }
         }
       }
@@ -15745,23 +15779,6 @@
         }
       }
     },
-    "Restart Now" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Restart Now"
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "הפעל מחדש עכשיו"
-          }
-        }
-      }
-    },
     "Restart Required" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -18983,19 +19000,19 @@
         }
       }
     },
-    "The language changes only after the app restarts. Restart the app now to apply it." : {
+    "The language changes only after the app restarts. Close the app and open it again to apply it." : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The language changes only after the app restarts. Restart the app now to apply it."
+            "value" : "The language changes only after the app restarts. Close the app and open it again to apply it."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "השפה תתחלף רק אחרי שהאפליקציה תופעל מחדש. הפעל מחדש עכשיו כדי שזה ייכנס לתוקף."
+            "value" : "השפה תתחלף רק אחרי שהאפליקציה תופעל מחדש. כבה את האפליקציה ופתח אותה שוב כדי שזה ייכנס לתוקף."
           }
         }
       }

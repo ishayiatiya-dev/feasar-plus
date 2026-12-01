@@ -134,6 +134,14 @@ extension StorageView {
 					ResetView.deleteSignedApps()
 				}
 			}
+			Button(.localized("Delete Certificate Files"), systemImage: "trash") {
+				ResetView.resetAlert(
+					title: .localized("Delete Certificate Files"),
+					message: .localized("This deletes all certificates you added (the .p12 file, its password and the provisioning profile). You will need to add a certificate again to sign apps.")
+				) {
+					ResetView.resetCertificates()
+				}
+			}
 		} footer: {
 			Text(.localized("Deleting apps here also removes them from your library. This action cannot be undone."))
 		}

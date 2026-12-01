@@ -4481,6 +4481,23 @@
         }
       }
     },
+    "Delete Certificate Files" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Certificate Files"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מחק קבצי תעודה"
+          }
+        }
+      }
+    },
     "Delete Imported Apps" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -19184,6 +19201,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מאפשר להגדיר כללים להחלפה אוטומטית של Bundle ID או שם תצוגה בזמן החתימה."
+          }
+        }
+      }
+    },
+    "This deletes all certificates you added (the .p12 file, its password and the provisioning profile). You will need to add a certificate again to sign apps." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This deletes all certificates you added (the .p12 file, its password and the provisioning profile). You will need to add a certificate again to sign apps."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעולה מוחקת את כל התעודות שהוספת (קובץ ה-p12, הסיסמה שלו וקובץ ה-provisioning profile). כדי לחתום על אפליקציות תצטרך להוסיף תעודה מחדש."
           }
         }
       }

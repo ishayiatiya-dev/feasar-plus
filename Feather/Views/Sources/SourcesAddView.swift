@@ -50,7 +50,10 @@ struct SourcesAddView: View {
 		"https://stikdebug.xyz/index.json",
 		"https://apps.manicemu.site/altstore",
 		"https://alt.crystall1ne.dev",
-		"https://mikevillarroel.github.io/mikebuilds-source/originals.json"
+		"https://mikevillarroel.github.io/mikebuilds-source/originals.json",
+		"https://cdn.altstore.io/file/altstore/apps.json",
+		"https://wuxu1.github.io/wuxu-complete.json",
+		"https://theodyssey.dev/altstore/odysseysource.json"
 	].map { URL(string: $0)! }
 	
 	@State private var _isImporting = false

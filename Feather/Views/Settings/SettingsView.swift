@@ -41,9 +41,14 @@ struct SettingsView: View {
 	var body: some View {
 		NBNavigationView(.localized("Settings")) {
 			Form {
-				#if !NIGHTLY && !DEBUG
-					SettingsDonationCellView(site: _donationsUrl)
-				#endif
+				Section {
+					Button(.localized("Personal custom version of Feather. Original developer"), systemImage: "safari") {
+						UIApplication.open(_githubUrl)
+					}
+					Button(.localized("Developer of this version"), systemImage: "safari") {
+						UIApplication.open("https://github.com/ishayiatiya-dev")
+					}
+				}
                 
 				_feedback()
                 

@@ -4621,6 +4621,23 @@
         }
       }
     },
+    "Developer of this version" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Developer of this version"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "המפתח של הגרסה הזו"
+          }
+        }
+      }
+    },
     "Device" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -12915,6 +12932,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הרשאות"
+          }
+        }
+      }
+    },
+    "Personal custom version of Feather. Original developer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personal custom version of Feather. Original developer"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גרסה מותאמת אישית של Feather. המפתח המקורי"
           }
         }
       }

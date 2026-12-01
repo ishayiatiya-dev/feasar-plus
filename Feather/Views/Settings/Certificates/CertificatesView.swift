@@ -55,13 +55,21 @@ struct CertificatesView: View {
 						Button {
 							_isAddingPresenting = true
 						} label: {
-							NBButton(.localized("Import"), style: .text)
+							Text(.localized("Import"))
+								.font(.title3.bold())
+								.foregroundStyle(.white)
+								.padding(.horizontal, 56)
+								.padding(.vertical, 16)
+								.background(Capsule().fill(Color.accentColor))
 						}
 						Button {
 							_isGuidePresenting = true
 						} label: {
-							Label(.localized("How do I get a certificate?"), systemImage: "play.circle.fill")
+							Text(.localized("Where do I get a certificate?"))
+								.font(.footnote)
+								.underline()
 						}
+						.padding(.top, 4)
 					}
 				}
 			}

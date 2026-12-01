@@ -8407,23 +8407,6 @@
         }
       }
     },
-    "How do I get a certificate?" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How do I get a certificate?"
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "איך משיגים תעודה?"
-          }
-        }
-      }
-    },
     "Identifier" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -20892,6 +20875,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מה חדש"
+          }
+        }
+      }
+    },
+    "Where do I get a certificate?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Where do I get a certificate?"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מאיפה אני מביא תעודה?"
           }
         }
       }

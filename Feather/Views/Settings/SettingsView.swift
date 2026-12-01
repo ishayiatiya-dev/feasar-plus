@@ -57,6 +57,9 @@ struct SettingsView: View {
 					NavigationLink(destination: StorageView()) {
 						Label(.localized("Storage"), systemImage: "internaldrive")
 					}
+					NavigationLink(destination: LanguageView()) {
+						Label(.localized("Language"), systemImage: "globe")
+					}
 				}
                 
 				NBSection(.localized("Certificates")) {

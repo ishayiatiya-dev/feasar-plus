@@ -17,6 +17,7 @@ struct FeatherApp: App {
 	let heartbeat = HeartbeatManager.shared
 	
 	init() {
+		CrashLog.install()
 		// Local Server install (Semi Local + localhost only) is the default.
 		UserDefaults.standard.register(defaults: [
 			"Feather.serverMethod": 1,
@@ -56,6 +57,16 @@ struct FeatherApp: App {
 				
 				DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
 					Self._showIOS27NoticeIfNeeded()
+				}
+				DispatchQueue.main.asyncAfter(deadline: .now() + 4.0) {
+					let seen = UserDefaults.standard.integer(forKey: "feasar.crashlog.seenSize")
+					if CrashLog.size > seen {
+						UserDefaults.standard.set(CrashLog.size, forKey: "feasar.crashlog.seenSize")
+						UIAlertController.showAlertWithOk(
+							title: .localized("The app closed unexpectedly"),
+							message: .localized("The details were saved. Open Settings, then Crash Log, to copy them.")
+						)
+					}
 				}
 			}
 		}

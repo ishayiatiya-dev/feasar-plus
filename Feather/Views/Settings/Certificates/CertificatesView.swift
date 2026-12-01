@@ -13,6 +13,7 @@ struct CertificatesView: View {
 	@AppStorage("feather.selectedCert") private var _storedSelectedCert: Int = 0
 	
 	@State private var _isAddingPresenting = false
+	@State private var _isGuidePresenting = false
 	@State private var _isRenamingPresenting = false
 	@State private var _isSelectedInfoPresenting: CertificatePair?
 	@State private var _certToRename: CertificatePair?
@@ -56,6 +57,11 @@ struct CertificatesView: View {
 						} label: {
 							NBButton(.localized("Import"), style: .text)
 						}
+						Button {
+							_isGuidePresenting = true
+						} label: {
+							Label(.localized("How do I get a certificate?"), systemImage: "play.circle.fill")
+						}
 					}
 				}
 			}
@@ -70,6 +76,9 @@ struct CertificatesView: View {
 					_isAddingPresenting = true
 				}
 			}
+		}
+		.sheet(isPresented: $_isGuidePresenting) {
+			CertificateGuideView()
 		}
 		.sheet(item: $_isSelectedInfoPresenting) { cert in
 			CertificatesInfoView(cert: cert)

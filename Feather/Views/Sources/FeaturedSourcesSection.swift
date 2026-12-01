@@ -39,7 +39,13 @@ struct FeaturedSourcesSection: View {
 		"https://cdn.altstore.io/file/altstore/apps.json",
 		"https://wuxu1.github.io/wuxu-complete.json",
 		"https://theodyssey.dev/altstore/odysseysource.json",
-		"https://repository.apptesters.org/"
+		"https://repository.apptesters.org/",
+		"https://quarksources.github.io/quantumsource.json",
+		"https://quarksources.github.io/altstore-complete.json",
+		"https://sidestore.io/apps-v2.json",
+		"https://ish.app/altstore.json",
+		"https://raw.githubusercontent.com/Balackburn/YTLitePlusAltstore/main/apps.json",
+		"https://burritosoftware.github.io/altstore/channels/burritosource.json"
 	].map { URL(string: $0)! }
 	
 	private func _refresh() {

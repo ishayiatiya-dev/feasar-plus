@@ -22554,6 +22554,196 @@
         }
       }
     },
+    "The file could not be downloaded. Check the link and your connection." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The file could not be downloaded. Check the link and your connection."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر تنزيل الملف. تحقق من الرابط ومن اتصالك."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor se nepodařilo stáhnout. Zkontrolujte odkaz a připojení."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei konnte nicht geladen werden. Prüfe den Link und deine Verbindung."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo descargar el archivo. Comprueba el enlace y tu conexión."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le fichier n'a pas pu être téléchargé. Vérifiez le lien et votre connexion."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אי אפשר היה להוריד את הקובץ. בדוק את הקישור ואת החיבור לאינטרנט."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berkas tidak dapat diunduh. Periksa tautan dan koneksi Anda."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile scaricare il file. Controlla il link e la connessione."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일을 다운로드할 수 없습니다. 링크와 연결 상태를 확인하세요."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się pobrać pliku. Sprawdź link i połączenie."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось скачать файл. Проверьте ссылку и подключение."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosya indirilemedi. Bağlantıyı ve internet bağlantınızı kontrol edin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể tải tệp xuống. Hãy kiểm tra liên kết và kết nối của bạn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法下载文件。请检查链接和网络连接。"
+          }
+        }
+      }
+    },
+    "The file could not be imported. It must be an app file (IPA)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The file could not be imported. It must be an app file (IPA)."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر استيراد الملف. يجب أن يكون ملف تطبيق (IPA)."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor se nepodařilo importovat. Musí jít o soubor aplikace (IPA)."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei konnte nicht importiert werden. Es muss eine App-Datei (IPA) sein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo importar el archivo. Debe ser un archivo de app (IPA)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le fichier n'a pas pu être importé. Il doit s'agir d'un fichier d'app (IPA)."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אי אפשר היה לייבא את הקובץ. הוא חייב להיות קובץ אפליקציה (IPA)."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berkas tidak dapat diimpor. Harus berupa berkas aplikasi (IPA)."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile importare il file. Deve essere un file di app (IPA)."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일을 가져올 수 없습니다. 앱 파일(IPA)이어야 합니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się zaimportować pliku. Musi to być plik aplikacji (IPA)."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось импортировать файл. Это должен быть файл приложения (IPA)."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosya içe aktarılamadı. Bir uygulama dosyası (IPA) olmalı."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể nhập tệp. Phải là tệp ứng dụng (IPA)."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法导入文件。它必须是应用文件(IPA)。"
+          }
+        }
+      }
+    },
     "The heartbeat is activated in the background, it will restart when the app is re-opened or prompted. If the status below is pulsing, that means its healthy." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -23301,6 +23491,101 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מפעיל Liquid Glass לאפליקציה הזו. נדרשת הפעלה מחדש."
+          }
+        }
+      }
+    },
+    "This link can't be used. Check that it is a full web address and try again." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This link can't be used. Check that it is a full web address and try again."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن استخدام هذا الرابط. تأكد أنه عنوان ويب كامل وحاول مرة أخرى."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento odkaz nelze použít. Zkontrolujte, že jde o úplnou webovou adresu, a zkuste to znovu."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Link kann nicht verwendet werden. Prüfe, ob es eine vollständige Webadresse ist, und versuche es erneut."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se puede usar este enlace. Comprueba que sea una dirección web completa e inténtalo de nuevo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce lien est inutilisable. Vérifiez qu'il s'agit d'une adresse web complète et réessayez."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אי אפשר להשתמש בקישור הזה. בדוק שזו כתובת אינטרנט מלאה ונסה שוב."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tautan ini tidak dapat digunakan. Pastikan itu alamat web lengkap lalu coba lagi."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo link non può essere usato. Controlla che sia un indirizzo web completo e riprova."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 링크를 사용할 수 없습니다. 전체 웹 주소인지 확인하고 다시 시도하세요."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tego linku nie można użyć. Sprawdź, czy to pełny adres internetowy, i spróbuj ponownie."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эту ссылку нельзя использовать. Убедитесь, что это полный веб-адрес, и попробуйте снова."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu bağlantı kullanılamıyor. Tam bir web adresi olduğundan emin olup tekrar deneyin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể dùng liên kết này. Hãy kiểm tra đây là địa chỉ web đầy đủ rồi thử lại."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法使用此链接。请确认它是完整的网址后重试。"
           }
         }
       }

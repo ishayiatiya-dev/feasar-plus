@@ -219,9 +219,17 @@ struct LibraryView: View {
 					_alertDownloadString = ""
 				}
 				Button(.localized("OK")) {
-					if let url = URL(string: _alertDownloadString) {
+					if let url = URL.lenient(_alertDownloadString) {
 						_ = downloadManager.startDownload(from: url, id: "FeatherManualDownload_\(UUID().uuidString)")
+					} else {
+						DispatchQueue.main.async {
+							UIAlertController.showAlertWithOk(
+								title: .localized("Error"),
+								message: .localized("This link can't be used. Check that it is a full web address and try again.")
+							)
+						}
 					}
+					_alertDownloadString = ""
 				}
 			}
 			.onReceive(NotificationCenter.default.publisher(for: Notification.Name("Feather.installApp"))) { _ in

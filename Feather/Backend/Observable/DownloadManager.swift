@@ -180,6 +180,12 @@ extension DownloadManager: URLSessionDownloadDelegate {
 			if err != nil {
 				let generator = UINotificationFeedbackGenerator()
 				generator.notificationOccurred(.error)
+				DispatchQueue.main.async {
+					UIAlertController.showAlertWithOk(
+						title: .localized("Error"),
+						message: .localized("The file could not be imported. It must be an app file (IPA).")
+					)
+				}
 			}
 			
 			DispatchQueue.main.async {
@@ -208,7 +214,11 @@ extension DownloadManager: URLSessionDownloadDelegate {
 			try FileManager.default.createDirectoryIfNeeded(at: customTempDir)
 			
 			// Use the server-suggested filename if available, otherwise fallback
-			let suggestedFileName = downloadTask.response?.suggestedFilename ?? download.fileName
+			var suggestedFileName = downloadTask.response?.suggestedFilename ?? download.fileName
+			suggestedFileName = suggestedFileName
+				.replacingOccurrences(of: "/", with: "_")
+				.replacingOccurrences(of: ":", with: "_")
+			if suggestedFileName.isEmpty { suggestedFileName = "download.ipa" }
 			let destinationURL = customTempDir.appendingPathComponent(suggestedFileName)
 			
 			try FileManager.default.removeFileIfNeeded(at: destinationURL)
@@ -217,6 +227,15 @@ extension DownloadManager: URLSessionDownloadDelegate {
 			try handlePachageFile(url: destinationURL, dl: download)
 		} catch {
 			print("Error handling downloaded file: \(error.localizedDescription)")
+			DispatchQueue.main.async {
+				if let index = self.getDownloadIndex(by: download.id) {
+					self.downloads.remove(at: index)
+				}
+				UIAlertController.showAlertWithOk(
+					title: .localized("Error"),
+					message: .localized("The file could not be imported. It must be an app file (IPA).")
+				)
+			}
 		}
 	}
 	
@@ -250,6 +269,12 @@ extension DownloadManager: URLSessionDownloadDelegate {
 		DispatchQueue.main.async {
 			if let index = self.getDownloadIndex(by: download.id) {
 				self.downloads.remove(at: index)
+			}
+			if (error as? URLError)?.code != .cancelled {
+				UIAlertController.showAlertWithOk(
+					title: .localized("Error"),
+					message: .localized("The file could not be downloaded. Check the link and your connection.")
+				)
 			}
 		}
 	}

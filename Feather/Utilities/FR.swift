@@ -161,7 +161,15 @@ enum FR {
 		_ urlString: String,
 		competion: @escaping () -> Void
 	) {
-		guard let url = URL(string: urlString) else { return }
+		guard let url = URL.lenient(urlString) else {
+			DispatchQueue.main.async {
+				UIAlertController.showAlertWithOk(
+					title: .localized("Error"),
+					message: .localized("This link can't be used. Check that it is a full web address and try again.")
+				)
+			}
+			return
+		}
 		
 		NBFetchService().fetch<ASRepository>(from: url) { (result: Result<ASRepository, Error>) in
 			switch result {

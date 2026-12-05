@@ -84,7 +84,7 @@ struct DownloadItemView: View {
 								.fill(LinearGradient(colors: [.clear, .white.opacity(0.45), .clear], startPoint: .leading, endPoint: .trailing))
 								.frame(width: 60)
 								.offset(x: _shimmer ? geo.size.width : -60)
-								.mask(Capsule().frame(width: max(12, geo.size.width * overallProgress)), alignment: .leading)
+								.mask(alignment: .leading) { Capsule().frame(width: max(12, geo.size.width * overallProgress)) }
 						)
 						.animation(.smooth, value: overallProgress)
 				}

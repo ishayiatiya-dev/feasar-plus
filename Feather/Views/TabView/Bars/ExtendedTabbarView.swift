@@ -77,6 +77,17 @@ struct ExtendedTabbarView: View {
 			SourcesAddView()
 				.presentationDetents([.medium])
 		}
+		.onAppear {
+			// Open on Library (second tab) instead of Sources.
+			guard !Self._didSelectLibrary else { return }
+			Self._didSelectLibrary = true
+			DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
+				if let root = UIApplication.shared.connectedScenes
+					.compactMap({ $0 as? UIWindowScene }).flatMap({ $0.windows }).first(where: { $0.isKeyWindow })?.rootViewController {
+					Self._selectLibrary(in: root)
+				}
+			}
+		}
 	}
 	
 	@ViewBuilder
@@ -103,5 +114,16 @@ struct ExtendedTabbarView: View {
 	var standardIcon: some View {
 		Image(systemName: "app.dashed")
 	}
+	private static var _didSelectLibrary = false
+	
+	private static func _selectLibrary(in vc: UIViewController) {
+		if let tab = vc as? UITabBarController, (tab.viewControllers?.count ?? 0) > 1 {
+			tab.selectedIndex = 1
+			return
+		}
+		for child in vc.children { _selectLibrary(in: child) }
+		if let presented = vc.presentedViewController { _selectLibrary(in: presented) }
+	}
+
 }
 

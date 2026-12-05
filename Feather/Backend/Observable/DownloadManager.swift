@@ -58,12 +58,11 @@ class DownloadManager: NSObject, ObservableObject {
 	
 	#if !targetEnvironment(macCatalyst)
 	private func _updateBackgroundAudioState() {
-		if #unavailable(iOS 26.0){
-			if !downloads.isEmpty {
-				BackgroundAudioManager.shared.start()
-			} else  {
-				BackgroundAudioManager.shared.stop()
-			}
+		// Keep the app alive in the background on every iOS version (the system task on iOS 26+ is not reliable when re-signed).
+		if !downloads.isEmpty {
+			BackgroundAudioManager.shared.start()
+		} else {
+			BackgroundAudioManager.shared.stop()
 		}
 	}
 	#endif
@@ -98,9 +97,8 @@ class DownloadManager: NSObject, ObservableObject {
 		#if !targetEnvironment(macCatalyst)
 		if #available(iOS 26.0, *) {
 			BackgroundTaskManager.shared.startTask(for: id, filename: url.lastPathComponent)
-		} else {
-			_updateBackgroundAudioState()
 		}
+		_updateBackgroundAudioState()
 		#endif
 		
 		return download

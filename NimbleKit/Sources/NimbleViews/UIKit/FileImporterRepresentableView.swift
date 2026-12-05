@@ -29,6 +29,7 @@ public struct FileImporterRepresentableView: UIViewControllerRepresentable {
 	
 	public func makeUIViewController(context: Context) -> UIDocumentPickerViewController {
 		let picker = UIDocumentPickerViewController(forOpeningContentTypes: allowedContentTypes, asCopy: true)
+		picker.shouldShowFileExtensions = true
 		picker.delegate = context.coordinator
 		picker.allowsMultipleSelection = allowsMultipleSelection
 		return picker

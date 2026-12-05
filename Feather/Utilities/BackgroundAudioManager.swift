@@ -17,6 +17,7 @@ class BackgroundAudioManager {
 	private init() {}
 	
 	func start() {
+		guard !_engine.isRunning else { return }
 		do {
 			let session = AVAudioSession.sharedInstance()
 			

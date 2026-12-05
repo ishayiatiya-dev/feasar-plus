@@ -46,29 +46,63 @@ struct DownloadItemView: View {
 	@State private var bytesDownloaded: Int64 = 0
 	@State private var totalBytes: Int64 = 0
 	@State private var unpackageProgress: Double = 0
+	@State private var _shimmer = false
+	
+	private var _phase: String {
+		if download.onlyArchiving { return .localized("Packaging") }
+		return unpackageProgress > 0 ? .localized("Packaging") : .localized("Downloading")
+	}
 	
 	var body: some View {
-		VStack(alignment: .leading, spacing: 4) {
-			Text(download.fileName)
-				.font(.subheadline)
-				.lineLimit(1)
-			
-			ProgressView(value: overallProgress)
-				.progressViewStyle(.linear)
-			
-			HStack {
-				Text(verbatim: "\(Int(overallProgress * 100))%")
-					.contentTransition(.numericText())
+		VStack(alignment: .leading, spacing: 10) {
+			HStack(spacing: 10) {
+				Image(systemName: unpackageProgress > 0 || download.onlyArchiving ? "shippingbox.fill" : "arrow.down.circle.fill")
+					.font(.title3)
+					.foregroundStyle(.tint)
+				VStack(alignment: .leading, spacing: 2) {
+					Text(download.fileName)
+						.font(.subheadline.weight(.semibold))
+						.lineLimit(1)
+					Text(_phase)
+						.font(.caption)
+						.foregroundColor(.secondary)
+				}
 				Spacer()
-				if totalBytes > 0 {
-					Text(verbatim: "\($bytesDownloaded.wrappedValue.formattedByteCount) / \(totalBytes.formattedByteCount)")
-						.contentTransition(.numericText())
+				Text(verbatim: "\(Int(overallProgress * 100))%")
+					.font(.title3.weight(.bold).monospacedDigit())
+					.contentTransition(.numericText())
+			}
+			
+			GeometryReader { geo in
+				ZStack(alignment: .leading) {
+					Capsule().fill(Color.secondary.opacity(0.2))
+					Capsule()
+						.fill(LinearGradient(colors: [Color.accentColor, Color.accentColor.opacity(0.55), Color.accentColor], startPoint: .leading, endPoint: .trailing))
+						.frame(width: max(12, geo.size.width * overallProgress))
+						.overlay(
+							Capsule()
+								.fill(LinearGradient(colors: [.clear, .white.opacity(0.45), .clear], startPoint: .leading, endPoint: .trailing))
+								.frame(width: 60)
+								.offset(x: _shimmer ? geo.size.width : -60)
+								.mask(Capsule().frame(width: max(12, geo.size.width * overallProgress)), alignment: .leading)
+						)
+						.animation(.smooth, value: overallProgress)
 				}
 			}
-			.font(.caption)
-			.foregroundColor(.secondary)
+			.frame(height: 10)
+			
+			if totalBytes > 0 && !download.onlyArchiving {
+				Text(verbatim: "\(bytesDownloaded.formattedByteCount) / \(totalBytes.formattedByteCount)")
+					.font(.caption.monospacedDigit())
+					.foregroundColor(.secondary)
+					.contentTransition(.numericText())
+			}
 		}
-		.padding(.vertical, 4)
+		.padding(14)
+		.background(.regularMaterial, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+		.onAppear {
+			withAnimation(.linear(duration: 1.4).repeatForever(autoreverses: false)) { _shimmer = true }
+		}
 		.onReceive(download.$progress) { self.progress = $0 }
 		.onReceive(download.$bytesDownloaded) { self.bytesDownloaded = $0 }
 		.onReceive(download.$totalBytes) { self.totalBytes = $0 }
@@ -76,8 +110,8 @@ struct DownloadItemView: View {
 	}
 	
 	private var overallProgress: Double {
-		download.onlyArchiving
+		min(1, max(0, download.onlyArchiving
 			? unpackageProgress
-			: (0.3 * unpackageProgress) + (0.7 * progress)
+			: (0.3 * unpackageProgress) + (0.7 * progress)))
 	}
 }

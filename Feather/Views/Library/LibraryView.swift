@@ -198,12 +198,23 @@ struct LibraryView: View {
 			}
 			.sheet(isPresented: $_isImportingPresenting) {
 				FileImporterRepresentableView(
-					allowedContentTypes:  [.ipa, .tipa],
+					// Broad type so the Files "Recents" tab does not hang on type matching; we validate the extension ourselves.
+					allowedContentTypes:  [.item],
 					allowsMultipleSelection: true,
 					onDocumentsPicked: { urls in
 						guard !urls.isEmpty else { return }
 						
 						for url in urls {
+							let ext = url.pathExtension.lowercased()
+							guard ext == "ipa" || ext == "tipa" else {
+								DispatchQueue.main.async {
+									UIAlertController.showAlertWithOk(
+										title: .localized("Error"),
+										message: .localized("The file could not be imported. It must be an app file (IPA).")
+									)
+								}
+								continue
+							}
 							let id = "FeatherManualDownload_\(UUID().uuidString)"
 							let dl = downloadManager.startArchive(from: url, id: id)
 							try? downloadManager.handlePachageFile(url: url, dl: dl)

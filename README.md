@@ -25,7 +25,7 @@ Download: [feasar-plus.ipa](https://github.com/ishayiatiya-dev/feasar-plus/relea
 - Missing pairing-file notice for idevice installs
 
 ### Signing
-- AI advisor: a chat on the signing screen that answers what to remove or change, can read an attached text file, and applies the changes (files, tweaks, settings, name) with an undo button
+- AI advisor: a chat on the signing screen - ask questions or tell it what to change, attach any text file for it to read, and it applies the changes (files, tweaks, settings, name) with an undo button
 - Built-in certificate guide, big import button, certificate file deletion
 - Remembers the icon you picked per app and certificate
 - App info page: clean read-only list instead of dead toggles, with a Sign button on top

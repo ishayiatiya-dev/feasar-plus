@@ -224,10 +224,7 @@ struct SigningAdvisorView: View {
 		.animation(.smooth, value: _applied)
 		.fileImporter(
 			isPresented: $_showPicker,
-			allowedContentTypes: [
-				.text, .plainText, .utf8PlainText, .json,
-				.commaSeparatedText, .xml, .propertyList, .sourceCode
-			]
+			allowedContentTypes: [.data]
 		) { result in
 			guard case .success(let url) = result else { return }
 			_attach(url)
@@ -423,7 +420,7 @@ struct SigningAdvisorView: View {
 					_advice = advice
 					_toggles = decoded.toggles ?? [:]
 					_setFields = decoded.set ?? [:]
-					_state = advice.isEmpty ? .failed : .done
+					_state = (advice.isEmpty && (decoded.answer ?? "").isEmpty) ? .failed : .done
 					if let answer = decoded.answer, !answer.isEmpty {
 						_messages.append(AdvisorChatMessage(isUser: false, text: answer))
 					}

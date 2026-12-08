@@ -112,6 +112,6 @@ struct DownloadItemView: View {
 	private var overallProgress: Double {
 		min(1, max(0, download.onlyArchiving
 			? unpackageProgress
-			: (0.3 * unpackageProgress) + (0.7 * progress)))
+			: (unpackageProgress > 0 ? unpackageProgress : progress)))
 	}
 }

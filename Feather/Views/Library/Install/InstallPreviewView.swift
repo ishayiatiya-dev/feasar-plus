@@ -19,6 +19,7 @@ struct InstallPreviewView: View {
 	@AppStorage("Feather.serverMethod") private var _serverMethod: Int = 1
 	@State private var _isWebviewPresenting = false
 	@State private var progressTask: Task<Void, Never>?
+	@State private var _installStalled = false
 	@StateObject private var _liveLog = InstallLiveLog()
 	
 	var app: AppInfoPresentable
@@ -47,7 +48,7 @@ struct InstallPreviewView: View {
 		
 		ZStack {
 			ScrollView {
-				InstallDetailsView(app: app, viewModel: viewModel, liveLog: _liveLog)
+				InstallDetailsView(app: app, viewModel: viewModel, liveLog: _liveLog, installStalled: _installStalled)
 					.padding()
 					.padding(.bottom, viewModel.isCompleted ? 44 : 0)
 					.frame(maxWidth: .infinity, alignment: .topLeading)
@@ -232,9 +233,16 @@ struct InstallPreviewView: View {
 
 		Task.detached(priority: .background) {
 			var hasStarted = false
+			var lastRaw: Double = -1
+			var lastChangeAt = Date()
 
 			while !Task.isCancelled {
 				let rawProgress = await UIApplication.installProgress(for: bundleID) ?? 0.0
+
+				if rawProgress != lastRaw {
+					lastRaw = rawProgress
+					lastChangeAt = Date()
+				}
 
 				if rawProgress > 0 {
 					hasStarted = true
@@ -244,21 +252,38 @@ struct InstallPreviewView: View {
 					? _normalizeInstallProgress(rawProgress)
 					: 0.0
 
+				// iOS pauses an update while the app being replaced is still
+				// running, which leaves the progress frozen. Surface a hint
+				// after a few seconds without any movement.
+				let stalled = hasStarted && rawProgress > 0 && progress < 1.0
+					&& Date().timeIntervalSince(lastChangeAt) > 8
+
 				Logger.misc.info("Install progress for \(bundleID): \(progress)")
 
 				await MainActor.run {
 					viewModel.installProgress = progress
+					_updateStalled(stalled)
 				}
 
 				if hasStarted && rawProgress == 0 {
 					await MainActor.run {
 						viewModel.installProgress = 1.0
 						viewModel.status = .completed(.success(()))
+						_updateStalled(false)
 					}
 					break
 				}
 
 				try? await Task.sleep(nanoseconds: 250_000_000)
+			}
+		}
+	}
+	
+	@MainActor
+	private func _updateStalled(_ stalled: Bool) {
+		if _installStalled != stalled {
+			withAnimation {
+				_installStalled = stalled
 			}
 		}
 	}

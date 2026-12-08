@@ -16,6 +16,7 @@ struct InstallDetailsView: View {
 	var app: AppInfoPresentable
 	@ObservedObject var viewModel: InstallerStatusViewModel
 	@ObservedObject var liveLog: InstallLiveLog
+	var installStalled: Bool = false
 	
 	private var _progress: Double {
 		min(max(viewModel.overallProgress, 0), 1)
@@ -84,6 +85,14 @@ struct InstallDetailsView: View {
 			Text(verbatim: "\(Int(_progress * 100))%")
 				.font(.caption.monospacedDigit())
 				.foregroundStyle(.secondary)
+			
+			if installStalled {
+				Label(.localized("Stuck? Close the app you are updating from the app switcher, and the install will finish."), systemImage: "info.circle")
+					.font(.caption)
+					.foregroundStyle(.secondary)
+					.labelStyle(.titleAndIcon)
+					.transition(.opacity)
+			}
 		}
 	}
 	

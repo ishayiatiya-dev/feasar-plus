@@ -27167,6 +27167,101 @@
           }
         }
       }
+    },
+    "Stuck? Close the app you are updating from the app switcher, and the install will finish." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متوقف؟ أغلق التطبيق الذي تحدّثه من شاشة التطبيقات الأخيرة، وستنتهي عملية التثبيت."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Něco se zaseklo? Zavřete aktualizovanou aplikaci v přepínači aplikací a instalace se dokončí."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hängt es? Schließe die App, die du aktualisierst, im App-Umschalter, dann wird die Installation abgeschlossen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stuck? Close the app you are updating from the app switcher, and the install will finish."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Atascado? Cierra la app que estás actualizando desde el selector de apps y la instalación terminará."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blocage ? Fermez l'app que vous mettez à jour depuis le sélecteur d'apps et l'installation se terminera."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נתקע? סגור את האפליקציה שאתה מעדכן ממסך האפליקציות האחרונות, וההתקנה תסתיים."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macet? Tutup aplikasi yang sedang diperbarui dari pengalih aplikasi, dan pemasangan akan selesai."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bloccato? Chiudi l'app che stai aggiornando dallo switcher delle app e l'installazione si completerà."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "멈췄나요? 앱 전환기에서 업데이트 중인 앱을 닫으면 설치가 완료됩니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utknęło? Zamknij aktualizowaną aplikację na ekranie ostatnich aplikacji, a instalacja się zakończy."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Застряло? Закройте обновляемое приложение в списке недавних приложений, и установка завершится."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Takıldı mı? Güncellediğiniz uygulamayı uygulama değiştiriciden kapatın, yükleme tamamlanır."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bị kẹt? Đóng ứng dụng bạn đang cập nhật từ màn hình ứng dụng gần đây và quá trình cài đặt sẽ hoàn tất."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卡住了？从应用切换器中关闭你正在更新的应用，安装就会完成。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

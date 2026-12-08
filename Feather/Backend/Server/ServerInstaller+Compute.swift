@@ -8,7 +8,7 @@
 //
 
 import Foundation
-import UIKit.UIGraphicsImageRenderer
+import UIKit
 
 extension ServerInstaller {
 	var plistEndpoint: URL {
@@ -94,9 +94,24 @@ extension ServerInstaller {
 	}
 
 	var html: String {
-		"""
+		// Show the feasar ++ logo instead of an empty black page; the install redirect still fires.
+		var logoTag = ""
+		if
+			let image = UIImage(named: "AppIcon") ?? UIImage(named: "Glyph"),
+			let data = image.pngData()
+		{
+			let b64 = data.base64EncodedString()
+			logoTag = "<img src=\"data:image/png;base64,\(b64)\" style=\"width:120px;height:120px;border-radius:26%;\"/>"
+		}
+		
+		return """
 		<html style="background-color: black;">
+		<head><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+		<body style="margin:0;background-color:black;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;">
+		\(logoTag)
+		<div style="color:white;font-family:-apple-system,Helvetica,sans-serif;font-size:20px;font-weight:600;margin-top:18px;">feasar ++</div>
 		<script type="text/javascript">window.location="\(iTunesLinkExternal)"</script>
+		</body>
 		</html>
 		"""
 	}

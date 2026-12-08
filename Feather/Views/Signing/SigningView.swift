@@ -230,6 +230,13 @@ extension SigningView {
 						options: $_temporaryOptions.optional()
 					)
 				}
+				
+				NavigationLink(.localized("Advisor")) {
+					SigningAdvisorView(
+						app: app,
+						options: $_temporaryOptions.optional()
+					)
+				}
 			
 				NavigationLink(.localized("Entitlements") + " (BETA)") {
 					SigningEntitlementsView(

@@ -58,7 +58,7 @@ struct SigningView: View {
 							options: $_temporaryOptions.optional()
 						)
 					} label: {
-						Label(.localized("Ask the advisor what to remove"), systemImage: "sparkles")
+						Label(.localized("Ask the advisor what to change"), systemImage: "sparkles")
 					}
 				}
 				

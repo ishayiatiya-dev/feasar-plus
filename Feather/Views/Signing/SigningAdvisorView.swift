@@ -2,25 +2,28 @@
 //  SigningAdvisorView.swift
 //  Feather
 //
-//  AI advisor: scans the app's PlugIns, Frameworks and Dylibs,
-//  answers free-text requests, and applies suggestions to the
-//  signing options (with undo).
+//  AI advisor: a chat that scans the app's PlugIns, Frameworks,
+//  Dylibs and injected tweaks, answers free-text requests (also
+//  with an attached text file), and applies the changes to the
+//  signing options (items, toggles, name/version) with undo.
 //
 
 import SwiftUI
 import NimbleViews
 import Zsign
+import UniformTypeIdentifiers
 
 // MARK: - Config
 private enum AdvisorConfig {
 	static let endpoint = URL(string: "https://feasar-advisor.ishyi1223.workers.dev/advise")!
 	static let token = "9-Ne1xSKZ9KYKaC4XS27tdB0tghncRVGGy9JiaZUd_0"
+	static let maxFileCharacters = 4000
 }
 
 // MARK: - Models
 private struct AdvisorItem: Identifiable {
 	enum Kind: String {
-		case plugin, framework, dylib
+		case plugin, framework, dylib, inject
 	}
 	/// The exact string the signing options use (e.g. "PlugIns/X.appex" or "@rpath/x.dylib")
 	let id: String
@@ -47,11 +50,17 @@ private struct AdvisorRequestItem: Encodable {
 	let size: String
 }
 
+private struct AdvisorRequestMessage: Encodable {
+	let role: String // user | assistant
+	let text: String
+}
+
 private struct AdvisorRequest: Encodable {
 	let appName: String
 	let goal: String
 	let lang: String
-	let userText: String
+	let fileText: String
+	let messages: [AdvisorRequestMessage]
 	let items: [AdvisorRequestItem]
 }
 
@@ -64,6 +73,8 @@ private struct AdvisorResponseEntry: Decodable {
 private struct AdvisorResponse: Decodable {
 	let answer: String?
 	let advice: [AdvisorResponseEntry]
+	let toggles: [String: Bool]?
+	let set: [String: String]?
 }
 
 // MARK: - View
@@ -77,12 +88,17 @@ struct SigningAdvisorView: View {
 
 	@State private var _items: [AdvisorItem] = []
 	@State private var _advice: [String: AdvisorAdvice] = [:]
+	@State private var _toggles: [String: Bool] = [:]
+	@State private var _setFields: [String: String] = [:]
 	@State private var _state: LoadState = .idle
 	@State private var _applied = false
 	@State private var _appliedSummary = ""
-	@State private var _snapshot: (removeFiles: [String], disInjectionFiles: [String])?
+	@State private var _snapshot: Options?
 	@State private var _messages: [AdvisorChatMessage] = []
 	@State private var _input = ""
+	@State private var _showPicker = false
+	@State private var _attachedName: String?
+	@State private var _attachedText = ""
 
 	var body: some View {
 		NBList(.localized("Advisor")) {
@@ -129,7 +145,32 @@ struct SigningAdvisorView: View {
 						}
 					}
 
+					if let attached = _attachedName {
+						HStack {
+							Label(attached, systemImage: "doc.text")
+								.font(.caption)
+								.lineLimit(1)
+							Spacer()
+							Button {
+								_attachedName = nil
+								_attachedText = ""
+							} label: {
+								Image(systemName: "xmark.circle.fill")
+									.foregroundStyle(.secondary)
+							}
+							.buttonStyle(.borderless)
+						}
+					}
+
 					HStack {
+						Button {
+							_showPicker = true
+						} label: {
+							Image(systemName: "paperclip")
+								.font(.title3)
+						}
+						.disabled(_state == .loading)
+
 						TextField(.localized("Ask the advisor..."), text: $_input)
 							.submitLabel(.send)
 							.onSubmit {
@@ -181,6 +222,16 @@ struct SigningAdvisorView: View {
 		.onAppear(perform: _scan)
 		.animation(.smooth, value: _state)
 		.animation(.smooth, value: _applied)
+		.fileImporter(
+			isPresented: $_showPicker,
+			allowedContentTypes: [
+				.text, .plainText, .utf8PlainText, .json,
+				.commaSeparatedText, .xml, .propertyList, .sourceCode
+			]
+		) { result in
+			guard case .success(let url) = result else { return }
+			_attach(url)
+		}
 	}
 
 	// MARK: - Row
@@ -262,6 +313,10 @@ struct SigningAdvisorView: View {
 			items.append(AdvisorItem(id: dylib, kind: .dylib, detail: "", size: ""))
 		}
 
+		for url in options?.injectionFiles ?? [] {
+			items.append(AdvisorItem(id: url.lastPathComponent, kind: .inject, detail: "", size: ""))
+		}
+
 		_items = items
 	}
 
@@ -277,31 +332,64 @@ struct SigningAdvisorView: View {
 		return ByteCountFormatter.string(fromByteCount: total, countStyle: .file)
 	}
 
+	// MARK: - Attach
+	private func _attach(_ url: URL) {
+		let accessing = url.startAccessingSecurityScopedResource()
+		defer {
+			if accessing {
+				url.stopAccessingSecurityScopedResource()
+			}
+		}
+		guard
+			let data = try? Data(contentsOf: url),
+			let text = String(data: data, encoding: .utf8)
+		else {
+			_messages.append(AdvisorChatMessage(
+				isUser: false,
+				text: .localized("The file could not be read.")
+			))
+			return
+		}
+		_attachedName = url.lastPathComponent
+		_attachedText = String(text.prefix(AdvisorConfig.maxFileCharacters))
+	}
+
 	// MARK: - Send
 	private func _send() {
 		let text = _input.trimmingCharacters(in: .whitespacesAndNewlines)
 		guard !text.isEmpty, _state != .loading else { return }
 		_input = ""
-		_messages.append(AdvisorChatMessage(isUser: true, text: text))
-		_analyze(userText: text)
+
+		var bubble = text
+		if let attached = _attachedName {
+			bubble += "\n(\(attached))"
+		}
+		_messages.append(AdvisorChatMessage(isUser: true, text: bubble))
+		_analyze()
 	}
 
 	// MARK: - Analyze
-	private func _analyze(userText: String = "") {
+	private func _analyze() {
 		_state = .loading
 		_applied = false
 		_appliedSummary = ""
 
+		let history = _messages.suffix(8).map {
+			AdvisorRequestMessage(role: $0.isUser ? "user" : "assistant", text: String($0.text.prefix(300)))
+		}
 		let lang = Bundle.main.preferredLocalizations.first ?? "en"
 		let requestBody = AdvisorRequest(
 			appName: app.name ?? "",
 			goal: "keep the app fully working, reduce size where safe",
 			lang: lang,
-			userText: userText,
+			fileText: _attachedText,
+			messages: history,
 			items: _items.map {
 				AdvisorRequestItem(kind: $0.kind.rawValue, name: $0.id, detail: $0.detail, size: $0.size)
 			}
 		)
+		_attachedName = nil
+		_attachedText = ""
 
 		Task.detached {
 			do {
@@ -317,13 +405,24 @@ struct SigningAdvisorView: View {
 				else { throw URLError(.badServerResponse) }
 
 				let decoded = try JSONDecoder().decode(AdvisorResponse.self, from: data)
+				let itemIds = Set(_items.map { $0.id })
 				var advice: [String: AdvisorAdvice] = [:]
 				for entry in decoded.advice {
-					advice[entry.name] = AdvisorAdvice(verdict: entry.verdict, reason: entry.reason)
+					var name = entry.name
+					if
+						!itemIds.contains(name),
+						let paren = name.range(of: " ("),
+						itemIds.contains(String(name[..<paren.lowerBound]))
+					{
+						name = String(name[..<paren.lowerBound])
+					}
+					advice[name] = AdvisorAdvice(verdict: entry.verdict, reason: entry.reason)
 				}
 
 				await MainActor.run {
 					_advice = advice
+					_toggles = decoded.toggles ?? [:]
+					_setFields = decoded.set ?? [:]
 					_state = advice.isEmpty ? .failed : .done
 					if let answer = decoded.answer, !answer.isEmpty {
 						_messages.append(AdvisorChatMessage(isUser: false, text: answer))
@@ -340,10 +439,11 @@ struct SigningAdvisorView: View {
 	// MARK: - Apply
 	private func _apply() {
 		guard var opts = options else { return }
-		_snapshot = (opts.removeFiles, opts.disInjectionFiles)
+		_snapshot = opts
 
 		var removedCount = 0
 		var keptCount = 0
+		var settingsChanged = 0
 
 		for item in _items {
 			guard let advice = _advice[item.id] else { continue }
@@ -378,18 +478,84 @@ struct SigningAdvisorView: View {
 				default:
 					break
 				}
+			case .inject:
+				switch advice.verdict {
+				case "remove":
+					let before = opts.injectionFiles.count
+					opts.injectionFiles.removeAll { $0.lastPathComponent == item.id }
+					if opts.injectionFiles.count < before {
+						removedCount += 1
+					}
+				default:
+					break
+				}
 			}
 		}
+
+		let toggleMap: [(String, WritableKeyPath<Options, Bool>)] = [
+			("removeURLScheme", \.removeURLScheme),
+			("removeProvisioning", \.removeProvisioning),
+			("fileSharing", \.fileSharing),
+			("itunesFileSharing", \.itunesFileSharing),
+			("proMotion", \.proMotion),
+			("gameMode", \.gameMode),
+			("ipadFullscreen", \.ipadFullscreen),
+			("mergeEntitlements", \.mergeEntitlements),
+			("injectIntoExtensions", \.injectIntoExtensions),
+			("ppqProtection", \.ppqProtection),
+			("dynamicProtection", \.dynamicProtection),
+			("changeLanguageFilesForCustomDisplayName", \.changeLanguageFilesForCustomDisplayName),
+			("post_installAppAfterSigned", \.post_installAppAfterSigned),
+			("post_deleteAppAfterSigned", \.post_deleteAppAfterSigned),
+			("experiment_supportLiquidGlass", \.experiment_supportLiquidGlass),
+			("experiment_disableLiquidGlass", \.experiment_disableLiquidGlass),
+			("experiment_replaceSubstrateWithEllekit", \.experiment_replaceSubstrateWithEllekit),
+		]
+		for (key, keyPath) in toggleMap {
+			guard let value = _toggles[key], opts[keyPath: keyPath] != value else { continue }
+			opts[keyPath: keyPath] = value
+			settingsChanged += 1
+		}
+
+		if let name = _setFields["appName"], !name.isEmpty, opts.appName != name {
+			opts.appName = name
+			settingsChanged += 1
+		}
+		if let version = _setFields["appVersion"], !version.isEmpty, opts.appVersion != version {
+			opts.appVersion = version
+			settingsChanged += 1
+		}
+		if
+			let minimum = _setFields["minimumAppRequirement"],
+			let requirement = Options.MinimumAppRequirement(rawValue: minimum),
+			opts.minimumAppRequirement != requirement
+		{
+			opts.minimumAppRequirement = requirement
+			settingsChanged += 1
+		}
+		if let appearance = _setFields["appAppearance"]?.lowercased() {
+			let mapped: Options.AppAppearance? =
+				appearance == "light" ? .light :
+				appearance == "dark" ? .dark :
+				appearance == "default" ? .default : nil
+			if let mapped, opts.appAppearance != mapped {
+				opts.appAppearance = mapped
+				settingsChanged += 1
+			}
+		}
+
 		options = opts
 		_applied = true
-		_appliedSummary = .localized("Applied: %lld removed, %lld kept.", arguments: removedCount, keptCount)
+		_appliedSummary = .localized(
+			"Applied: %lld removed, %lld kept, %lld settings changed.",
+			arguments: removedCount, keptCount, settingsChanged
+		)
 	}
 
 	// MARK: - Undo
 	private func _undo() {
 		guard var opts = options, let snapshot = _snapshot else { return }
-		opts.removeFiles = snapshot.removeFiles
-		opts.disInjectionFiles = snapshot.disInjectionFiles
+		opts = snapshot
 		options = opts
 		_snapshot = nil
 		_applied = false

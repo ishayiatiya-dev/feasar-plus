@@ -51,6 +51,17 @@ struct SigningView: View {
 				_cert()
 				_customizationProperties(for: app)
 				
+				NBSection(.localized("Advisor")) {
+					NavigationLink {
+						SigningAdvisorView(
+							app: app,
+							options: $_temporaryOptions.optional()
+						)
+					} label: {
+						Label(.localized("Ask the advisor what to remove"), systemImage: "sparkles")
+					}
+				}
+				
 				// horrible
 				Rectangle()
 					.foregroundStyle(.clear)

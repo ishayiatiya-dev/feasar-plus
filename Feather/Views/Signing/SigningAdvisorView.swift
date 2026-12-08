@@ -2,8 +2,9 @@
 //  SigningAdvisorView.swift
 //  Feather
 //
-//  AI advisor: scans the app's PlugIns, Frameworks and Dylibs and
-//  suggests what is safe to remove, with one-tap apply.
+//  AI advisor: scans the app's PlugIns, Frameworks and Dylibs,
+//  answers free-text requests, and applies suggestions to the
+//  signing options (with undo).
 //
 
 import SwiftUI
@@ -33,6 +34,12 @@ private struct AdvisorAdvice {
 	let reason: String
 }
 
+private struct AdvisorChatMessage: Identifiable {
+	let id = UUID()
+	let isUser: Bool
+	let text: String
+}
+
 private struct AdvisorRequestItem: Encodable {
 	let kind: String
 	let name: String
@@ -44,6 +51,7 @@ private struct AdvisorRequest: Encodable {
 	let appName: String
 	let goal: String
 	let lang: String
+	let userText: String
 	let items: [AdvisorRequestItem]
 }
 
@@ -54,6 +62,7 @@ private struct AdvisorResponseEntry: Decodable {
 }
 
 private struct AdvisorResponse: Decodable {
+	let answer: String?
 	let advice: [AdvisorResponseEntry]
 }
 
@@ -70,6 +79,10 @@ struct SigningAdvisorView: View {
 	@State private var _advice: [String: AdvisorAdvice] = [:]
 	@State private var _state: LoadState = .idle
 	@State private var _applied = false
+	@State private var _appliedSummary = ""
+	@State private var _snapshot: (removeFiles: [String], disInjectionFiles: [String])?
+	@State private var _messages: [AdvisorChatMessage] = []
+	@State private var _input = ""
 
 	var body: some View {
 		NBList(.localized("Advisor")) {
@@ -92,20 +105,51 @@ struct SigningAdvisorView: View {
 			}
 
 			if !_items.isEmpty {
-				Section {
+				NBSection(.localized("Advisor")) {
+					ForEach(_messages) { message in
+						Text(message.text)
+							.font(.footnote)
+							.foregroundStyle(message.isUser ? .primary : .secondary)
+							.frame(maxWidth: .infinity, alignment: message.isUser ? .trailing : .leading)
+					}
+
 					if _state == .loading {
 						HStack {
 							ProgressView()
 							Text(.localized("Analyzing..."))
 								.foregroundStyle(.secondary)
 						}
-					} else {
+					}
+
+					if _state != .loading, _messages.isEmpty {
 						Button {
 							_analyze()
 						} label: {
 							Label(.localized("Analyze with AI"), systemImage: "sparkles")
 						}
+					}
+
+					HStack {
+						TextField(.localized("Ask the advisor..."), text: $_input)
+							.submitLabel(.send)
+							.onSubmit {
+								_send()
+							}
+						Button {
+							_send()
+						} label: {
+							Image(systemName: "arrow.up.circle.fill")
+								.font(.title3)
+						}
 						.disabled(_state == .loading)
+					}
+				} footer: {
+					if _messages.isEmpty {
+						Text(.localized("For example: make it smaller but keep notifications."))
+					} else if _state == .failed {
+						Text(.localized("The advisor is not available right now. Try again later."))
+					} else if !_appliedSummary.isEmpty {
+						Text(verbatim: _appliedSummary)
 					}
 				}
 
@@ -122,14 +166,14 @@ struct SigningAdvisorView: View {
 							)
 						}
 						.disabled(_applied)
-					}
-				}
 
-				if _state == .failed {
-					Section {
-						Text(.localized("The advisor is not available right now. Try again later."))
-							.font(.footnote)
-							.foregroundColor(.disabled())
+						if _applied, _snapshot != nil {
+							Button {
+								_undo()
+							} label: {
+								Label(.localized("Undo"), systemImage: "arrow.uturn.backward")
+							}
+						}
 					}
 				}
 			}
@@ -178,7 +222,7 @@ struct SigningAdvisorView: View {
 
 	// MARK: - Scan
 	private func _scan() {
-		guard let path = Storage.shared.getAppDirectory(for: app) else { return }
+		guard _items.isEmpty, let path = Storage.shared.getAppDirectory(for: app) else { return }
 		var items: [AdvisorItem] = []
 
 		let fm = FileManager.default
@@ -233,16 +277,27 @@ struct SigningAdvisorView: View {
 		return ByteCountFormatter.string(fromByteCount: total, countStyle: .file)
 	}
 
+	// MARK: - Send
+	private func _send() {
+		let text = _input.trimmingCharacters(in: .whitespacesAndNewlines)
+		guard !text.isEmpty, _state != .loading else { return }
+		_input = ""
+		_messages.append(AdvisorChatMessage(isUser: true, text: text))
+		_analyze(userText: text)
+	}
+
 	// MARK: - Analyze
-	private func _analyze() {
+	private func _analyze(userText: String = "") {
 		_state = .loading
 		_applied = false
+		_appliedSummary = ""
 
 		let lang = Bundle.main.preferredLocalizations.first ?? "en"
 		let requestBody = AdvisorRequest(
 			appName: app.name ?? "",
 			goal: "keep the app fully working, reduce size where safe",
 			lang: lang,
+			userText: userText,
 			items: _items.map {
 				AdvisorRequestItem(kind: $0.kind.rawValue, name: $0.id, detail: $0.detail, size: $0.size)
 			}
@@ -270,6 +325,9 @@ struct SigningAdvisorView: View {
 				await MainActor.run {
 					_advice = advice
 					_state = advice.isEmpty ? .failed : .done
+					if let answer = decoded.answer, !answer.isEmpty {
+						_messages.append(AdvisorChatMessage(isUser: false, text: answer))
+					}
 				}
 			} catch {
 				await MainActor.run {
@@ -282,24 +340,41 @@ struct SigningAdvisorView: View {
 	// MARK: - Apply
 	private func _apply() {
 		guard var opts = options else { return }
+		_snapshot = (opts.removeFiles, opts.disInjectionFiles)
+
+		var removedCount = 0
+		var keptCount = 0
+
 		for item in _items {
 			guard let advice = _advice[item.id] else { continue }
 			switch item.kind {
 			case .plugin, .framework:
 				switch advice.verdict {
 				case "remove":
-					if !opts.removeFiles.contains(item.id) { opts.removeFiles.append(item.id) }
+					if !opts.removeFiles.contains(item.id) {
+						opts.removeFiles.append(item.id)
+						removedCount += 1
+					}
 				case "keep":
-					opts.removeFiles.removeAll { $0 == item.id }
+					if opts.removeFiles.contains(item.id) {
+						opts.removeFiles.removeAll { $0 == item.id }
+						keptCount += 1
+					}
 				default:
 					break
 				}
 			case .dylib:
 				switch advice.verdict {
 				case "remove":
-					if !opts.disInjectionFiles.contains(item.id) { opts.disInjectionFiles.append(item.id) }
+					if !opts.disInjectionFiles.contains(item.id) {
+						opts.disInjectionFiles.append(item.id)
+						removedCount += 1
+					}
 				case "keep":
-					opts.disInjectionFiles.removeAll { $0 == item.id }
+					if opts.disInjectionFiles.contains(item.id) {
+						opts.disInjectionFiles.removeAll { $0 == item.id }
+						keptCount += 1
+					}
 				default:
 					break
 				}
@@ -307,6 +382,18 @@ struct SigningAdvisorView: View {
 		}
 		options = opts
 		_applied = true
+		_appliedSummary = .localized("Applied: %lld removed, %lld kept.", arguments: removedCount, keptCount)
+	}
+
+	// MARK: - Undo
+	private func _undo() {
+		guard var opts = options, let snapshot = _snapshot else { return }
+		opts.removeFiles = snapshot.removeFiles
+		opts.disInjectionFiles = snapshot.disInjectionFiles
+		options = opts
+		_snapshot = nil
+		_applied = false
+		_appliedSummary = ""
 	}
 }
 

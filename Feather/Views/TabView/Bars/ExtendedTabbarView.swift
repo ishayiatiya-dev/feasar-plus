@@ -15,6 +15,8 @@ struct ExtendedTabbarView: View {
 	@AppStorage("Feather.tabCustomization") var customization = TabViewCustomization()
 	@StateObject var viewModel = SourcesViewModel.shared
 	
+	// Open on Library instead of Sources.
+	@State private var _selection: String = TabEnum.library.rawValue
 	@State private var _isAddingPresenting = false
 	
 	@FetchRequest(
@@ -24,15 +26,15 @@ struct ExtendedTabbarView: View {
 	) private var _sources: FetchedResults<AltSource>
 		
 	var body: some View {
-		TabView {
+		TabView(selection: $_selection) {
 			ForEach(TabEnum.defaultTabs, id: \.hashValue) { tab in
-				Tab(tab.title, systemImage: tab.icon) {
+				Tab(tab.title, systemImage: tab.icon, value: tab.rawValue) {
 					TabEnum.view(for: tab)
 				}
 			}
 			
 			ForEach(TabEnum.customizableTabs, id: \.hashValue) { tab in
-				Tab(tab.title, systemImage: tab.icon) {
+				Tab(tab.title, systemImage: tab.icon, value: tab.rawValue) {
 					TabEnum.view(for: tab)
 				}
 				.customizationID("tab.\(tab.rawValue)")
@@ -42,14 +44,16 @@ struct ExtendedTabbarView: View {
 			}
 			
 			TabSection("Sources") {
-				Tab(.localized("All Repositories"), systemImage: "globe.desk") {
+				Tab(value: "all-sources") {
 					NavigationStack {
 						SourceAppsView(object: Array(_sources), viewModel: viewModel)
 					}
+				} label: {
+					Label(.localized("All Repositories"), systemImage: "globe.desk")
 				}
 				
 				ForEach(_sources, id: \.identifier) { source in
-					Tab {
+					Tab(value: "source-\(source.identifier ?? "unknown")") {
 						NavigationStack {
 							SourceAppsView(object: [source], viewModel: viewModel)
 						}
@@ -77,17 +81,6 @@ struct ExtendedTabbarView: View {
 			SourcesAddView()
 				.presentationDetents([.medium])
 		}
-		.onAppear {
-			// Open on Library (second tab) instead of Sources.
-			guard !Self._didSelectLibrary else { return }
-			Self._didSelectLibrary = true
-			DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
-				if let root = UIApplication.shared.connectedScenes
-					.compactMap({ $0 as? UIWindowScene }).flatMap({ $0.windows }).first(where: { $0.isKeyWindow })?.rootViewController {
-					Self._selectLibrary(in: root)
-				}
-			}
-		}
 	}
 	
 	@ViewBuilder
@@ -114,16 +107,5 @@ struct ExtendedTabbarView: View {
 	var standardIcon: some View {
 		Image(systemName: "app.dashed")
 	}
-	private static var _didSelectLibrary = false
-	
-	private static func _selectLibrary(in vc: UIViewController) {
-		if let tab = vc as? UITabBarController, (tab.viewControllers?.count ?? 0) > 1 {
-			tab.selectedIndex = 1
-			return
-		}
-		for child in vc.children { _selectLibrary(in: child) }
-		if let presented = vc.presentedViewController { _selectLibrary(in: presented) }
-	}
-
 }
 

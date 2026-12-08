@@ -10,6 +10,7 @@ import Combine
 import AltSourceKit
 import NimbleViews
 import NukeUI
+import Translation
 
 // MARK: - SourceAppsDetailView
 struct SourceAppsDetailView: View {
@@ -18,6 +19,7 @@ struct SourceAppsDetailView: View {
 	@State var cancellable: AnyCancellable? // Combine
 	@State private var _isScreenshotPreviewPresented: Bool = false
 	@State private var _selectedScreenshotIndex: Int = 0
+	@State private var _isTranslatePresented: Bool = false
 	
 	var currentDownload: Download? {
 		downloadManager.getDownload(by: app.currentUniqueId)
@@ -109,6 +111,15 @@ struct SourceAppsDetailView: View {
 					NBSection(.localized("Description")) {
 						VStack(alignment: .leading, spacing: 2) {
 							ExpandableText(text: appDesc, lineLimit: 3)
+							
+							if #available(iOS 17.4, *) {
+								Button(.localized("Translate"), systemImage: "translate") {
+									_isTranslatePresented = true
+								}
+								.font(.caption)
+								.padding(.top, 4)
+								.translationPresentation(isPresented: $_isTranslatePresented, text: appDesc)
+							}
 						}
 						.frame(maxWidth: .infinity, alignment: .leading)
 					}

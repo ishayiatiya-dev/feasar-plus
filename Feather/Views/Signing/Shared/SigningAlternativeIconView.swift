@@ -24,18 +24,28 @@ struct SigningAlternativeIconView: View {
 			List {
 				if !_alternateIcons.isEmpty {
 					ForEach(_alternateIcons, id: \.name) { icon in
-						Button {
-							appIcon = _iconUrl(icon.path)
-							dismiss()
-						} label: {
+						if isModifing {
+							Button {
+								appIcon = _iconUrl(icon.path)
+								dismiss()
+							} label: {
+								_icon(icon)
+							}
+						} else {
+							// Info view: read-only list, no dead buttons.
 							_icon(icon)
 						}
-						.disabled(!isModifing)
 					}
 				} else {
 					Text(.localized("No Icons Found."))
 						.font(.footnote)
 						.foregroundColor(.disabled())
+				}
+				
+				if !isModifing, !_alternateIcons.isEmpty {
+					Section {} footer: {
+						Text(.localized("You can change these when signing the app."))
+					}
 				}
 			}
 			.onAppear(perform: _loadAlternateIcons)

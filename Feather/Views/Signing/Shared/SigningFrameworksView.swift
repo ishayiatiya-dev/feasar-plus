@@ -13,8 +13,9 @@ struct SigningFrameworksView: View {
 	@State private var _frameworks: [String] = []
 	@State private var _plugins: [String] = []
 	
-	private let _frameworksPath: String = .localized("Frameworks")
-	private let _pluginsPath: String = .localized("PlugIns")
+	// Real folder names inside the .app bundle - never localize these.
+	private let _frameworksPath = "Frameworks"
+	private let _pluginsPath = "PlugIns"
 	
 	var app: AppInfoPresentable
 	@Binding var options: Options?
@@ -24,25 +25,17 @@ struct SigningFrameworksView: View {
 		NBList(.localized("Frameworks & PlugIns")) {
 			Group {
 				if !_frameworks.isEmpty {
-					NBSection(_frameworksPath) {
+					NBSection(.localized("Frameworks")) {
 						ForEach(_frameworks, id: \.self) { framework in
-							SigningToggleCellView(
-								title: "\(self._frameworksPath)/\(framework)",
-								options: $options,
-								arrayKeyPath: \.removeFiles
-							)
+							_row("\(self._frameworksPath)/\(framework)")
 						}
 					}
 				}
 				
 				if !_plugins.isEmpty {
-					NBSection(_pluginsPath) {
+					NBSection(.localized("PlugIns")) {
 						ForEach(_plugins, id: \.self) { plugin in
-							SigningToggleCellView(
-								title: "\(self._pluginsPath)/\(plugin)",
-								options: $options,
-								arrayKeyPath: \.removeFiles
-							)
+							_row("\(self._pluginsPath)/\(plugin)")
 						}
 					}
 				}
@@ -56,9 +49,28 @@ struct SigningFrameworksView: View {
 						.foregroundColor(.disabled())
 				}
 			}
-			.disabled(options == nil)
+			
+			if options == nil, !_frameworks.isEmpty || !_plugins.isEmpty {
+				Section {} footer: {
+					Text(.localized("You can change these when signing the app."))
+				}
+			}
 		}
 		.onAppear(perform: _listFrameworksAndPlugins)
+	}
+	
+	@ViewBuilder
+	private func _row(_ title: String) -> some View {
+		if options != nil {
+			SigningToggleCellView(
+				title: title,
+				options: $options,
+				arrayKeyPath: \.removeFiles
+			)
+		} else {
+			// Info view: read-only list, no dead toggles.
+			Text(title)
+		}
 	}
 }
 

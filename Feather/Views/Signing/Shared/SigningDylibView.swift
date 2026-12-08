@@ -21,19 +21,29 @@ struct SigningDylibView: View {
 		NBList(.localized("Dylibs"), type: .list) {
 			Section {
 				ForEach(_dylibs, id: \.self) { dylib in
-					SigningToggleCellView(
-						title: dylib,
-						options: $options,
-						arrayKeyPath: \.disInjectionFiles
-					)
+					if options != nil {
+						SigningToggleCellView(
+							title: dylib,
+							options: $options,
+							arrayKeyPath: \.disInjectionFiles
+						)
+					} else {
+						// Info view: read-only list, no dead toggles.
+						Text(dylib)
+					}
 				}
 			}
-			.disabled(options == nil)
 			
 			NBSection(.localized("Hidden")) {
 				Text(verbatim: .localized("%lld required system dylibs not shown.", arguments: _hiddenDylibCount))
 					.font(.footnote)
 					.foregroundColor(.disabled())
+			}
+			
+			if options == nil, !_dylibs.isEmpty {
+				Section {} footer: {
+					Text(.localized("You can change these when signing the app."))
+				}
 			}
 		}
 		.onAppear(perform: _loadDylibs)

@@ -12,6 +12,7 @@ import Zsign
 // MARK: - View
 struct LibraryInfoView: View {
 	var app: AppInfoPresentable
+	var onSign: (() -> Void)? = nil
 	
 	// MARK: Body
 	var body: some View {
@@ -20,6 +21,16 @@ struct LibraryInfoView: View {
 				Section {} header: {
 					FRAppIconView(app: app)
 						.frame(maxWidth: .infinity, alignment: .center)
+				}
+				
+				if let onSign {
+					Section {
+						Button(app.isSigned ? .localized("Re-sign") : .localized("Sign"), systemImage: "signature") {
+							onSign()
+						}
+						.fontWeight(.semibold)
+						.frame(maxWidth: .infinity, alignment: .center)
+					}
 				}
 				
 				_infoSection(for: app)

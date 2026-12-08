@@ -72,6 +72,14 @@ struct LibraryView: View {
 	var body: some View {
 		NBNavigationView(.localized("Library")) {
 			NBListAdaptable {
+				if !downloadManager.downloads.isEmpty {
+					NBSection(.localized("Downloads")) {
+						ForEach(downloadManager.downloads) { download in
+							DownloadItemView(download: download)
+						}
+					}
+				}
+				
 				if
 					!_filteredSignedApps.isEmpty,
 					_selectedScope == .all || _selectedScope == .signed
@@ -185,7 +193,12 @@ struct LibraryView: View {
 			}
 			.environment(\.editMode, $_editMode)
 			.sheet(item: $_selectedInfoAppPresenting) { app in
-				LibraryInfoView(app: app.base)
+				LibraryInfoView(app: app.base, onSign: {
+					_selectedInfoAppPresenting = nil
+					DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
+						_selectedSigningAppPresenting = app
+					}
+				})
 			}
 			.sheet(item: $_selectedInstallAppPresenting) { app in
 				InstallPreviewView(app: app.base, isSharing: app.archive)

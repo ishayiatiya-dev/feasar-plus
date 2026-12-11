@@ -26,8 +26,15 @@ struct SigningAlternativeIconView: View {
 					ForEach(_alternateIcons, id: \.name) { icon in
 						if isModifing {
 							Button {
-								appIcon = _iconUrl(icon.path)
-								dismiss()
+								if let image = _iconUrl(icon.path) {
+									appIcon = image
+									dismiss()
+								} else {
+									UIAlertController.showAlertWithOk(
+										title: .localized("Couldn't Load Icon"),
+										message: .localized("The icon image could not be read from the app package.")
+									)
+								}
 							} label: {
 								_icon(icon)
 							}
@@ -80,7 +87,26 @@ extension SigningAlternativeIconView {
 		guard let app = Storage.shared.getAppDirectory(for: app) else {
 			return nil
 		}
-		return UIImage(contentsOfFile: app.appendingPathComponent(path).relativePath)?.resizeToSquare()
+		// Info.plist icon entries have no extension or scale suffix
+		// (e.g. "AppIcon-Alt" for "AppIcon-Alt@2x.png"), so probe the
+		// realistic on-disk names instead of trusting the raw entry.
+		let candidates = [
+			path,
+			path + ".png",
+			path + "@3x.png",
+			path + "@2x.png",
+			path + "@3x~iphone.png",
+			path + "@2x~iphone.png",
+			path + "@2x~ipad.png",
+			path + "~ipad.png"
+		]
+		for candidate in candidates {
+			let url = app.appendingPathComponent(candidate)
+			if let image = UIImage(contentsOfFile: url.relativePath) {
+				return image.resizeToSquare()
+			}
+		}
+		return nil
 	}
 	
 	private func _loadAlternateIcons() {
@@ -98,6 +124,9 @@ extension SigningAlternativeIconView {
 		_alternateIcons = alternateIconsDict.compactMap { (name, details) in
 			if let files = details["CFBundleIconFiles"] as? [String], let path = files.first {
 				return (name, path)
+			}
+			if let iconName = details["CFBundleIconName"] as? String {
+				return (name, iconName)
 			}
 			return nil
 		}

@@ -93,13 +93,29 @@ extension ServerInstaller {
 		return image.pngData()!
 	}
 
+	/// Logo as PNG bytes. Only images with a real bitmap are used: an image without one makes
+	/// UIKit throw "Need an imageRef" (the crash seen while opening the install page).
+	private static func _safeLogoPNG() -> Data? {
+		guard
+			let image = UIImage(named: "Glyph"),
+			let cg = image.cgImage,
+			cg.width > 0, cg.height > 0
+		else { return nil }
+		let side: CGFloat = 240
+		let format = UIGraphicsImageRendererFormat()
+		format.scale = 1
+		let rendered = UIGraphicsImageRenderer(size: .init(width: side, height: side), format: format).image { ctx in
+			UIColor.white.setFill()
+			ctx.fill(.init(x: 0, y: 0, width: side, height: side))
+			UIImage(cgImage: cg).withRenderingMode(.alwaysOriginal).draw(in: .init(x: 20, y: 20, width: side - 40, height: side - 40))
+		}
+		return rendered.pngData()
+	}
+
 	var html: String {
 		// Show the feasar ++ logo instead of an empty black page; the install redirect still fires.
 		var logoTag = ""
-		if
-			let image = UIImage(named: "AppIcon") ?? UIImage(named: "Glyph"),
-			let data = image.pngData()
-		{
+		if let data = Self._safeLogoPNG() {
 			let b64 = data.base64EncodedString()
 			logoTag = "<img src=\"data:image/png;base64,\(b64)\" style=\"width:120px;height:120px;border-radius:26%;\"/>"
 		}

@@ -6,14 +6,14 @@ import Zsign
 /// The experimental update accepts only the designated newer Feasar++ test build.
 struct SelfUpdatePackage: AppInfoPresentable {
 	static let expectedIdentifier = "ishayi.feasarplus"
-	static let expectedVersion = "1.9.1"
-	static let expectedBuild = "1901"
+	static let expectedVersion = "1.9.3"
+	static let expectedBuild = "1903"
 	static let maxBytes = 64 * 1024 * 1024
 
 	private static let releasePublicKey = """
 	-----BEGIN PUBLIC KEY-----
-	MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEquDh+kemVvRQek4F48SoMNDENuMA
-	oCEgs558vmlQB+l8PYphSYiT9qWUF37vVpXTjnWTQo2O3aBt2XzIeRszQA==
+	MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5Z2fVHR3nRHsyX2v8VSGTYXx+NPb
+	1f2NH37JXnUfNRhyP79Rc112b1wcvLHQ+WVQWQ1kCXONDwhOqN0fNmVCww==
 	-----END PUBLIC KEY-----
 	"""
 	private static let releaseMarker = Data("FEASAR-UPDATE-TEST-1:".utf8)
@@ -148,7 +148,7 @@ extension SelfUpdatePackage {
 
 		var errorDescription: String? {
 			switch self {
-			case .notTestBuild: .localized("Choose the Feasar++ 1.9.1 test IPA.")
+			case .notTestBuild: .localized("Choose the Feasar++ 1.9.3 test IPA.")
 			case .download: .localized("Use a direct HTTPS link to the test IPA.")
 			case .badSignature: .localized("This IPA could not be verified as the original test update.")
 			case .signing: .localized("Signing failed. Check your certificate and provisioning profile.")

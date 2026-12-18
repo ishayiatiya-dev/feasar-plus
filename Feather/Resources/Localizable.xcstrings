@@ -32608,13 +32608,13 @@
         }
       }
     },
-    "Choose the Feasar++ 1.9.1 test IPA." : {
+    "Choose the Feasar++ 1.9.3 test IPA." : {
       "extractionState" : "manual",
       "localizations" : {
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "בחר את קובץ הבדיקה של פאסטר פלוס 1.9.1."
+            "value" : "בחר את קובץ הבדיקה של פאסטר פלוס 1.9.3."
           }
         }
       }
@@ -32663,13 +32663,13 @@
         }
       }
     },
-    "Install 1.9.1" : {
+    "Install 1.9.3" : {
       "extractionState" : "manual",
       "localizations" : {
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "התקן את גרסה 1.9.1"
+            "value" : "התקן את גרסה 1.9.3"
           }
         }
       }
@@ -32718,13 +32718,13 @@
         }
       }
     },
-    "The Feasar++ 1.9.1 test update is installed." : {
+    "The Feasar++ 1.9.3 test update is installed." : {
       "extractionState" : "manual",
       "localizations" : {
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "עדכון הבדיקה של פאסטר פלוס 1.9.1 מותקן."
+            "value" : "עדכון הבדיקה של פאסטר פלוס 1.9.3 מותקן."
           }
         }
       }

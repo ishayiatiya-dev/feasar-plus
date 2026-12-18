@@ -32,7 +32,7 @@ struct SelfUpdateView: View {
 				if Bundle.main.bundleIdentifier == SelfUpdatePackage.expectedIdentifier,
 					installedVersion == SelfUpdatePackage.expectedVersion,
 					installedBuild == SelfUpdatePackage.expectedBuild {
-					Label(.localized("The Feasar++ 1.9.1 test update is installed."), systemImage: "checkmark.circle")
+					Label(.localized("The Feasar++ 1.9.3 test update is installed."), systemImage: "checkmark.circle")
 				}
 			}
 			Section {
@@ -106,7 +106,7 @@ struct SelfUpdateView: View {
 					Button {
 						startInstall()
 					} label: {
-						Label(.localized("Install 1.9.1"), systemImage: "arrow.down.app")
+						Label(.localized("Install 1.9.3"), systemImage: "arrow.down.app")
 					}
 					Text(.localized("Confirm the iPhone install prompt. Keep Feasar++ open until it says the package was sent to iOS."))
 					Text(.localized("Semi Local uses its usual external manifest service. It receives the app name, identifier, version and loopback address, not the IPA or signing certificate."))

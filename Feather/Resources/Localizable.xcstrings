@@ -131,6 +131,36 @@
             }
           }
         },
+        "lt" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld programos"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld programos"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld programa"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld programų"
+                }
+              }
+            }
+          }
+        },
         "pl" : {
           "variations" : {
             "plural" : {
@@ -210,6 +240,36 @@
                 "stringUnit" : {
                   "state" : "translated",
                   "value" : "%lld אפליקציות"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld приложения"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld приложений"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld приложение"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld приложения"
                 }
               }
             }
@@ -346,6 +406,36 @@
             }
           }
         },
+        "lt" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dienos"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dienos"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld diena"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dienų"
+                }
+              }
+            }
+          }
+        },
         "pl" : {
           "variations" : {
             "plural" : {
@@ -425,6 +515,36 @@
                 "stringUnit" : {
                   "state" : "translated",
                   "value" : "%lld ימים"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дня"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дней"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld день"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дня"
                 }
               }
             }
@@ -526,6 +646,36 @@
             "value" : "%lld개 소스"
           }
         },
+        "lt" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld šaltiniai"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld šaltinio"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld šaltinis"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld šaltinių"
+                }
+              }
+            }
+          }
+        },
         "pl" : {
           "variations" : {
             "plural" : {
@@ -597,6 +747,36 @@
               }
             }
           }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld источника"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld источников"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld источник"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld источника"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -646,6 +826,12 @@
             "value" : "필요한 시스템 Dylib %lld개가 표시되지 않았습니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerodoma reikalingų sistemos dylib: %lld."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -674,6 +860,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld ספריות מערכת נדרשות אינן מוצגות."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не показано обязательных системных dylib: %lld."
           }
         }
       }
@@ -723,6 +915,12 @@
             "value" : "정보"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apie"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -751,6 +949,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אודות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "О приложении"
           }
         }
       }
@@ -787,6 +991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@에 대하여"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apie %@"
           }
         },
         "pl" : {
@@ -902,6 +1112,12 @@
             "value" : "추가"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pridėti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -985,6 +1201,12 @@
             "value" : "소스 추가"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pridėti šaltinį"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1014,6 +1236,12 @@
             "state" : "translated",
             "value" : "הוסף מאגר"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить источник"
+          }
         }
       }
     },
@@ -1036,6 +1264,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "애플리케이션 서명에 사용되는 인증서를 추가하고 관리합니다."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pridėkite ir tvarkykite programoms pasirašyti naudojamus sertifikatus."
           }
         },
         "pl" : {
@@ -1066,6 +1300,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הוסף ונהל תעודות לחתימה על אפליקציות."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавляйте сертификаты для подписи приложений и управляйте ими."
           }
         }
       }
@@ -1198,6 +1438,12 @@
             "value" : "앱에 대한 현지화된 설명을 추가합니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prideda programos lokalizuotą aprašymą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1226,6 +1472,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מוסיף את התיאור המתורגם של האפליקציה."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавляет локализованное описание приложения."
           }
         }
       }
@@ -1287,6 +1539,12 @@
             "value" : "고급"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papildomai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1316,6 +1574,12 @@
             "state" : "translated",
             "value" : "מתקדם"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дополнительно"
+          }
         }
       }
     },
@@ -1338,6 +1602,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "고급 설치 방법"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Išplėstinis diegimo metodas"
           }
         },
         "pl" : {
@@ -1368,6 +1638,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שיטת התקנה מתקדמת"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Расширенный способ установки"
           }
         }
       }
@@ -1417,6 +1693,12 @@
             "value" : "모두"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visi"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1445,6 +1727,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הכל"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все"
           }
         }
       }
@@ -1495,6 +1783,12 @@
             "value" : "모든 저장소"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visos saugyklos"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1523,6 +1817,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כל המאגרים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все репозитории"
           }
         }
       }
@@ -1572,6 +1872,12 @@
             "value" : "모든 앱 파일은 문서 폴더에 포함되어 있으며, 다음은 해당 폴더로 빠르게 갈 수 있는 링크들 입니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visi programos failai laikomi dokumentų kataloge. Čia pateikiamos kelios greitosios nuorodos į juos."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1600,6 +1906,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כל קבצי האפליקציה נמצאים בתיקיית המסמכים. הנה כמה קיצורים אליהם."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все файлы приложения хранятся в папке документов. Вот несколько быстрых ссылок на них."
           }
         }
       }
@@ -1649,6 +1961,12 @@
             "value" : "대체 아이콘"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alternatyvios piktogramos"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1677,6 +1995,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אייקונים חלופיים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Альтернативные значки"
           }
         }
       }
@@ -1727,6 +2051,12 @@
             "value" : "멋진 애플리케이션"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuostabi programa"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1755,6 +2085,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפליקציה מעולה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Замечательное приложение"
           }
         }
       }
@@ -1804,6 +2140,12 @@
             "value" : "앱 기능"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programos funkcijos"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1833,6 +2175,12 @@
             "state" : "translated",
             "value" : "יכולות האפליקציה"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Возможности приложения"
+          }
         }
       }
     },
@@ -1855,6 +2203,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "앱 아이콘"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programos piktograma"
           }
         },
         "pl" : {
@@ -1885,6 +2239,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אייקון האפליקציה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Значок приложения"
           }
         }
       }
@@ -1934,6 +2294,12 @@
             "value" : "앱ID 이름"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppID pavadinimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1962,6 +2328,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שם AppID"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Название AppID"
           }
         }
       }
@@ -2021,6 +2393,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "외관"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Išvaizda"
           }
         },
         "pl" : {
@@ -2106,6 +2484,12 @@
             "value" : "압축 및 보관"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archyvavimas ir glaudinimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2134,6 +2518,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ארכיון ודחיסה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Архивация и сжатие"
           }
         }
       }
@@ -2291,6 +2681,12 @@
             "value" : "잘못된 비밀번호"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neteisingas slaptažodis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2362,6 +2758,12 @@
             "value" : " 최고"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geriausias"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2390,6 +2792,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הטוב ביותר"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Максимальное"
           }
         }
       }
@@ -2449,6 +2857,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "큰 설명"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Didelis aprašymas"
           }
         },
         "pl" : {
@@ -2534,6 +2948,12 @@
             "value" : "번들"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paketas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2562,6 +2982,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "חבילה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бандл"
           }
         }
       }
@@ -2694,6 +3120,12 @@
             "value" : "기본적으로 앱의 현지화된 제목은 변경되지 않지만, 이 옵션을 선택하면 기본 설정이 무시됩니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagal numatytuosius nustatymus lokalizuoti programos pavadinimai nekeičiami, tačiau ši parinktis tai pakeičia."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2722,6 +3154,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כברירת מחדל כותרות האפליקציה המתורגמות לא משתנות. אפשרות זו משנה אותן."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По умолчанию локализованные названия приложения не изменяются, но эта опция переопределяет их."
           }
         }
       }
@@ -2783,6 +3221,12 @@
             "value" : "취소"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atšaukti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2792,7 +3236,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отменить"
+            "value" : "Отмена"
           }
         },
         "tr" : {
@@ -2842,6 +3286,12 @@
             "value" : "카테고리"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kategorija"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2870,6 +3320,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "קטגוריה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Категория"
           }
         }
       }
@@ -2919,6 +3375,12 @@
             "value" : "인증서"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sertifikatas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2947,6 +3409,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "תעודה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сертификат"
           }
         }
       }
@@ -3009,6 +3477,12 @@
             "value" : "인증서"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sertifikatai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3068,6 +3542,12 @@
             "value" : "인증서가 성공적으로 업데이트되었습니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sertifikatai sėkmingai atnaujinti."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3096,6 +3576,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "התעודות עודכנו בהצלחה."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сертификаты успешно обновлены."
           }
         }
       }
@@ -3145,6 +3631,12 @@
             "value" : "변경"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keisti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3174,6 +3666,12 @@
             "state" : "translated",
             "value" : "שנה"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить"
+          }
         }
       }
     },
@@ -3190,6 +3688,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "표시이름 변경"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keisti slapyvardį"
           }
         },
         "pl" : {
@@ -3214,6 +3718,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שנה כינוי"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить псевдоним"
           }
         }
       }
@@ -3251,6 +3761,12 @@
             "value" : "리보크 확인"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tikrinti atšaukimą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3280,6 +3796,12 @@
             "state" : "translated",
             "value" : "בדוק ביטול תעודה"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить отзыв"
+          }
         }
       }
     },
@@ -3292,6 +3814,12 @@
             "value" : "Check for Updates"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tikrinti, ar yra naujinimų"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3302,6 +3830,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בדוק עדכונים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить обновления"
           }
         }
       }
@@ -3352,6 +3886,12 @@
             "value" : "파일에서 선택하기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirinkti iš Failų"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3380,6 +3920,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בחר מקבצים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать из «Файлов»"
           }
         }
       }
@@ -3430,6 +3976,12 @@
             "value" : "사진에서 선택하기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirinkti iš Nuotraukų"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3458,6 +4010,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בחר מתמונות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать из «Фото»"
           }
         }
       }
@@ -3792,6 +4350,12 @@
             "value" : "닫기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uždaryti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3820,6 +4384,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "סגור"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрыть"
           }
         }
       }
@@ -4047,6 +4617,12 @@
             "value" : "완료됨"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baigta"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4075,6 +4651,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הושלם"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Завершено"
           }
         }
       }
@@ -4125,6 +4707,12 @@
             "value" : "압축 수준"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glaudinimo lygis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4153,6 +4741,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "רמת דחיסה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень сжатия"
           }
         }
       }
@@ -4190,6 +4784,12 @@
             "value" : "앱 설치 방식, zip 압축 수준 및 앱에 대한 맞춤 수정 사항을 구성합니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfigūruokite programų diegimo būdą, ZIP glaudinimo lygius ir pasirinktines programų modifikacijas."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4218,6 +4818,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הגדר את דרך ההתקנה של האפליקציה, את רמות דחיסת ה-zip ושינויים מותאמים לאפליקציות."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройте способ установки приложений, уровни ZIP-сжатия и пользовательские модификации."
           }
         }
       }
@@ -4374,6 +4980,12 @@
             "value" : "복사"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopijuoti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4445,6 +5057,12 @@
             "value" : "다운로드 URL 복사"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopijuoti atsisiuntimo URL"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4473,6 +5091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "העתק קישורי הורדה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Копировать ссылки для загрузки"
           }
         }
       }
@@ -4724,6 +5348,12 @@
             "value" : "크레딧"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kūrėjai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4783,6 +5413,12 @@
             "value" : "맟춤 테마 색상"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirinktinė temos spalva"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4811,6 +5447,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "צבע ערכת נושא מותאם"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свой цвет темы"
           }
         }
       }
@@ -4860,6 +5502,12 @@
             "value" : "맞춤 설정"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pritaikymas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4888,6 +5536,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "התאמה אישית"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Персонализация"
           }
         }
       }
@@ -5109,6 +5763,12 @@
             "value" : "다크"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamsi"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5137,6 +5797,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כהה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тёмная"
           }
         }
       }
@@ -5186,6 +5852,12 @@
             "value" : "날짜"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5214,6 +5886,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "תאריך"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дата"
           }
         }
       }
@@ -5275,6 +5953,12 @@
             "value" : "날짜 추가됨"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pridėjimo data"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5303,6 +5987,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "תאריך הוספה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дата добавления"
           }
         }
       }
@@ -5362,6 +6052,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "기본"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numatytasis"
           }
         },
         "pl" : {
@@ -5435,6 +6131,12 @@
             "value" : "앱의 기본 스타일, 설명만 포함"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numatytasis programos stilius, apima tik paantraštę."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5463,6 +6165,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "סגנון ברירת המחדל של האפליקציה, כולל כותרת משנה בלבד."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стиль приложения по умолчанию, содержит только подзаголовок."
           }
         }
       }
@@ -5522,6 +6230,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "삭제"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ištrinti"
           }
         },
         "pl" : {
@@ -5595,6 +6309,12 @@
             "value" : "서명 후 삭제"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ištrinti po pasirašymo"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5623,6 +6343,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מחק לאחר החתימה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалять после подписи"
           }
         }
       }
@@ -6028,6 +6754,12 @@
             "value" : "설명"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aprašymas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6057,6 +6789,12 @@
             "state" : "translated",
             "value" : "תיאור"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Описание"
+          }
         }
       }
     },
@@ -6079,6 +6817,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "개발자"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kūrėjas"
           }
         },
         "pl" : {
@@ -6109,6 +6853,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מפתח"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разработчик"
           }
         }
       }
@@ -6217,6 +6967,12 @@
             "value" : "Disable Liquid Glass"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Išjungti Liquid Glass"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6227,6 +6983,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כבה Liquid Glass"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключить Liquid Glass"
           }
         }
       }
@@ -6286,6 +7048,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "닫기"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atmesti"
           }
         },
         "pl" : {
@@ -6369,6 +7137,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "표시 이름"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rodomi pavadinimai"
           }
         },
         "pl" : {
@@ -6518,6 +7292,18 @@
             "state" : "translated",
             "value" : "להוריד ולהתקין את הקובץ הזה?"
           }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ar norite atsisiųsti ir įdiegti šį failą?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загрузить и установить этот файл?"
+          }
         }
       }
     },
@@ -6548,6 +7334,12 @@
             "value" : "인증서를 외부 앱으로 내보내시겠습니까? 해당 앱은 귀하의 인증서를 사용하여 앱에 서명할 수 있게 됩니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ar norite eksportuoti savo sertifikatą į išorinę programą? Ta programa galės pasirašyti programas naudodama jūsų sertifikatą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6576,6 +7368,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "לייצא את התעודה שלך לאפליקציה חיצונית? האפליקציה תוכל לחתום על אפליקציות בעזרת התעודה שלך."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экспортировать сертификат во внешнее приложение? Оно сможет подписывать приложения вашим сертификатом."
           }
         }
       }
@@ -6635,6 +7433,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "후원"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paaukoti"
           }
         },
         "pl" : {
@@ -6731,6 +7535,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "후원"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aukos"
           }
         },
         "pl" : {
@@ -6906,6 +7716,12 @@
             "value" : "StosVPN 다운로드"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atsisiųsti StosVPN"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6935,6 +7751,12 @@
             "state" : "translated",
             "value" : "הורד את StosVPN"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скачать StosVPN"
+          }
         }
       }
     },
@@ -6947,6 +7769,12 @@
             "value" : "Download Update"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atsisiųsti naujinimą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6957,6 +7785,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הורד עדכון"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скачать обновление"
           }
         }
       }
@@ -7012,6 +7846,12 @@
             "value" : "Dylibs"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dylib"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7041,6 +7881,12 @@
             "state" : "translated",
             "value" : "ספריות Dylib"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dylib"
+          }
         }
       }
     },
@@ -7063,6 +7909,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "역동적 아이콘"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dinaminės piktogramos"
           }
         },
         "pl" : {
@@ -7093,6 +7945,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אייקונים דינמיים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Динамические значки"
           }
         }
       }
@@ -7130,6 +7988,12 @@
             "value" : "Liquid Glass 활성화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įjungti Liquid Glass"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7158,6 +8022,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הפעל Liquid Glass"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включить Liquid Glass"
           }
         }
       }
@@ -7207,6 +8077,12 @@
             "value" : "어떤 보호 기능을 활성화하든, 서명하는 앱의 번들 식별자에 임의의 문자열이 추가됩니다. 이는 사용자의 Apple 계정이 Apple 측에서 의심 대상으로 표시되지 않도록 하기 위함입니다. 하지만 서명 서비스를 이용할 경우에는 이 사항을 무시해도 됩니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įjungus bet kurią apsaugą, prie pasirašomų programų paketo identifikatorių pridedama atsitiktinė eilutė, kad „Apple“ nepažymėtų jūsų Apple ID. Naudojant pasirašymo paslaugą to galite nepaisyti."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7235,6 +8111,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הפעלת כל הגנה תוסיף מחרוזת אקראית למזהי החבילה של האפליקציות שאתה חותם, כדי שה-Apple ID שלך לא יסומן על ידי אפל. אם אתה משתמש בשירות חתימה אפשר להתעלם מזה."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "При включении любой защиты к идентификаторам бандлов подписываемых приложений добавляется случайная строка, чтобы Apple не пометила ваш Apple ID. При использовании сервиса подписи это можно игнорировать."
           }
         }
       }
@@ -7273,6 +8155,12 @@
             "value" : "%@를 즐기시고 있나요?"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Patinka %@?"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7301,6 +8189,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "נהנה מ-%@?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нравится %@?"
           }
         }
       }
@@ -7360,6 +8254,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "비밀번호를 입력하세요"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įveskite slaptažodį"
           }
         },
         "pl" : {
@@ -7433,6 +8333,12 @@
             "value" : "소스 URL를 입력하세요"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įveskite šaltinio URL"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7461,6 +8367,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הזן כתובת מאגר"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите URL источника"
           }
         }
       }
@@ -7510,6 +8422,12 @@
             "value" : "검증을 시작하려면 URL를 입력하세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įveskite URL, kad pradėtumėte tikrinimą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7538,6 +8456,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הזן כתובת כדי להתחיל בדיקה."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите URL, чтобы начать проверку."
           }
         }
       }
@@ -7599,6 +8523,12 @@
             "value" : "개인 키에 설정된 비밀번호를 입력하세요. 비밀번호가 필요하지 않은 경우에는 비워 두세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įveskite privataus rakto slaptažodį. Palikite tuščią, jei slaptažodžio nereikia."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7608,7 +8538,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Введите пароль, связанный с закрытым ключом, оставьте поле пустым, если пароль не требуется."
+            "value" : "Введите пароль закрытого ключа. Оставьте поле пустым, если пароль не требуется."
           }
         },
         "tr" : {
@@ -7682,6 +8612,12 @@
             "value" : "권한"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entitlements"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7710,6 +8646,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הרשאות (Entitlements)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entitlements"
           }
         }
       }
@@ -7745,6 +8687,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "오류"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klaida"
           }
         },
         "pl" : {
@@ -7854,6 +8802,12 @@
             "value" : "실행 파일"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vykdomasis failas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7882,6 +8836,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "קובץ הרצה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исполняемый файл"
           }
         }
       }
@@ -7931,6 +8891,12 @@
             "value" : "기존 Dylib"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esami dylib"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7959,6 +8925,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ספריות Dylib קיימות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Существующие dylib"
           }
         }
       }
@@ -7996,6 +8968,12 @@
             "value" : "실험"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eksperimentai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8024,6 +9002,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ניסויים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эксперименты"
           }
         }
       }
@@ -8077,6 +9061,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "만료됨"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebegalioja"
           }
         },
         "pl" : {
@@ -8162,6 +9152,12 @@
             "value" : "만료"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baigia galioti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8190,6 +9186,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "תוקף עד"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Истекает"
           }
         }
       }
@@ -8240,6 +9242,12 @@
             "value" : "내보내기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eksportuoti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8268,6 +9276,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ייצוא"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экспорт"
           }
         }
       }
@@ -8299,6 +9313,12 @@
             "value" : "인증서 내보내기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eksportuoti sertifikatą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8327,6 +9347,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ייצוא תעודה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экспортировать сертификат"
           }
         }
       }
@@ -8376,6 +9402,12 @@
             "value" : "다운로드에 실패했습니다, 인터넷 연결 상태를 확인하고 다시 시도하세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nepavyko atsisiųsti. Patikrinkite interneto ryšį ir bandykite dar kartą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8404,6 +9436,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ההורדה נכשלה. בדוק את החיבור לאינטרנט ונסה שוב."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось загрузить. Проверьте подключение к интернету и повторите попытку."
           }
         }
       }
@@ -8439,6 +9477,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "추천"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rekomenduojami"
           }
         },
         "pl" : {
@@ -8548,6 +9592,12 @@
             "value" : "기능"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funkcijos"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8644,6 +9694,12 @@
             "value" : "파일 공유"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failų bendrinimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8653,7 +9709,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешить просмотр документов"
+            "value" : "Общий доступ к файлам"
           }
         },
         "tr" : {
@@ -8727,6 +9783,12 @@
             "value" : "파일"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8755,6 +9817,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "קבצים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файлы"
           }
         }
       }
@@ -8804,6 +9872,12 @@
             "value" : "필터 기준"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filtruoti pagal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8832,6 +9906,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "סנן לפי"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фильтр"
           }
         }
       }
@@ -8881,6 +9961,12 @@
             "value" : "강제 현지화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Priverstinė lokalizacija"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8909,6 +9995,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אילוץ תרגום"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Принудительная локализация"
           }
         }
       }
@@ -8958,6 +10050,12 @@
             "value" : "프레임워크"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karkasai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8986,6 +10084,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פריימוורקים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фреймворки"
           }
         }
       }
@@ -9035,6 +10139,12 @@
             "value" : "프레임워크 & 플러그인"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karkasai ir papildiniai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9063,6 +10173,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פריימוורקים ותוספים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фреймворки и плагины"
           }
         }
       }
@@ -9207,6 +10323,12 @@
             "value" : "완전한 로컬"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visiškai vietinis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9235,6 +10357,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מקומי מלא"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Полностью локально"
           }
         }
       }
@@ -9272,6 +10400,12 @@
             "value" : "게임 모드"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Žaidimo režimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9300,6 +10434,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מצב משחק"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Игровой режим"
           }
         }
       }
@@ -9353,6 +10493,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "기본"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bendra"
           }
         },
         "pl" : {
@@ -9414,6 +10560,12 @@
             "value" : "받기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gauti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9442,6 +10594,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "קבל"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Получить"
           }
         }
       }
@@ -9492,6 +10650,12 @@
             "value" : "정보 보기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gauti informaciją"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9520,6 +10684,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מידע"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Информация"
           }
         }
       }
@@ -9569,6 +10739,12 @@
             "value" : "후원을 통해 저희의 비공개 디스코드 서버에 가입하시면, 향후 업데이트, 베타 버전, 그리고 여러분의 이용 경험을 더욱 향상시킬 수 있는 방안에 대해 논의하는 자리에 참여하실 수 있습니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paaukokite ir gaukite prieigą prie mūsų slapto Discord, kur kalbame apie būsimus naujinimus, beta versijas ir galimus būdus pagerinti jūsų patirtį."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9597,6 +10773,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "קבל גישה לדיסקורד הסודי שלנו בתרומה. שם אנחנו מדברים על עדכונים עתידיים, גרסאות בטא ודרכים לשפר את החוויה שלך."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пожертвуйте и получите доступ к нашему закрытому Discord, где мы обсуждаем будущие обновления, бета-версии и возможные способы улучшить ваш опыт."
           }
         }
       }
@@ -9634,6 +10816,12 @@
             "value" : "첫 번째 저장소를 추가하여 시작하세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pradėkite pridėdami pirmąją saugyklą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9662,6 +10850,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "התחל בהוספת המאגר הראשון שלך."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начните с добавления первого репозитория."
           }
         }
       }
@@ -9699,6 +10893,12 @@
             "value" : "첫 번째 IPA 파일을 가져와 시작하세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pradėkite importuodami pirmąjį IPA failą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9727,6 +10927,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "התחל בייבוא קובץ ה-IPA הראשון שלך."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начните с импорта первого IPA-файла."
           }
         }
       }
@@ -9764,6 +10970,12 @@
             "value" : "첫 번째 인증서를 가져와서 서명을 시작하세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Norėdami pradėti pasirašyti, importuokite pirmąjį sertifikatą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9792,6 +11004,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "התחל לחתום בייבוא התעודה הראשונה שלך."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы начать подписывать, импортируйте первый сертификат."
           }
         }
       }
@@ -9853,6 +11071,12 @@
             "value" : "GitHub 저장소"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub saugykla"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9862,7 +11086,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "GitHub репозиторий"
+            "value" : "Репозиторий GitHub"
           }
         },
         "tr" : {
@@ -9924,6 +11148,12 @@
             "value" : "우리의 GitHub에서 별을 주세요!"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apsilankykite mūsų GitHub ir duokite mums žvaigždutę!"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9952,6 +11182,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "היכנס ל-GitHub שלנו ותן לנו כוכב!"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загляните на наш GitHub и поставьте звезду!"
           }
         }
       }
@@ -10001,6 +11237,12 @@
             "value" : "Heartbeat"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heartbeat"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10026,6 +11268,12 @@
           }
         },
         "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heartbeat"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Heartbeat"
@@ -10078,6 +11326,12 @@
             "value" : "도움"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagalba"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10106,6 +11360,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "עזרה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Справка"
           }
         }
       }
@@ -10155,6 +11415,12 @@
             "value" : "숨겨진"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paslėpta"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10183,6 +11449,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מוסתר"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыто"
           }
         }
       }
@@ -10242,6 +11514,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "식별자"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identifikatorius"
           }
         },
         "pl" : {
@@ -10327,6 +11605,12 @@
             "value" : "식별자 접두사"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identifikatoriaus priešdėlis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10355,6 +11639,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "קידומת מזהה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Префикс идентификатора"
           }
         }
       }
@@ -10404,6 +11694,12 @@
             "value" : "식별자"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identifikatoriai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10432,6 +11728,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מזהים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Идентификаторы"
           }
         }
       }
@@ -10469,6 +11771,12 @@
             "value" : "앱 내에서 문제가 발생할 경우 GitHub 저장소를 통해 이슈를 등록해 주세요. 이슈를 등록할 때는 자세한 정보를 반드시 포함해 주세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jei programoje kils problemų, praneškite apie jas GitHub saugykloje. Pateikdami pranešimą nurodykite išsamią informaciją."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10497,6 +11805,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אם יש בעיה באפליקציה, דווח עליה דרך מאגר GitHub. בדיווח כלול מידע מפורט."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если в приложении возникнут проблемы, сообщите о них в репозитории GitHub. При отправке обращения укажите подробную информацию."
           }
         }
       }
@@ -10654,6 +11968,12 @@
             "value" : "가져오기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importuoti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10737,6 +12057,12 @@
             "value" : "인증서 가져오기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importuoti sertifikato failą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10765,6 +12091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ייבוא קובץ תעודה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Импортировать файл сертификата"
           }
         }
       }
@@ -10814,6 +12146,12 @@
             "value" : "페어링 파일 가져오기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importuoti suporavimo failą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10842,6 +12180,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ייבוא קובץ זיווג"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Импортировать файл сопряжения"
           }
         }
       }
@@ -10891,6 +12235,12 @@
             "value" : "프로비저닝 파일 가져오기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importuoti provisioning failą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10919,6 +12269,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ייבוא קובץ Provisioning"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Импортировать файл provisioning"
           }
         }
       }
@@ -10969,6 +12325,12 @@
             "value" : "파일에서 가져오기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importuoti iš Failų"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10997,6 +12359,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ייבוא מקבצים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Импорт из «Файлов»"
           }
         }
       }
@@ -11045,6 +12413,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "URL에서 가져오기"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importuoti iš URL"
           }
         },
         "pl" : {
@@ -11237,6 +12611,12 @@
             "value" : "가져옴"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importuota"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11265,6 +12645,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "יובאו"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Импортировано"
           }
         }
       }
@@ -11409,6 +12795,12 @@
             "value" : "정보"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informacija"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11438,6 +12830,12 @@
             "state" : "translated",
             "value" : "מידע"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Инфо"
+          }
         }
       }
     },
@@ -11460,6 +12858,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "정보"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informacija"
           }
         },
         "pl" : {
@@ -11491,6 +12895,12 @@
             "state" : "translated",
             "value" : "מידע"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Информация"
+          }
         }
       }
     },
@@ -11515,6 +12925,12 @@
             "value" : "확장 기능에 주입"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įterpti į plėtinius"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11537,6 +12953,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הזרקה להרחבות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Внедрять в расширения"
           }
         }
       }
@@ -11580,6 +13002,12 @@
             "value" : "주입 폴더"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įterpimo aplankas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11608,6 +13036,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "תיקיית הזרקה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка внедрения"
           }
         }
       }
@@ -11651,6 +13085,12 @@
             "value" : "주입 경로"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įterpimo kelias"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11679,6 +13119,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "נתיב הזרקה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путь внедрения"
           }
         }
       }
@@ -11738,6 +13184,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "설치"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įdiegti"
           }
         },
         "pl" : {
@@ -11805,6 +13257,12 @@
             "value" : "서명 후 설치"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įdiegti po pasirašymo"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11834,6 +13292,12 @@
             "state" : "translated",
             "value" : "התקן לאחר החתימה"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устанавливать после подписи"
+          }
         }
       }
     },
@@ -11846,6 +13310,12 @@
             "value" : "Install Current Version"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įdiegti dabartinę versiją"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11856,6 +13326,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "התקן את הגרסה הנוכחית"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установить текущую версию"
           }
         }
       }
@@ -11893,6 +13369,12 @@
             "value" : "설치"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diegimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11921,6 +13403,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "התקנה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установка"
           }
         }
       }
@@ -11970,6 +13458,12 @@
             "value" : "설치 유형"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diegimo tipas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11998,6 +13492,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "סוג התקנה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Способ установки"
           }
         }
       }
@@ -12035,6 +13535,12 @@
             "value" : "설치 중"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diegiama"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12063,6 +13569,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מתקין"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установка"
           }
         }
       }
@@ -12094,6 +13606,12 @@
             "value" : "Discord에 참여하세요!"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prisijunkite prie mūsų Discord"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12122,6 +13640,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הצטרף אלינו בדיסקורד"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Присоединяйтесь к нам в Discord"
           }
         }
       }
@@ -12349,6 +13873,12 @@
             "value" : "저장소 설정 방법에 대해 자세히 알아보세요..."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sužinokite daugiau, kaip sukurti saugyklą…"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12378,6 +13908,12 @@
             "state" : "translated",
             "value" : "למד איך להקים מאגר…"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Узнайте, как настроить репозиторий…"
+          }
         }
       }
     },
@@ -12396,6 +13932,12 @@
             "value" : "적게"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mažiau"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12412,6 +13954,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פחות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Меньше"
           }
         }
       }
@@ -12474,6 +14022,12 @@
             "value" : "라이브러리"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biblioteka"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12502,6 +14056,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ספרייה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Библиотека"
           }
         }
       }
@@ -12551,6 +14111,12 @@
             "value" : "라이브러리 셀 외관"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliotekos elementų išvaizda"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12579,6 +14145,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מראה פריטי הספרייה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вид ячеек библиотеки"
           }
         }
       }
@@ -12610,6 +14182,12 @@
             "value" : "라이트"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šviesi"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12638,6 +14216,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בהיר"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Светлая"
           }
         }
       }
@@ -12751,6 +14335,18 @@
             "state" : "translated",
             "value" : "מיזוג הרשאות"
           }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sujungti entitlements"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Объединять entitlements"
+          }
         }
       }
     },
@@ -12800,6 +14396,12 @@
             "value" : "최소 요구 사항"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimalus reikalavimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12828,6 +14430,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "דרישה מינימלית"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Минимальная версия"
           }
         }
       }
@@ -12877,6 +14485,12 @@
             "value" : "기타"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įvairūs"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12905,6 +14519,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שונות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разное"
           }
         }
       }
@@ -13049,6 +14669,12 @@
             "value" : "수정"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keisti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13078,6 +14704,12 @@
             "state" : "translated",
             "value" : "שנה"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить"
+          }
         }
       }
     },
@@ -13100,6 +14732,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "더"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daugiau"
           }
         },
         "pl" : {
@@ -13130,6 +14768,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "עוד"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё"
           }
         }
       }
@@ -13191,6 +14835,12 @@
             "value" : "이름"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pavadinimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13219,6 +14869,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שם"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Название"
           }
         }
       }
@@ -13363,6 +15019,12 @@
             "value" : "새"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nauja"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13391,6 +15053,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "חדש"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новое"
           }
         }
       }
@@ -13452,6 +15120,12 @@
             "value" : "새로운 인증서"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naujas sertifikatas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13461,7 +15135,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добавить сертификаты"
+            "value" : "Новый сертификат"
           }
         },
         "tr" : {
@@ -13631,6 +15305,12 @@
             "value" : "표시이름 (선택 사항)"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slapyvardis (neprivaloma)"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13659,6 +15339,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כינוי (לא חובה)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Псевдоним (необязательно)"
           }
         }
       }
@@ -13696,6 +15382,12 @@
             "value" : "앱 없음"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nėra programų"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13724,6 +15416,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אין אפליקציות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет приложений"
           }
         }
       }
@@ -13773,6 +15471,12 @@
             "value" : "인증서 없음"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nėra sertifikato"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13801,6 +15505,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אין תעודה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет сертификата"
           }
         }
       }
@@ -13838,6 +15548,12 @@
             "value" : "인증서 없음"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nėra sertifikatų"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13867,6 +15583,12 @@
             "state" : "translated",
             "value" : "אין תעודות"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет сертификатов"
+          }
         }
       }
     },
@@ -13889,6 +15611,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "나열된 권한 없음"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entitlements nenurodyti."
           }
         },
         "pl" : {
@@ -13919,6 +15647,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אין הרשאות ברשימה."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entitlements не указаны."
           }
         }
       }
@@ -13956,6 +15690,12 @@
             "value" : "프레임워크나 플러그인을 찾을 수 없습니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karkasų ar papildinių nerasta."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13984,6 +15724,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "לא נמצאו פריימוורקים או תוספים."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фреймворки и плагины не найдены."
           }
         }
       }
@@ -14021,6 +15767,12 @@
             "value" : "아이콘을 찾을 수 없습니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piktogramų nerasta."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14050,6 +15802,12 @@
             "state" : "translated",
             "value" : "לא נמצאו אייקונים."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Значки не найдены."
+          }
         }
       }
     },
@@ -14072,6 +15830,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "개인정보 권한이 목록에 없습니다."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privatumo leidimų nenurodyta."
           }
         },
         "pl" : {
@@ -14102,6 +15866,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אין הרשאות פרטיות ברשימה."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешения конфиденциальности не указаны."
           }
         }
       }
@@ -14139,6 +15909,12 @@
             "value" : "저장소 없음"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nėra saugyklų"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14167,6 +15943,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אין מאגרים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет репозиториев"
           }
         }
       }
@@ -14305,6 +16087,12 @@
             "value" : "파일이 선택되지 않았습니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failai nepasirinkti."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14333,6 +16121,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "לא נבחרו קבצים."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файлы не выбраны."
           }
         }
       }
@@ -14382,6 +16176,12 @@
             "value" : "페어링 파일을 찾을 수 없습니다, 불러와 주세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suporavimo failo nerasta, importuokite jį."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14410,6 +16210,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "לא נמצא קובץ זיווג. ייבא אותו."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл сопряжения не найден, импортируйте его."
           }
         }
       }
@@ -14530,6 +16336,12 @@
             "value" : "복사할 소스 없음"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nėra šaltinių kopijuoti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14558,6 +16370,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אין מאגרים להעתקה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет источников для копирования"
           }
         }
       }
@@ -14595,6 +16413,12 @@
             "value" : "없음"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nėra"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14623,6 +16447,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ללא"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет"
           }
         }
       }
@@ -14682,6 +16512,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "좋아요"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerai"
           }
         },
         "pl" : {
@@ -14862,6 +16698,12 @@
             "value" : "localhost 주소만 사용하세요"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naudoti tik localhost adresą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14890,6 +16732,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "השתמש בכתובת localhost בלבד"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Использовать только адрес localhost"
           }
         }
       }
@@ -14939,6 +16787,12 @@
             "value" : "열기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atidaryti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14967,6 +16821,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פתח"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть"
           }
         }
       }
@@ -15016,6 +16876,12 @@
             "value" : "보관 열기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atidaryti archyvus"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15044,6 +16910,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פתח ארכיונים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть архивы"
           }
         }
       }
@@ -15093,6 +16965,12 @@
             "value" : "인증서 열기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atidaryti sertifikatus"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15121,6 +16999,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פתח תעודות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть сертификаты"
           }
         }
       }
@@ -15170,6 +17054,12 @@
             "value" : "문서 열기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atidaryti dokumentus"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15198,6 +17088,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פתח מסמכים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть документы"
           }
         }
       }
@@ -15235,6 +17131,12 @@
             "value" : "소스가 소개되기를 원하신다면 GitHub에서 [이슈](https://github.com/khcrysalis/Feather/issues)를 등록해 주세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sukurkite [pranešimą](https://github.com/khcrysalis/Feather/issues) GitHub, jei norite, kad jūsų šaltinis būtų rekomenduojamas."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15263,6 +17165,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פתח [issue](https://github.com/khcrysalis/Feather/issues) ב-GitHub אם אתה רוצה שהמאגר שלך יופיע ברשימת המומלצים."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создайте [обращение](https://github.com/khcrysalis/Feather/issues) на GitHub, если хотите, чтобы ваш источник попал в рекомендуемые."
+          }
+        }
+      }
+    },
+    "Open in Finder" : {
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתיחה ב-Finder"
           }
         }
       }
@@ -15324,6 +17242,12 @@
             "value" : "파일에서 열기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atidaryti Failuose"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15333,7 +17257,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открыть в Файлах"
+            "value" : "Открыть в «Файлах»"
           }
         },
         "tr" : {
@@ -15502,6 +17426,12 @@
             "value" : "PPQ 보호"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apsauga nuo PPQ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15511,7 +17441,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Включить защиту"
+            "value" : "Защита от PPQ"
           }
         },
         "tr" : {
@@ -15561,6 +17491,12 @@
             "value" : "PPQ 검사"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PPQ patikra"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15589,6 +17525,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בדיקת PPQ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверка PPQ"
           }
         }
       }
@@ -15624,6 +17566,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "패키징"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pakavimas"
           }
         },
         "pl" : {
@@ -15733,6 +17681,12 @@
             "value" : "페어링 파일 가이드"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suporavimo failo vadovas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15761,6 +17715,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מדריך קובץ זיווג"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Инструкция по файлу сопряжения"
           }
         }
       }
@@ -15822,6 +17782,12 @@
             "value" : "비밀번호"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slaptažodis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15881,6 +17847,12 @@
             "value" : "권한"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leidimai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15909,6 +17881,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הרשאות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешения"
           }
         }
       }
@@ -16053,6 +18031,12 @@
             "value" : "플랫폼"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Platforma"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16081,6 +18065,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "פלטפורמה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Платформа"
           }
         }
       }
@@ -16143,6 +18133,12 @@
             "value" : "비밀번호를 확인하고 다시 시도해 주세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Patikrinkite slaptažodį ir bandykite dar kartą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16152,7 +18148,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пожалуйста, проверьте пароль и попробуйте снова."
+            "value" : "Проверьте пароль и повторите попытку."
           }
         },
         "tr" : {
@@ -16226,6 +18222,12 @@
             "value" : "설정에서 유요한 인증서를 불러와 주세요."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eikite į nustatymus ir importuokite galiojantį sertifikatą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16254,6 +18256,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "היכנס להגדרות וייבא תעודה תקינה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перейдите в настройки и импортируйте действующий сертификат"
           }
         }
       }
@@ -16291,6 +18299,12 @@
             "value" : "서명 후"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po pasirašymo"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16319,6 +18333,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אחרי החתימה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "После подписи"
           }
         }
       }
@@ -16369,6 +18389,12 @@
             "value" : "이전 버전"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ankstesnės versijos"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16397,6 +18423,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "גרסאות קודמות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предыдущие версии"
           }
         }
       }
@@ -16428,6 +18460,12 @@
             "value" : "Pro Motion"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProMotion"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16453,6 +18491,12 @@
           }
         },
         "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProMotion"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ProMotion"
@@ -16493,6 +18537,12 @@
             "value" : "계속"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tęsti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16521,6 +18571,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "המשך"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Продолжить"
           }
         }
       }
@@ -16577,6 +18633,12 @@
             "value" : "속성"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Savybės"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16605,6 +18667,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מאפיינים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свойства"
           }
         }
       }
@@ -16654,6 +18722,12 @@
             "value" : "보호"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apsauga"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16682,6 +18756,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הגנה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Защита"
           }
         }
       }
@@ -16731,6 +18811,12 @@
             "value" : "모든 기기 프로비저닝"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visi įrenginiai provisioning"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16759,6 +18845,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Provision לכל המכשירים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все устройства в provisioning"
           }
         }
       }
@@ -16808,6 +18900,12 @@
             "value" : "프로비저닝된 기기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provisioning įrenginiai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16836,6 +18934,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מכשירים רשומים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устройства в provisioning"
           }
         }
       }
@@ -16885,6 +18989,12 @@
             "value" : "재서명"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirašyti iš naujo"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16913,6 +19023,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "חתימה מחדש"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подписать заново"
           }
         }
       }
@@ -16950,6 +19066,12 @@
             "value" : "준비"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paruošta"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16978,6 +19100,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מוכן"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
           }
         }
       }
@@ -17027,6 +19155,12 @@
             "value" : "제거"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šalinimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17055,6 +19189,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הסרה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаление"
           }
         }
       }
@@ -17104,6 +19244,12 @@
             "value" : "프로비저닝 제거"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pašalinti provisioning failą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17113,7 +19259,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Удалить Provisioning File"
+            "value" : "Удалить файл provisioning"
           }
         },
         "tr" : {
@@ -17187,6 +19333,12 @@
             "value" : "URL 스키마 제거"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pašalinti URL schemą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17196,7 +19348,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Удалить URLScheme"
+            "value" : "Удалить URL-схему"
           }
         },
         "tr" : {
@@ -17270,6 +19422,12 @@
             "value" : "Watch 자리표시자 제거"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pašalinti Watch vietos rezervavimo ženklą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17298,6 +19456,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הסר מציין מקום של Watch"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить заглушку Watch"
           }
         }
       }
@@ -17347,6 +19511,12 @@
             "value" : "베타 이용 권한을 획득한 후, 이와 같은 성가신 알림을 제거하세요!"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atsikratykite tokių erzinančių įspėjimų gavę prieigą prie beta versijos!"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17375,6 +19545,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הסר התראות מעצבנות כאלה אחרי קבלת גישה לבטא!"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Избавьтесь от таких надоедливых уведомлений, получив доступ к бета-версии!"
           }
         }
       }
@@ -17424,6 +19600,12 @@
             "value" : "이 알림 제거"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pašalinti šį įspėjimą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17452,6 +19634,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הסר את ההתראה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать это уведомление"
           }
         }
       }
@@ -17483,6 +19671,12 @@
             "value" : "프로비저닝 파일을 제거하면 서명 시 ‘mobileprovision’ 파일이 애플리케이션 내에 포함되지 않게 되어, 탐지를 방지하는 데 도움이 됩니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pašalinus provisioning failą, pasirašant mobileprovision failas nebus įterptas į programą, o tai padeda išvengti aptikimo."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17511,6 +19705,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הסרת קובץ ה-Provisioning תמנע הטמעה של קובץ mobileprovision בתוך האפליקציה בזמן החתימה, כדי לצמצם זיהוי."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаление файла provisioning исключит встраивание файла mobileprovision в приложение при подписи, что помогает избежать обнаружения."
           }
         }
       }
@@ -17548,6 +19748,12 @@
             "value" : "Substrate를 ElleKit으로 교체"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pakeisti Substrate į ElleKit"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17576,6 +19782,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "החלף את Substrate ב-ElleKit"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заменить Substrate на ElleKit"
           }
         }
       }
@@ -17623,6 +19835,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "교체"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pakeitimas"
           }
         },
         "pl" : {
@@ -17708,6 +19926,12 @@
             "value" : "저장소"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saugyklos"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17736,6 +19960,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מאגרים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Репозитории"
           }
         }
       }
@@ -17773,6 +20003,12 @@
             "value" : "이미 추가된 저장소입니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saugykla jau pridėta."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17801,6 +20037,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "המאגר כבר נוסף."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Репозиторий уже добавлен."
           }
         }
       }
@@ -17862,6 +20104,12 @@
             "value" : "재설정"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17871,7 +20119,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сброс"
+            "value" : "Сбросить"
           }
         },
         "tr" : {
@@ -17933,6 +20181,12 @@
             "value" : "모두 재설정"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti viską"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17961,6 +20215,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס הכל"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбросить всё"
           }
         }
       }
@@ -17998,6 +20258,12 @@
             "value" : "인증서 초기화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti sertifikatus"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18026,6 +20292,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס תעודות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбросить сертификаты"
           }
         }
       }
@@ -18063,6 +20335,12 @@
             "value" : "가져온 앱 초기화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti importuotas programas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18091,6 +20369,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס אפליקציות שיובאו"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбросить импортированные приложения"
           }
         }
       }
@@ -18128,6 +20412,12 @@
             "value" : "네트워크 캐시 초기화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti tinklo talpyklą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18156,6 +20446,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס מטמון רשת"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбросить сетевой кэш"
           }
         }
       }
@@ -18193,6 +20489,12 @@
             "value" : "설정 초기화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti nustatymus"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18221,6 +20523,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס הגדרות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбросить настройки"
           }
         }
       }
@@ -18258,6 +20566,12 @@
             "value" : "서명된 앱 초기화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti pasirašytas programas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18286,6 +20600,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס אפליקציות חתומות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбросить подписанные приложения"
           }
         }
       }
@@ -18323,6 +20643,12 @@
             "value" : "소스 초기화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti šaltinius"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18351,6 +20677,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס מאגרים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбросить источники"
           }
         }
       }
@@ -18388,6 +20720,12 @@
             "value" : "작업 캐시 초기화"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstatyti darbo talpyklą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18416,6 +20754,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס מטמון עבודה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбросить рабочий кэш"
           }
         }
       }
@@ -18453,6 +20797,12 @@
             "value" : "애플리케이션 소스, 인증서, 앱 및 일반 콘텐츠를 초기화합니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atstato programos šaltinius, sertifikatus, programas ir kitą bendrą turinį."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18481,6 +20831,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפס את מאגרי האפליקציה, התעודות, האפליקציות והתוכן הכללי."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбрасывает источники, сертификаты, приложения и прочие данные."
           }
         }
       }
@@ -18530,6 +20886,12 @@
             "value" : "Heartbeat 재시작"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paleisti Heartbeat iš naujo"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18558,6 +20920,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הפעל מחדש את Heartbeat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перезапустить Heartbeat"
           }
         }
       }
@@ -18607,6 +20975,12 @@
             "value" : "재시작 필요"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reikia paleisti iš naujo"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18635,6 +21009,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "נדרשת הפעלה מחדש"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Требуется перезапуск"
           }
         }
       }
@@ -18755,6 +21135,12 @@
             "value" : "리보크"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atšauktas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18783,6 +21169,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בוטלה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отозван"
           }
         }
       }
@@ -18832,6 +21224,12 @@
             "value" : "SSL 인증서"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SSL sertifikatai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18860,6 +21258,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "תעודות SSL"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SSL-сертификаты"
           }
         }
       }
@@ -18913,6 +21317,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "저장"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Išsaugoti"
           }
         },
         "pl" : {
@@ -19069,6 +21479,12 @@
             "value" : "스크린샷"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekrano nuotraukos"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19097,6 +21513,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "צילומי מסך"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скриншоты"
           }
         }
       }
@@ -19147,6 +21569,12 @@
             "value" : "소스별 모든 앱 보기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visos programos iš jūsų šaltinių"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19175,6 +21603,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ראה את כל האפליקציות מהמאגרים שלך"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все приложения из ваших источников"
           }
         }
       }
@@ -19224,6 +21658,12 @@
             "value" : "페어링 파일을 손에 넣으신 것 같네요!"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atrodo, jūs gavote savo suporavimo failą!"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19252,6 +21692,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "נראה שהשגת את קובץ הזיווג שלך!"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Похоже, вы раздобыли файл сопряжения!"
           }
         }
       }
@@ -19302,6 +21748,12 @@
             "value" : "대체 아이콘 선택"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirinkti alternatyvią piktogramą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19330,6 +21782,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בחר אייקון חלופי"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать альтернативный значок"
           }
         }
       }
@@ -19380,6 +21838,12 @@
             "value" : "권한 파일 선택"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirinkti entitlements failą"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19408,6 +21872,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בחר קובץ הרשאות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать файл entitlements"
           }
         }
       }
@@ -19457,6 +21927,12 @@
             "value" : "부분 로컬"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iš dalies vietinis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19485,6 +21961,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מקומי חלקי"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Частично локально"
           }
         }
       }
@@ -19522,6 +22004,12 @@
             "value" : "Manifest 보내는 중"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siunčiamas manifestas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19550,6 +22038,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שולח Manifest"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправка манифеста"
           }
         }
       }
@@ -19587,6 +22081,12 @@
             "value" : "Payload 보내는 중"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siunčiami duomenys"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19615,6 +22115,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שולח נתונים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправка данных"
           }
         }
       }
@@ -19652,6 +22158,12 @@
             "value" : "서버"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serveris"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19680,6 +22192,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שרת"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер"
           }
         }
       }
@@ -19729,6 +22247,12 @@
             "value" : "서버 및 SSL"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serveris ir SSL"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19757,6 +22281,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שרת ו-SSL"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер и SSL"
           }
         }
       }
@@ -19794,6 +22324,12 @@
             "value" : "서버 (추천):\n로컬에 호스팅된 서버와 itms-services://를 사용하여 애플리케이션을 설치합니다.\n\nIDevice (고급):\nVPN과 페어링 파일을 사용합니다. AFC에 데이터를 기록하고 수동으로 installd를 호출하며, 콜백을 통해 설치 진행 상황을 모니터링합니다.\n장점: 매우 안정적이며, SSL 인증서나 외부 호스팅 서버가 필요하지 않습니다. 오히려 컴퓨터와 비슷한 방식으로 작동합니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serveris (rekomenduojama):\nNaudoja vietoje veikiantį serverį ir itms-services:// programoms diegti.\n\nIDevice (pažengusiems):\nNaudoja VPN ir suporavimo failą. Rašo per AFC ir rankiniu būdu iškviečia installd, o diegimo eigą stebi naudodamas atgalinį iškvietimą.\nPrivalumas: labai patikimas, nereikia SSL sertifikatų ar išorinio serverio. Veikia panašiai kaip kompiuteris."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19822,6 +22358,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שרת (מומלץ):\nמשתמש בשרת מקומי וב-itms-services:// כדי להתקין אפליקציות.\n\nIDevice (מתקדם):\nמשתמש ב-VPN ובקובץ זיווג. כותב ל-AFC וקורא ל-installd ידנית, ועוקב אחרי ההתקנה בעזרת callback.\nיתרון: אמין מאוד, לא צריך תעודות SSL או שרת חיצוני, ופועל בדומה למחשב."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер (рекомендуется):\nИспользует локальный сервер и itms-services:// для установки приложений.\n\nIDevice (для опытных):\nИспользует VPN и файл сопряжения. Записывает данные через AFC и вручную вызывает installd, отслеживая ход установки через обратный вызов.\nПреимущество: очень надёжен, не требует SSL-сертификатов и внешнего сервера. Работает так же, как установка с компьютера."
           }
         }
       }
@@ -19859,6 +22401,12 @@
             "value" : "서버 유형"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serverio tipas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19887,6 +22435,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "סוג שרת"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тип сервера"
           }
         }
       }
@@ -19949,6 +22503,12 @@
             "value" : "설정"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nustatymai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19977,6 +22537,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הגדרות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройки"
           }
         }
       }
@@ -20122,6 +22688,12 @@
             "value" : "내보낼 때 시트 표시"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rodyti bendrinimo langą eksportuojant"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20150,6 +22722,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הצג חלון שיתוף בעת ייצוא"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывать панель при экспорте"
           }
         }
       }
@@ -20199,6 +22777,12 @@
             "value" : "응원을 보여주세요"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palaikykite mus"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20227,6 +22811,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "תמוך בנו"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поддержите нас"
           }
         }
       }
@@ -20276,6 +22866,12 @@
             "value" : "후원을 통해 여러분의 응원을 보여주세요! 후원을 하실 수 없다면, 이 앱을 널리 알리는 것도 큰 도움이 됩니다!"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palaikykite mus paaukodami! Jei negalite paaukoti, padės ir žinios apie mus platinimas!"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20304,6 +22900,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "תמוך בנו בתרומה! אם אי אפשר לתרום, גם סיפור לחברים עוזר!"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поддержите нас пожертвованием! Если не получается, поможет и рассказ о нас друзьям!"
           }
         }
       }
@@ -20353,6 +22955,12 @@
             "value" : "서명"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirašyti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20381,6 +22989,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "חתום"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подписать"
           }
         }
       }
@@ -20430,6 +23044,12 @@
             "value" : "서명됨"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirašyta"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20458,6 +23078,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "חתום"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подписано"
           }
         }
       }
@@ -20703,6 +23329,12 @@
             "value" : "서명중"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirašymas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20731,6 +23363,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "חתימה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подпись"
           }
         }
       }
@@ -20778,6 +23416,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "서명 옵션"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirašymo parinktys"
           }
         },
         "pl" : {
@@ -20851,6 +23495,12 @@
             "value" : "서명 유형"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasirašymo tipas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20880,6 +23530,12 @@
             "state" : "translated",
             "value" : "סוג חתימה"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тип подписи"
+          }
         }
       }
     },
@@ -20902,6 +23558,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "크기"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dydis"
           }
         },
         "pl" : {
@@ -20933,6 +23595,12 @@
             "state" : "translated",
             "value" : "גודל"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Размер"
+          }
         }
       }
     },
@@ -20955,6 +23623,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "소스"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šaltinis"
           }
         },
         "pl" : {
@@ -20985,6 +23659,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מאגר"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Источник"
           }
         }
       }
@@ -21034,6 +23714,12 @@
             "value" : "소스 URL"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šaltinio URL"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21062,6 +23748,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כתובת מאגר"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL источника"
           }
         }
       }
@@ -21124,6 +23816,12 @@
             "value" : "소스"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šaltiniai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21153,6 +23851,12 @@
             "state" : "translated",
             "value" : "מאגרים"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Источники"
+          }
         }
       }
     },
@@ -21175,6 +23879,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "소스를 클립보드에 복사함"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šaltiniai nukopijuoti į iškarpinę"
           }
         },
         "pl" : {
@@ -21205,6 +23915,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "המאגרים הועתקו ללוח"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Источники скопированы в буфер обмена"
           }
         }
       }
@@ -21242,6 +23958,12 @@
             "value" : "속도"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Greitis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21270,6 +23992,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מהירות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрое"
           }
         }
       }
@@ -21329,6 +24057,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "스폰서"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rėmėjai"
           }
         },
         "pl" : {
@@ -21414,6 +24148,12 @@
             "value" : "표준"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standartinis"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21442,6 +24182,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "רגיל"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стандартное"
           }
         }
       }
@@ -21497,6 +24243,12 @@
             "value" : "서명 시작"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pradėti pasirašyti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21525,6 +24277,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "התחל חתימה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начать подпись"
           }
         }
       }
@@ -21669,6 +24427,12 @@
             "value" : "스토어 셀 외관"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parduotuvės elementų išvaizda"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21697,6 +24461,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מראה פריטי החנות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вид ячеек магазина"
           }
         }
       }
@@ -21746,6 +24516,12 @@
             "value" : "문자열"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eilutė"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21774,6 +24550,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מחרוזת"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Строка"
           }
         }
       }
@@ -21833,6 +24615,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "피드백 제출"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pateikti atsiliepimą"
           }
         },
         "pl" : {
@@ -21918,6 +24706,12 @@
             "value" : "KravaSign/MapleSign 및 ESign에서 가져오기를 지원합니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palaikomas importavimas iš KravaSign/MapleSign ir ESign."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21947,6 +24741,12 @@
             "state" : "translated",
             "value" : "תומך בייבוא מ-KravaSign/MapleSign ו-ESign."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поддерживается импорт из KravaSign/MapleSign и ESign."
+          }
         }
       }
     },
@@ -21969,6 +24769,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "뒤로 가기"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grįžti"
           }
         },
         "pl" : {
@@ -21999,6 +24805,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "חזור"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вернуться"
           }
         }
       }
@@ -22333,6 +25145,12 @@
             "value" : "팀 식별자"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komandos identifikatoriai"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -22361,6 +25179,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מזהי צוות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Идентификаторы команды"
           }
         }
       }
@@ -22410,6 +25234,12 @@
             "value" : "팀 이름"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komandos pavadinimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -22438,6 +25268,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שם צוות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Название команды"
           }
         }
       }
@@ -23057,6 +25893,12 @@
             "value" : "Heartbeat는 백그라운드에서 실행되며, 앱을 다시 열거나 요청이 있을 때 다시 시작됩니다. 아래 상태가 깜빡이고 있다면 정상적으로 작동하고 있다는 뜻입니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heartbeat veikia fone ir bus paleistas iš naujo, kai programa bus atidaryta iš naujo arba paprašyta. Jei žemiau esanti būsena pulsuoja, viskas gerai."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23085,6 +25927,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ה-Heartbeat פועל ברקע ויופעל מחדש כשהאפליקציה נפתחת שוב. אם המצב למטה פועם, הכל תקין."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heartbeat работает в фоне и перезапускается при повторном открытии приложения или по запросу. Если индикатор ниже пульсирует, всё в порядке."
           }
         }
       }
@@ -23217,6 +26065,12 @@
             "value" : "AltStore 저장소 형식만 지원됩니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palaikomos tik AltStore saugyklos."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23245,6 +26099,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "נתמכים רק מאגרי AltStore."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поддерживаются только репозитории AltStore."
           }
         }
       }
@@ -23282,6 +26142,12 @@
             "value" : "테마"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tema"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23310,6 +26176,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ערכת נושא"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тема"
           }
         }
       }
@@ -23359,6 +26231,12 @@
             "value" : "이 변경 사항을 적용하려면 앱을 다시 시작해야 합니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šiems pakeitimams įsigalioti reikia paleisti programą iš naujo"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23387,6 +26265,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "השינויים דורשים הפעלה מחדש של האפליקציה"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Для применения этих изменений нужно перезапустить приложение"
           }
         }
       }
@@ -23518,6 +26402,12 @@
             "value" : "이 작업은 되돌릴 수 없습니다. 계속하시겠습니까?"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šio veiksmo negalima atšaukti. Ar norite tęsti?"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23547,6 +26437,12 @@
             "state" : "translated",
             "value" : "אי אפשר לבטל פעולה זו. להמשיך?"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Это действие нельзя отменить. Продолжить?"
+          }
         }
       }
     },
@@ -23569,6 +26465,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "이를 통해 앱을 서명할 때 번들 ID/표시 이름을 자동으로 대체할 규칙을 설정할 수 있습니다."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Čia galite nustatyti taisykles, pagal kurias pasirašant programą automatiškai keičiamas Bundle ID / rodomas pavadinimas."
           }
         },
         "pl" : {
@@ -23599,6 +26501,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מאפשר להגדיר כללים להחלפה אוטומטית של Bundle ID או שם תצוגה בזמן החתימה."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Здесь можно задать правила автоматической замены Bundle ID и отображаемого имени при подписи приложения."
           }
         }
       }
@@ -23731,6 +26639,12 @@
             "value" : "이를 통해 해당 앱에서 Liquid glass를 사용할 수 있게 되며, 변경 사항을 적용하려면 앱을 다시 시작해야 합니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tai įjungia Liquid Glass šioje programoje. Kad įsigaliotų, reikia paleisti programą iš naujo."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23759,6 +26673,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מפעיל Liquid Glass לאפליקציה הזו. נדרשת הפעלה מחדש."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включает Liquid Glass для этого приложения. Для применения требуется перезапуск приложения."
           }
         }
       }
@@ -23891,6 +26811,12 @@
             "value" : "이 옵션은 앱을 강제로 변환하여 iOS 26에서 도입된 새로운 Liquid Glass 디자인 방식을 사용하도록 시도합니다. 프레임워크가 서로 다르기 때문에 모든 앱에서 제대로 작동하지 않을 수 있습니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ši parinktis priverstinai konvertuoja programas, kad jos naudotų naują iOS 26 pateiktą Liquid Glass dizainą. Dėl skirtingų karkasų ji gali veikti ne visose programose."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23920,6 +26846,12 @@
             "state" : "translated",
             "value" : "אפשרות זו מנסה להמיר אפליקציות לעיצוב Liquid Glass החדש של iOS 26. ייתכן שלא תעבוד בכל אפליקציה בגלל הבדלי פריימוורקים."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эта опция принудительно переводит приложения на новый дизайн Liquid Glass из iOS 26. Из-за различий во фреймворках она может работать не во всех приложениях."
+          }
         }
       }
     },
@@ -23936,6 +26868,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אפשרות זו ממזגת הרשאות עם ההרשאות המובנות באפליקציה שאתה חותם."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ši parinktis sujungia entitlements su pasirašomos programos įterptais entitlements."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эта опция объединяет entitlements со встроенными entitlements подписываемого приложения."
           }
         }
       }
@@ -24068,6 +27012,12 @@
             "value" : "서명 절차가 완료되면 불필요한 저장 공간을 절약하기 위해 가져온 애플리케이션을 삭제합니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importuota programa bus ištrinta po pasirašymo, kad nebūtų užimama nereikalinga vieta."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -24097,6 +27047,12 @@
             "state" : "translated",
             "value" : "האפליקציה שיובאה תימחק אחרי החתימה כדי לחסוך מקום."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Импортированное приложение будет удалено после подписи, чтобы не занимать лишнее место."
+          }
         }
       }
     },
@@ -24119,6 +27075,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "틴트 아이콘"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atspalvio piktogramos"
           }
         },
         "pl" : {
@@ -24149,6 +27111,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אייקונים בגוון"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тонированные значки"
           }
         }
       }
@@ -24388,6 +27356,12 @@
             "value" : "시트 표시를 토글하면 파일에 내보낸 후 공유 시트가 표시됩니다."
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Įjungus bus parodytas bendrinimo langas po eksportavimo į jūsų failus."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -24416,6 +27390,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הפעלת האפשרות תציג חלון שיתוף אחרי הייצוא לקבצים."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если включить, после экспорта в «Файлы» откроется панель «Поделиться»."
           }
         }
       }
@@ -24560,6 +27540,12 @@
             "value" : "터널 및 페어링"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunelis ir suporavimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -24588,6 +27574,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מנהרה וזיווג"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Туннель и сопряжение"
           }
         }
       }
@@ -24632,6 +27624,12 @@
             "value" : "트윅"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tweaks"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -24660,6 +27658,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "טוויקים"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Твики"
           }
         }
       }
@@ -24881,6 +27885,12 @@
             "value" : "URL"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -24909,6 +27919,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כתובת"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL"
           }
         }
       }
@@ -24968,6 +27984,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "알수없음"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nežinoma"
           }
         },
         "pl" : {
@@ -25112,6 +28134,12 @@
             "value" : "Update"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atnaujinti"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25122,6 +28150,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "עדכון"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить"
           }
         }
       }
@@ -25135,6 +28169,12 @@
             "value" : "Update Available"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yra naujinimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25145,6 +28185,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "יש עדכון"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно обновление"
           }
         }
       }
@@ -25194,6 +28240,12 @@
             "value" : "SSL 인증서 업데이트"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atnaujinti SSL sertifikatus"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25223,6 +28275,12 @@
             "state" : "translated",
             "value" : "עדכן תעודות SSL"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить SSL-сертификаты"
+          }
         }
       }
     },
@@ -25245,6 +28303,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "업데이트됨"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atnaujinta"
           }
         },
         "pl" : {
@@ -25275,6 +28339,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "עודכן"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновлено"
           }
         }
       }
@@ -25407,6 +28477,12 @@
             "value" : "값"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reikšmė"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25435,6 +28511,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ערך"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Значение"
           }
         }
       }
@@ -25496,6 +28578,12 @@
             "value" : "버전"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versija"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25525,6 +28613,12 @@
             "state" : "translated",
             "value" : "גרסה"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версия"
+          }
         }
       }
     },
@@ -25548,6 +28642,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "버전 %@"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versija %@"
           }
         },
         "pl" : {
@@ -25579,6 +28679,12 @@
             "state" : "translated",
             "value" : "גרסה %@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версия %@"
+          }
         }
       }
     },
@@ -25601,6 +28707,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "버전 기록"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versijų istorija"
           }
         },
         "pl" : {
@@ -25631,6 +28743,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "היסטוריית גרסאות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "История версий"
           }
         }
       }
@@ -25681,6 +28799,12 @@
             "value" : "권한 보기"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rodyti entitlements"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25709,6 +28833,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "הצג הרשאות"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать entitlements"
           }
         }
       }
@@ -25759,6 +28889,12 @@
             "value" : "Patreon 방문"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplankyti Patreon"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25787,6 +28923,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בקר ב-Patreon"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть Patreon"
           }
         }
       }
@@ -25837,6 +28979,12 @@
             "value" : "웹사이트 방문"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplankyti svetainę"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25865,6 +29013,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "בקר באתר"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть сайт"
           }
         }
       }
@@ -25985,6 +29139,12 @@
             "value" : "변경 사항"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kas naujo"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26013,6 +29173,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מה חדש"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что нового"
           }
         }
       }
@@ -26341,6 +29507,12 @@
             "value" : "`%@`을(를) 자체적으로 업데이트할 수 없습니다. 다른 도구를 사용해 업데이트해 주세요.\n"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Negalite atnaujinti „%@“ pačia savimi, naudokite kitą įrankį."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26369,6 +29541,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "אי אפשר לעדכן את ‘%@‘ באמצעות עצמה. השתמש בכלי אחר לעדכון."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нельзя обновить «%@» самим собой. Воспользуйтесь другим инструментом."
           }
         }
       }
@@ -26406,6 +29584,12 @@
             "value" : "페어링 파일이 올바르지 않거나 기기와 호환되지 않습니다. 유효한 페어링 파일을 가져와 주세요.\n"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jūsų suporavimo failas netinkamas ir nesuderinamas su įrenginiu. Importuokite galiojantį suporavimo failą."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26434,6 +29618,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "קובץ הזיווג שלך לא תקין ולא מתאים למכשיר. ייבא קובץ זיווג תקין."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваш файл сопряжения недействителен и несовместим с устройством. Импортируйте действующий файл сопряжения."
           }
         }
       }
@@ -26578,6 +29768,12 @@
             "value" : "iPad 전체 화면"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPad per visą ekraną"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26606,6 +29802,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מסך מלא באייפד"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPad на весь экран"
           }
         }
       }
@@ -26656,6 +29858,12 @@
             "value" : "iTunes 파일 공유"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iTunes failų bendrinimas"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26665,7 +29873,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешить общий доступ через iTunes"
+            "value" : "Общий доступ к файлам через iTunes"
           }
         },
         "tr" : {
@@ -26721,6 +29929,12 @@
             "value" : "idevice"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "idevice"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26750,6 +29964,12 @@
             "state" : "translated",
             "value" : "idevice"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "idevice"
+          }
         }
       }
     },
@@ -26772,6 +29992,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "이 설치 방법은 숙련된 사용자만을 대상으로 합니다!\n\n이 방법을 사용하려면 VPN과 PC에서 가져온 페어링 파일이 필요합니다.\n\n서버 설치 방법으로 되돌아가는 것이 좋습니다."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šis diegimo metodas skirtas tik pažengusiems naudotojams!\n\nReikia VPN ir suporavimo failo iš kompiuterio.\n\nRekomenduojame grįžti prie diegimo per serverį."
           }
         },
         "pl" : {
@@ -26802,6 +30028,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "שיטת ההתקנה הזו מיועדת למשתמשים מתקדמים בלבד!\n\nהיא דורשת VPN וקובץ זיווג ממחשב.\n\nמומלץ לחזור לשיטת ההתקנה דרך השרת."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Этот способ установки предназначен только для опытных пользователей!\n\nДля него нужны VPN и файл сопряжения с компьютера.\n\nРекомендуем вернуться к установке через сервер."
           }
         }
       }
@@ -26946,6 +30178,12 @@
             "value" : "💜 후원자분들이 아니었다면 이 일을 해낼 수 없었을 거예요!"
           }
         },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 Be mano rėmėjų to nebūtų įvykę!"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26974,6 +30212,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "💜 אי אפשר היה לעשות את זה בלי התורמים שלי!"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💜 Без моих спонсоров этого бы не случилось!"
           }
         }
       }

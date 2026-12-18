@@ -1,6 +1,6 @@
 NAME := Feather
 SCHEME := Feather
-FEASAR_TEST_BUILD := 1900
+FEASAR_TEST_BUILD := 1901
 PLATFORMS := iphoneos maccatalyst
 
 TMP := $(TMPDIR)/$(NAME)

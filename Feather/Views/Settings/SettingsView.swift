@@ -44,6 +44,11 @@ struct SettingsView: View {
 				_feedback()
                 
 				Section {
+					#if !targetEnvironment(macCatalyst)
+					NavigationLink(destination: SelfUpdateView()) {
+						Label(.localized("Update Feasar++"), systemImage: "arrow.down.app")
+					}
+					#endif
 					NavigationLink(destination: AppearanceView()) {
 						Label(.localized("Appearance"), systemImage: "paintbrush")
 					}

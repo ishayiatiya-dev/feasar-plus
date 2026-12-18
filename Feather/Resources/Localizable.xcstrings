@@ -32596,6 +32596,215 @@
           }
         }
       }
+    },
+    "Choose the Feasar++ 1.9.1 test IPA." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בחר את קובץ הבדיקה של פאסטר פלוס 1.9.1."
+          }
+        }
+      }
+    },
+    "Choose update from Files" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בחר עדכון מקבצים"
+          }
+        }
+      }
+    },
+    "Confirm the iPhone install prompt. Keep Feasar++ open until it says the package was sent to iOS." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אשר את ההתקנה בהודעה של האייפון. השאר את פאסטר פלוס פתוח עד שיופיע שהעדכון הועבר לאייפון."
+          }
+        }
+      }
+    },
+    "Could not prepare the update. Check the selected file or link and try again." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא הצלחנו להכין את העדכון. בדוק את הקובץ או הקישור ונסה שוב."
+          }
+        }
+      }
+    },
+    "Download and sign update" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הורד וחתום על העדכון"
+          }
+        }
+      }
+    },
+    "Install 1.9.1" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקן את גרסה 1.9.1"
+          }
+        }
+      }
+    },
+    "Preparing the signed update…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מכין את העדכון וחותם עליו…"
+          }
+        }
+      }
+    },
+    "Select a valid signing certificate from the same team used to install this copy of Feasar++." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בחר תעודת חתימה תקפה מאותו צוות חתימה ששימש להתקנת העותק הזה של פאסטר פלוס."
+          }
+        }
+      }
+    },
+    "Select the 1.9.1 test IPA. Feasar++ uses the selected certificate to sign it and asks before installation." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בחר את קובץ הבדיקה של גרסה 1.9.1. פאסטר פלוס יחתום עליו עם התעודה שבחרת ויבקש אישור לפני ההתקנה."
+          }
+        }
+      }
+    },
+    "Semi Local uses its usual external manifest service. It receives the app name, identifier, version and loopback address, not the IPA or signing certificate." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שיטת סמי לוקאל משתמשת בשירות הרגיל שלה, שמקבל את שם האפליקציה, המזהה, הגרסה והכתובת המקומית באייפון. הקובץ ותעודת החתימה נשארים באייפון."
+          }
+        }
+      }
+    },
+    "Signing failed. Check your certificate and provisioning profile." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "החתימה נכשלה. בדוק את תעודת החתימה ואת פרופיל ההתקנה."
+          }
+        }
+      }
+    },
+    "The Feasar++ 1.9.1 test update is installed." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדכון הבדיקה של פאסטר פלוס 1.9.1 מותקן."
+          }
+        }
+      }
+    },
+    "The iPhone install handoff failed. You can try again." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "העברת העדכון להתקנה באייפון נכשלה. אפשר לנסות שוב."
+          }
+        }
+      }
+    },
+    "The package was sent to iOS. Now close Feasar++ from the app switcher, then reopen it once installation finishes." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "העדכון הועבר לאייפון. עכשיו סגור את פאסטר פלוס ממחליף האפליקציות ופתח אותו מחדש אחרי שההתקנה תסתיים."
+          }
+        }
+      }
+    },
+    "This copy is not part of the Feasar++ update test." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "העותק הזה אינו חלק מבדיקת העדכון של פאסטר פלוס."
+          }
+        }
+      }
+    },
+    "Update Feasar++" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדכון פאסטר פלוס"
+          }
+        }
+      }
+    },
+    "Paste a direct HTTPS link" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הדבק קישור ישיר ומאובטח"
+          }
+        }
+      }
+    },
+    "Use a direct HTTPS link to the test IPA." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "השתמש בקישור הורדה ישיר ומאובטח לקובץ הבדיקה."
+          }
+        }
+      }
+    },
+    "This IPA could not be verified as the original test update." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא הצלחנו לאמת שזה קובץ העדכון המקורי של הבדיקה."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

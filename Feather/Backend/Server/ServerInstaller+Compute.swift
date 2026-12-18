@@ -39,6 +39,20 @@ extension ServerInstaller {
 	}
 	
 	var externalServerLink: String {
+		if selfUpdateOnly, let update = app as? SelfUpdatePackage {
+			var manifest = URLComponents()
+			manifest.scheme = "https"
+			manifest.host = "api.palera.in"
+			manifest.path = "/genPlist"
+			manifest.queryItems = [
+				URLQueryItem(name: "bundleid", value: update.identifier),
+				URLQueryItem(name: "name", value: update.name),
+				URLQueryItem(name: "version", value: update.build),
+				URLQueryItem(name: "fetchurl", value: payloadEndpoint.absoluteString),
+			]
+			manifest.percentEncodedQuery = manifest.percentEncodedQuery?.replacingOccurrences(of: "+", with: "%2B")
+			return manifest.url?.absoluteString.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? ""
+		}
 		let baseUrl = "https://api.palera.in/genPlist?bundleid=\(app.identifier!)&name=\(app.name!)&version=\(app.version!)&fetchurl=\(self.payloadEndpoint.absoluteString)"
 		let encodedBaseUrl = baseUrl.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed)!
 		let finalEncodedUrl = encodedBaseUrl.addingPercentEncoding(withAllowedCharacters: .alphanumerics)!
@@ -134,7 +148,7 @@ extension ServerInstaller {
 			],
 			"metadata": [
 				"bundle-identifier": app.identifier,
-				"bundle-version": app.version,
+				"bundle-version": selfUpdateOnly ? ((app as? SelfUpdatePackage)?.build ?? app.version) : app.version,
 				"kind": "software",
 				"title": app.name,
 			],

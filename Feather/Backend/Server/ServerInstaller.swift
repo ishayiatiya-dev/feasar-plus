@@ -18,6 +18,7 @@ import IDeviceSwift
 class ServerInstaller: Identifiable, ObservableObject {
 	let id = UUID()
 	let port = Int.random(in: 4000...8000)
+	let selfUpdateOnly: Bool
 	private var _needsShutdown = false
 	
 	var packageUrl: URL?
@@ -25,8 +26,9 @@ class ServerInstaller: Identifiable, ObservableObject {
 	@ObservedObject var viewModel: InstallerStatusViewModel
 	private var _server: Application?
 
-	init(app: AppInfoPresentable, viewModel: InstallerStatusViewModel) throws {
+	init(app: AppInfoPresentable, viewModel: InstallerStatusViewModel, selfUpdateOnly: Bool = false) throws {
 		self.app = app
+		self.selfUpdateOnly = selfUpdateOnly
 		self.viewModel = viewModel
 		try _setup()
 		try _configureRoutes()
@@ -39,7 +41,11 @@ class ServerInstaller: Identifiable, ObservableObject {
 	}
 	
 	private func _setup() throws {
-		self._server = try? setupApp(port: port)
+		if selfUpdateOnly {
+			self._server = try setupApp(port: port)
+		} else {
+			self._server = try? setupApp(port: port)
+		}
 	}
 		
 	private func _configureRoutes() throws {
@@ -64,6 +70,7 @@ class ServerInstaller: Identifiable, ObservableObject {
 					return Response(status: .notFound)
 				}
 				
+				let transfersEntirePackage = req.method == .GET && req.headers.first(name: "range") == nil
 				self._updateStatus(.sendingPayload)
 				
 				return req.fileio.streamFile(
@@ -71,7 +78,9 @@ class ServerInstaller: Identifiable, ObservableObject {
 				) { result in
 					switch result {
 					case .success:
-						self._updateStatus(.installing)
+						if !self.selfUpdateOnly || transfersEntirePackage {
+							self._updateStatus(.installing)
+						}
 					case .failure(let error):
 						self._updateStatus(.broken(error))
 					}
@@ -102,7 +111,7 @@ class ServerInstaller: Identifiable, ObservableObject {
 	}
 		
 	func getServerMethod() -> Int {
-		UserDefaults.standard.integer(forKey: "Feather.serverMethod")
+		selfUpdateOnly ? 1 : UserDefaults.standard.integer(forKey: "Feather.serverMethod")
 	}
 	
 	func getIPFix() -> Bool {

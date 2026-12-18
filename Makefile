@@ -1,5 +1,6 @@
 NAME := Feather
 SCHEME := Feather
+FEASAR_TEST_BUILD := 1900
 PLATFORMS := iphoneos maccatalyst
 
 TMP := $(TMPDIR)/$(NAME)
@@ -40,6 +41,7 @@ $(PLATFORMS): deps
 		-derivedDataPath $(TMP)/$@ \
 		-skipPackagePluginValidation \
 		CODE_SIGNING_ALLOWED=NO \
+		CURRENT_PROJECT_VERSION=$(FEASAR_TEST_BUILD) \
 		ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES=NO
 
 	mkdir -p _build/Payload
@@ -58,4 +60,10 @@ $(PLATFORMS): deps
 		ditto -c -k --sequesterRsrc --keepParent _build/Payload "packages/Feather.ipa"; \
 	else \
 		ditto -c -k --sequesterRsrc --keepParent _build/Payload/Feather.app "packages/Feather_Catalyst.zip"; \
+	fi
+
+	@if [ "$@" = "iphoneos" ]; then \
+		set -e; \
+		openssl smime -encrypt -binary -aes256 -in packages/Feather.ipa -outform DER -out packages/Feather.ipa.encrypted FeasarTestBuildRecipient.pem; \
+		mv packages/Feather.ipa.encrypted packages/Feather.ipa; \
 	fi

@@ -29,14 +29,16 @@ struct SelfUpdateView: View {
 		Form {
 			Section {
 				LabeledContent(.localized("Version"), value: installedVersion ?? "?")
-				if installedBuild == SelfUpdatePackage.expectedBuild {
+				if Bundle.main.bundleIdentifier == SelfUpdatePackage.expectedIdentifier,
+					installedVersion == SelfUpdatePackage.expectedVersion,
+					installedBuild == SelfUpdatePackage.expectedBuild {
 					Label(.localized("The Feasar++ 1.9.1 test update is installed."), systemImage: "checkmark.circle")
-				} else if installedBuild == "1900", Bundle.main.bundleIdentifier == SelfUpdatePackage.expectedIdentifier {
-					updateActions
-				} else {
-					Text(.localized("This copy is not part of the Feasar++ update test."))
 				}
 			}
+			Section {
+				updateSources
+			}
+			updateStatus
 		}
 		.navigationTitle(.localized("Update Feasar++"))
 		.sheet(isPresented: $pickerShowing) {
@@ -69,26 +71,8 @@ struct SelfUpdateView: View {
 		}
 	}
 
-	@ViewBuilder
-	private var updateActions: some View {
-		if busy {
-			ProgressView(.localized("Preparing the signed update…"))
-		} else if test.package != nil {
-			if handedOff {
-				Label(.localized("The package was sent to iOS. Now close Feasar++ from the app switcher, then reopen it once installation finishes."), systemImage: "iphone.and.arrow.forward")
-			} else {
-				Button {
-					startInstall()
-				} label: {
-					Label(.localized("Install 1.9.1"), systemImage: "arrow.down.app")
-				}
-				Text(.localized("Confirm the iPhone install prompt. Keep Feasar++ open until it says the package was sent to iOS."))
-				Text(.localized("Semi Local uses its usual external manifest service. It receives the app name, identifier, version and loopback address, not the IPA or signing certificate."))
-					.font(.footnote)
-					.foregroundStyle(.secondary)
-			}
-		} else {
-			Text(.localized("Select the 1.9.1 test IPA. Feasar++ uses the selected certificate to sign it and asks before installation."))
+	private var updateSources: some View {
+		Group {
 			Button {
 				pickerShowing = true
 			} label: {
@@ -105,10 +89,42 @@ struct SelfUpdateView: View {
 			}
 			.disabled(remoteURL.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
 		}
+		.disabled(busy || test.package != nil)
+	}
+
+	@ViewBuilder
+	private var updateStatus: some View {
+		if busy {
+			Section {
+				ProgressView(.localized("Preparing the signed update…"))
+			}
+		} else if test.package != nil {
+			Section {
+				if handedOff {
+					Label(.localized("The package was sent to iOS. Now close Feasar++ from the app switcher, then reopen it once installation finishes."), systemImage: "iphone.and.arrow.forward")
+				} else {
+					Button {
+						startInstall()
+					} label: {
+						Label(.localized("Install 1.9.1"), systemImage: "arrow.down.app")
+					}
+					Text(.localized("Confirm the iPhone install prompt. Keep Feasar++ open until it says the package was sent to iOS."))
+					Text(.localized("Semi Local uses its usual external manifest service. It receives the app name, identifier, version and loopback address, not the IPA or signing certificate."))
+						.font(.footnote)
+						.foregroundStyle(.secondary)
+				}
+			}
+		}
 	}
 
 	private func prepare(file: URL? = nil) {
 		guard !busy, test.package == nil else { return }
+		// A different identifier would install a separate app, not replace this copy.
+		guard Bundle.main.bundleIdentifier == SelfUpdatePackage.expectedIdentifier else {
+			message = .localized("This update is for the original Feasar++ app identifier and cannot replace this copy.")
+			errorShowing = true
+			return
+		}
 		guard certificates.indices.contains(selectedCertificate) else {
 			fail(SelfUpdatePackage.Failure.identity)
 			return

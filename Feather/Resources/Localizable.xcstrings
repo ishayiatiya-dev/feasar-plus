@@ -26979,6 +26979,17 @@
         }
       }
     },
+    "This update is for the original Feasar++ app identifier and cannot replace this copy." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "העדכון הזה מיועד למזהה האפליקציה המקורי של פאסטר פלוס ולא יכול להחליף את העותק הזה."
+          }
+        }
+      }
+    },
     "This will delete your imported application after signing, to save on using unneeded space." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -32685,17 +32696,6 @@
         }
       }
     },
-    "Select the 1.9.1 test IPA. Feasar++ uses the selected certificate to sign it and asks before installation." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "בחר את קובץ הבדיקה של גרסה 1.9.1. פאסטר פלוס יחתום עליו עם התעודה שבחרת ויבקש אישור לפני ההתקנה."
-          }
-        }
-      }
-    },
     "Semi Local uses its usual external manifest service. It receives the app name, identifier, version and loopback address, not the IPA or signing certificate." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -32747,17 +32747,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "העדכון הועבר לאייפון. עכשיו סגור את פאסטר פלוס ממחליף האפליקציות ופתח אותו מחדש אחרי שההתקנה תסתיים."
-          }
-        }
-      }
-    },
-    "This copy is not part of the Feasar++ update test." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "העותק הזה אינו חלק מבדיקת העדכון של פאסטר פלוס."
           }
         }
       }
